@@ -9,11 +9,11 @@ platforms:
 tags:
   - 版本控制
 stargazers_count: 13570
-updated_at: '2026-11-27'
+updated_at: '2026-11-29'
 archived: false
 current_release:
-  tag: '@doocs/md-cli@2.1.4'
-  published_at: '2026-10-30'
+  tag: '@doocs/dsh-md@0.1.0'
+  published_at: '2026-11-28'
 commit_history:
   2026-05: 62
   2026-06: 116
@@ -21,4 +21,4 @@ commit_history:
   2026-08: 48
   2026-09: 24
   2026-10: 8
-  2026-11: 24
+  2026-11: 27

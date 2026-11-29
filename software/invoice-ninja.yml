@@ -11,8 +11,8 @@ tags:
   - 财务与预算管理
 source_code_url: https://github.com/invoiceninja/invoiceninja
 demo_url: https://app.invoiceninja.com/invoices/create
-stargazers_count: 10623
-updated_at: '2026-10-18'
+stargazers_count: 10624
+updated_at: '2026-11-29'
 archived: false
 current_release:
   tag: v5.14.1
@@ -27,6 +27,6 @@ commit_history:
   2026-06: 212
   2026-07: 81
   2026-08: 222
-  2026-09: 153
-  2026-10: 107
-  2026-11: 0
+  2026-09: 158
+  2026-10: 237
+  2026-11: 270

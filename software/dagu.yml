@@ -9,12 +9,12 @@ platforms:
   - Docker
 tags:
   - 自动化
-stargazers_count: 4699
-updated_at: '2026-11-28'
+stargazers_count: 4711
+updated_at: '2026-11-29'
 archived: false
 current_release:
-  tag: helm-dagu-2.0.9
-  published_at: '2026-11-26'
+  tag: helm-dagu-2.0.10
+  published_at: '2026-11-28'
 commit_history:
   2025-12: 72
   2026-01: 71
@@ -27,4 +27,4 @@ commit_history:
   2026-08: 184
   2026-09: 175
   2026-10: 362
-  2026-11: 852
+  2026-11: 898
