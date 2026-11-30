@@ -10,8 +10,8 @@ platforms:
   - Go
 tags:
   - 相册
-stargazers_count: 30613
-updated_at: '2026-11-28'
+stargazers_count: 30651
+updated_at: '2026-11-30'
 archived: false
 current_release:
   tag: ente-cli-v0.4.6
@@ -28,4 +28,4 @@ commit_history:
   2026-08: 1964
   2026-09: 2155
   2026-10: 2242
-  2026-11: 614
+  2026-11: 618

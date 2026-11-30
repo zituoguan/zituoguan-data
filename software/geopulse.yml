@@ -9,11 +9,11 @@ platforms:
 tags:
   - 地图和全球定位系统（GPS）
 stargazers_count: 1511
-updated_at: '2026-11-28'
+updated_at: '2026-11-29'
 archived: false
 current_release:
-  tag: v2.4.0
-  published_at: '2026-11-19'
+  tag: v2.5.0
+  published_at: '2026-11-29'
 commit_history:
   2026-05: 20
   2026-06: 34
@@ -21,4 +21,4 @@ commit_history:
   2026-08: 68
   2026-09: 64
   2026-10: 87
-  2026-11: 93
+  2026-11: 95

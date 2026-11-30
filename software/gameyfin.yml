@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - 游戏 - 管理工具和控制面板
-stargazers_count: 1160
-updated_at: '2026-11-28'
+stargazers_count: 1161
+updated_at: '2026-11-29'
 archived: false
 current_release:
   tag: v2.8.0
@@ -26,4 +26,4 @@ commit_history:
   2026-08: 0
   2026-09: 0
   2026-10: 29
-  2026-11: 28
+  2026-11: 30

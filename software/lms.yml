@@ -11,11 +11,11 @@ tags:
   - 流媒体 - 音频流媒体
 source_code_url: https://github.com/epoupon/lms
 stargazers_count: 1702
-updated_at: '2026-11-05'
+updated_at: '2026-11-29'
 archived: false
 current_release:
-  tag: v3.82.0
-  published_at: '2026-11-05'
+  tag: v3.83.0
+  published_at: '2026-11-29'
 commit_history:
   2025-12: 29
   2026-01: 11
@@ -28,4 +28,4 @@ commit_history:
   2026-08: 39
   2026-09: 23
   2026-10: 15
-  2026-11: 17
+  2026-11: 106

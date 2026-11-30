@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 食谱管理
-stargazers_count: 3896
-updated_at: '2026-11-27'
+stargazers_count: 3901
+updated_at: '2026-11-30'
 archived: false
 current_release:
-  tag: v0.8.1
-  published_at: '2026-11-08'
+  tag: v0.9.1
+  published_at: '2026-11-30'
 commit_history:
   2026-05: 6
   2026-06: 13
@@ -21,4 +21,4 @@ commit_history:
   2026-08: 13
   2026-09: 8
   2026-10: 3
-  2026-11: 66
+  2026-11: 82

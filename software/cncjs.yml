@@ -8,12 +8,12 @@ platforms:
 tags:
   - 制造设备管理
 source_code_url: https://github.com/cncjs/cncjs/
-stargazers_count: 2672
-updated_at: '2026-11-28'
+stargazers_count: 2671
+updated_at: '2026-11-30'
 archived: false
 current_release:
-  tag: v1.14.0
-  published_at: '2026-11-28'
+  tag: v1.14.1
+  published_at: '2026-11-30'
 commit_history:
   2025-12: 0
   2026-01: 13
@@ -26,4 +26,4 @@ commit_history:
   2026-08: 2
   2026-09: 13
   2026-10: 1
-  2026-11: 28
+  2026-11: 30

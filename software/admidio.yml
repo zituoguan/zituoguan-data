@@ -10,8 +10,8 @@ tags:
   - 人力资源管理（HRM）
 source_code_url: https://github.com/Admidio/admidio
 demo_url: https://www.admidio.org/demo/
-stargazers_count: 491
-updated_at: '2026-11-28'
+stargazers_count: 492
+updated_at: '2026-11-29'
 archived: false
 current_release:
   tag: v5.0.19
@@ -27,5 +27,5 @@ commit_history:
   2026-07: 23
   2026-08: 304
   2026-09: 299
-  2026-10: 680
-  2026-11: 250
+  2026-10: 686
+  2026-11: 274

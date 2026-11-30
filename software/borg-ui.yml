@@ -9,11 +9,11 @@ platforms:
 tags:
   - 备份
 stargazers_count: 1697
-updated_at: '2026-11-28'
+updated_at: '2026-11-29'
 archived: false
 current_release:
-  tag: v2.4.10
-  published_at: '2026-11-19'
+  tag: v2.4.11
+  published_at: '2026-11-29'
 commit_history:
   2026-05: 239
   2026-06: 126
@@ -21,4 +21,4 @@ commit_history:
   2026-08: 53
   2026-09: 297
   2026-10: 157
-  2026-11: 98
+  2026-11: 105

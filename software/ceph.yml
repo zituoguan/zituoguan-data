@@ -8,7 +8,7 @@ platforms:
 tags:
   - 分布式文件系统
 source_code_url: https://github.com/ceph/ceph
-stargazers_count: 17274
+stargazers_count: 17279
 updated_at: '2026-11-29'
 archived: false
 commit_history:
@@ -19,4 +19,4 @@ commit_history:
   2026-08: 1153
   2026-09: 1133
   2026-10: 1446
-  2026-11: 1127
+  2026-11: 1135
