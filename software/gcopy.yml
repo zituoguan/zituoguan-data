@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 版本控制
-stargazers_count: 737
-updated_at: '2026-11-29'
+stargazers_count: 738
+updated_at: '2026-12-01'
 archived: false
 current_release:
-  tag: v3.0.0
-  published_at: '2026-11-29'
+  tag: v3.0.1
+  published_at: '2026-11-30'
 commit_history:
   2026-05: 0
   2026-06: 19
@@ -21,4 +21,5 @@ commit_history:
   2026-08: 0
   2026-09: 0
   2026-10: 61
-  2026-11: 20
+  2026-11: 25
+  2026-12: 3

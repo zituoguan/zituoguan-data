@@ -9,14 +9,13 @@ platforms:
 tags:
   - 软件开发 - 项目管理
 source_code_url: https://github.com/gitbucket/gitbucket
-stargazers_count: 9431
+stargazers_count: 9432
 updated_at: '2026-11-30'
 archived: false
 current_release:
   tag: 4.48.0
   published_at: '2026-09-20'
 commit_history:
-  2025-12: 19
   2026-01: 37
   2026-02: 21
   2026-03: 19
@@ -28,3 +27,4 @@ commit_history:
   2026-09: 18
   2026-10: 21
   2026-11: 21
+  2026-12: 0

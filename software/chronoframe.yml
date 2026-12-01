@@ -10,14 +10,13 @@ platforms:
 tags:
   - 相册
 demo_url: https://lens.bh8.ga/
-stargazers_count: 1992
+stargazers_count: 1993
 updated_at: '2026-11-23'
 archived: false
 current_release:
   tag: v1.3.1
   published_at: '2026-11-23'
 commit_history:
-  2025-12: 3
   2026-01: 0
   2026-02: 1
   2026-03: 1
@@ -29,3 +28,4 @@ commit_history:
   2026-09: 34
   2026-10: 615
   2026-11: 262
+  2026-12: 0

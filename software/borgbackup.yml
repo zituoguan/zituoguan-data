@@ -8,8 +8,8 @@ platforms:
 tags:
   - 备份
 source_code_url: https://github.com/borgbackup/borg
-stargazers_count: 13964
-updated_at: '2026-11-29'
+stargazers_count: 13971
+updated_at: '2026-12-01'
 archived: false
 current_release:
   tag: 1.4.6rc1
@@ -22,4 +22,5 @@ commit_history:
   2026-08: 567
   2026-09: 338
   2026-10: 143
-  2026-11: 49
+  2026-11: 53
+  2026-12: 4

@@ -10,13 +10,12 @@ tags:
   - 日志管理
 source_code_url: https://github.com/magicbug/cloudlog
 stargazers_count: 577
-updated_at: '2026-11-17'
+updated_at: '2026-11-30'
 archived: false
 current_release:
-  tag: 2.9.0
-  published_at: '2026-11-17'
+  tag: 3.0.0
+  published_at: '2026-11-30'
 commit_history:
-  2025-12: 30
   2026-01: 60
   2026-02: 33
   2026-03: 89
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 28
   2026-09: 15
   2026-10: 25
-  2026-11: 43
+  2026-11: 109
+  2026-12: 0

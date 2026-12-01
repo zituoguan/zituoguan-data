@@ -8,7 +8,7 @@ platforms:
 tags:
   - ChatOps
 source_code_url: https://github.com/hubotio/hubot
-stargazers_count: 16798
+stargazers_count: 16799
 updated_at: '2026-11-01'
 archived: false
 current_release:
@@ -23,3 +23,4 @@ commit_history:
   2026-09: 1
   2026-10: 2
   2026-11: 1
+  2026-12: 0

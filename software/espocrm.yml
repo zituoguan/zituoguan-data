@@ -9,14 +9,13 @@ tags:
   - 客户关系管理（CRM）
 source_code_url: https://github.com/espocrm/espocrm
 demo_url: https://demo.espocrm.com/
-stargazers_count: 3683
-updated_at: '2026-11-28'
+stargazers_count: 3688
+updated_at: '2026-12-01'
 archived: false
 current_release:
-  tag: 10.1.4
-  published_at: '2026-11-19'
+  tag: 10.1.5
+  published_at: '2026-11-30'
 commit_history:
-  2025-12: 97
   2026-01: 95
   2026-02: 94
   2026-03: 164
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 107
   2026-09: 206
   2026-10: 152
-  2026-11: 165
+  2026-11: 167
+  2026-12: 6

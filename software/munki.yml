@@ -8,7 +8,7 @@ platforms:
 tags:
   - 部署自动化
 source_code_url: https://github.com/munki/munki
-stargazers_count: 3489
+stargazers_count: 3491
 updated_at: '2026-11-18'
 archived: false
 current_release:
@@ -23,3 +23,4 @@ commit_history:
   2026-09: 15
   2026-10: 35
   2026-11: 10
+  2026-12: 0

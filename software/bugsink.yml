@@ -9,14 +9,13 @@ platforms:
   - Docker
 tags:
   - 工单
-stargazers_count: 2219
-updated_at: '2026-11-27'
+stargazers_count: 2223
+updated_at: '2026-12-01'
 archived: false
 current_release:
   tag: 2.7.1
   published_at: '2026-11-26'
 commit_history:
-  2025-12: 5
   2026-01: 78
   2026-02: 39
   2026-03: 43
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 17
   2026-09: 63
   2026-10: 129
-  2026-11: 136
+  2026-11: 151
+  2026-12: 12

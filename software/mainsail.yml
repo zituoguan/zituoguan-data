@@ -9,14 +9,13 @@ platforms:
 tags:
   - 制造设备管理
 source_code_url: https://github.com/mainsail-crew/mainsail
-stargazers_count: 2255
+stargazers_count: 2256
 updated_at: '2026-11-26'
 archived: false
 current_release:
   tag: v2.19.0
   published_at: '2026-08-27'
 commit_history:
-  2025-12: 63
   2026-01: 37
   2026-02: 14
   2026-03: 7
@@ -28,3 +27,4 @@ commit_history:
   2026-09: 18
   2026-10: 29
   2026-11: 3
+  2026-12: 0

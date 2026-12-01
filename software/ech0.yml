@@ -11,14 +11,13 @@ tags:
   - 博客平台
   - 内容管理系统（CMS）
 demo_url: https://memo.vaaat.com/
-stargazers_count: 2140
+stargazers_count: 2139
 updated_at: '2026-11-29'
 archived: false
 current_release:
   tag: v6.0.0
   published_at: '2026-11-21'
 commit_history:
-  2025-12: 121
   2026-01: 30
   2026-02: 30
   2026-03: 391
@@ -30,3 +29,4 @@ commit_history:
   2026-09: 44
   2026-10: 63
   2026-11: 225
+  2026-12: 0

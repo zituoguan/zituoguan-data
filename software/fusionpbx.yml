@@ -8,14 +8,13 @@ platforms:
 tags:
   - 通信 - SIP
 source_code_url: https://github.com/fusionpbx/fusionpbx
-stargazers_count: 1099
-updated_at: '2026-11-27'
+stargazers_count: 1100
+updated_at: '2026-11-30'
 archived: false
 current_release:
   tag: 5.6.5
   published_at: '2026-09-21'
 commit_history:
-  2025-12: 30
   2026-01: 144
   2026-02: 75
   2026-03: 88
@@ -26,4 +25,5 @@ commit_history:
   2026-08: 85
   2026-09: 160
   2026-10: 76
-  2026-11: 250
+  2026-11: 255
+  2026-12: 0

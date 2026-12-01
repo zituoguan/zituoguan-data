@@ -10,13 +10,12 @@ tags:
 source_code_url: https://github.com/Zibbp/ganymede
 depends_3rdparty: true
 stargazers_count: 1029
-updated_at: '2026-11-26'
+updated_at: '2026-12-01'
 archived: false
 current_release:
   tag: v5.0.3
   published_at: '2026-11-15'
 commit_history:
-  2025-12: 61
   2026-01: 48
   2026-02: 93
   2026-03: 58
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 61
   2026-09: 136
   2026-10: 102
-  2026-11: 127
+  2026-11: 137
+  2026-12: 6

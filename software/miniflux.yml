@@ -10,14 +10,13 @@ platforms:
 tags:
   - RSS 阅读器
 source_code_url: https://github.com/miniflux/v2
-stargazers_count: 9991
+stargazers_count: 9994
 updated_at: '2026-11-29'
 archived: false
 current_release:
   tag: 2.3.6
   published_at: '2026-11-29'
 commit_history:
-  2025-12: 30
   2026-01: 56
   2026-02: 47
   2026-03: 93
@@ -29,3 +28,4 @@ commit_history:
   2026-09: 6
   2026-10: 50
   2026-11: 108
+  2026-12: 0

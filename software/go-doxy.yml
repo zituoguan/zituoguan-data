@@ -9,14 +9,13 @@ platforms:
   - Go
 tags:
   - Web 服务器
-stargazers_count: 4198
+stargazers_count: 4197
 updated_at: '2026-11-20'
 archived: false
 current_release:
   tag: v0.34.1
   published_at: '2026-11-24'
 commit_history:
-  2025-12: 90
   2026-01: 181
   2026-02: 111
   2026-03: 9
@@ -28,3 +27,4 @@ commit_history:
   2026-09: 33
   2026-10: 82
   2026-11: 27
+  2026-12: 0

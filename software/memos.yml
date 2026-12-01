@@ -10,14 +10,13 @@ tags:
   - 笔记工具
 source_code_url: https://github.com/usememos/memos
 demo_url: https://demo.usememos.com/explore
-stargazers_count: 64793
-updated_at: '2026-11-30'
+stargazers_count: 64820
+updated_at: '2026-12-01'
 archived: false
 current_release:
   tag: 26.11.3
   published_at: '2026-11-28'
 commit_history:
-  2025-12: 100
   2026-01: 113
   2026-02: 67
   2026-03: 106
@@ -28,4 +27,5 @@ commit_history:
   2026-08: 77
   2026-09: 107
   2026-10: 88
-  2026-11: 112
+  2026-11: 116
+  2026-12: 3

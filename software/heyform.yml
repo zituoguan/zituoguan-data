@@ -8,14 +8,13 @@ platforms:
 tags:
   - 投票和活动
 source_code_url: https://github.com/heyform/heyform
-stargazers_count: 9089
+stargazers_count: 9091
 updated_at: '2026-11-25'
 archived: false
 current_release:
   tag: v3.0.8
   published_at: '2026-11-23'
 commit_history:
-  2025-12: 0
   2026-01: 2
   2026-02: 0
   2026-03: 31
@@ -27,3 +26,4 @@ commit_history:
   2026-09: 14
   2026-10: 114
   2026-11: 182
+  2026-12: 0

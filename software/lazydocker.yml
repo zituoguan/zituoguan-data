@@ -8,7 +8,7 @@ platforms:
   - Go
 tags:
   - 容器
-stargazers_count: 53486
+stargazers_count: 53498
 updated_at: '2026-11-15'
 archived: false
 current_release:
@@ -22,3 +22,4 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 1
+  2026-12: 0

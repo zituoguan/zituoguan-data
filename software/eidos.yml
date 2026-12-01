@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 版本控制
-stargazers_count: 3217
-updated_at: '2026-11-28'
+stargazers_count: 3216
+updated_at: '2026-11-30'
 archived: false
 current_release:
-  tag: lite-v0.40.1
-  published_at: '2026-11-28'
+  tag: lite-v0.41.0
+  published_at: '2026-11-30'
 commit_history:
   2026-05: 111
   2026-06: 17
@@ -21,4 +21,5 @@ commit_history:
   2026-08: 333
   2026-09: 278
   2026-10: 237
-  2026-11: 525
+  2026-11: 541
+  2026-12: 0

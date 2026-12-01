@@ -8,7 +8,7 @@ platforms:
 tags:
   - 监控和状态页面
 source_code_url: https://github.com/henrygd/beszel
-stargazers_count: 27726
+stargazers_count: 27766
 updated_at: '2026-11-23'
 archived: false
 current_release:
@@ -23,3 +23,4 @@ commit_history:
   2026-09: 165
   2026-10: 117
   2026-11: 93
+  2026-12: 0

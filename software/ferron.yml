@@ -10,7 +10,7 @@ platforms:
   - deb
 tags:
   - Web 服务器
-stargazers_count: 2240
+stargazers_count: 2242
 updated_at: '2026-11-29'
 archived: false
 current_release:
@@ -25,3 +25,4 @@ commit_history:
   2026-09: 217
   2026-10: 175
   2026-11: 93
+  2026-12: 0
