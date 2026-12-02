@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 通信 - 电子邮件 - 完整解决方案
-stargazers_count: 931
-updated_at: '2026-12-01'
+stargazers_count: 932
+updated_at: '2026-12-02'
 archived: false
 current_release:
-  tag: 1.0.0-beta.4
-  published_at: '2026-12-01'
+  tag: 1.0.0-beta.9
+  published_at: '2026-12-02'
 commit_history:
   2026-05: 5
   2026-06: 5
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 6
   2026-10: 3
   2026-11: 19
-  2026-12: 1
+  2026-12: 16

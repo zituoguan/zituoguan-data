@@ -13,12 +13,12 @@ tags:
   - 企业资源规划（ERP）
   - 任务管理和待办清单
 demo_url: https://demo.gauzy.co
-stargazers_count: 8914
-updated_at: '2026-12-01'
+stargazers_count: 8917
+updated_at: '2026-12-02'
 archived: false
 current_release:
-  tag: v111.320.0
-  published_at: '2026-12-01'
+  tag: v111.324.0
+  published_at: '2026-12-02'
 commit_history:
   2026-01: 179
   2026-02: 190
@@ -31,4 +31,4 @@ commit_history:
   2026-09: 662
   2026-10: 3942
   2026-11: 4342
-  2026-12: 15
+  2026-12: 67

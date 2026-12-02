@@ -10,12 +10,12 @@ platforms:
   - Go
 tags:
   - 相册
-stargazers_count: 30701
-updated_at: '2026-12-01'
+stargazers_count: 30743
+updated_at: '2026-12-02'
 archived: false
 current_release:
-  tag: photos-v1.3.71
-  published_at: '2026-11-30'
+  tag: ente-cli-v0.4.7
+  published_at: '2026-12-02'
 commit_history:
   2026-01: 1387
   2026-02: 1140
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 2155
   2026-10: 2242
   2026-11: 647
-  2026-12: 19
+  2026-12: 47

@@ -9,8 +9,8 @@ platforms:
   - Docker
 tags:
   - 文档管理 - 电子书
-stargazers_count: 6915
-updated_at: '2026-11-30'
+stargazers_count: 6940
+updated_at: '2026-12-02'
 archived: false
 current_release:
   tag: v3.11.0
@@ -22,5 +22,5 @@ commit_history:
   2026-08: 206
   2026-09: 158
   2026-10: 202
-  2026-11: 222
-  2026-12: 0
+  2026-11: 230
+  2026-12: 17

@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - 地图和全球定位系统（GPS）
-stargazers_count: 1513
-updated_at: '2026-11-30'
+stargazers_count: 1514
+updated_at: '2026-12-02'
 archived: false
 current_release:
   tag: v2.5.1
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 64
   2026-10: 87
   2026-11: 97
-  2026-12: 0
+  2026-12: 1

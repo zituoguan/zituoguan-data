@@ -8,12 +8,12 @@ platforms:
   - Python
 tags:
   - 文档管理 - 电子书
-stargazers_count: 311
-updated_at: '2026-11-30'
+stargazers_count: 312
+updated_at: '2026-12-02'
 archived: false
 current_release:
-  tag: v7.4
-  published_at: '2026-11-24'
+  tag: v7.5.1
+  published_at: '2026-12-02'
 commit_history:
   2026-05: 40
   2026-06: 34
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 48
   2026-10: 75
   2026-11: 132
-  2026-12: 0
+  2026-12: 4

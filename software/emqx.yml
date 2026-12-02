@@ -10,8 +10,8 @@ tags:
   - 物联网（IoT）
 source_code_url: https://github.com/emqx/emqx
 demo_url: https://www.emqx.com/en/mqtt/public-mqtt5-broker
-stargazers_count: 16970
-updated_at: '2026-11-23'
+stargazers_count: 16972
+updated_at: '2026-12-01'
 archived: false
 current_release:
   tag: e5.9.4
@@ -26,6 +26,6 @@ commit_history:
   2026-07: 838
   2026-08: 878
   2026-09: 1315
-  2026-10: 1197
-  2026-11: 533
-  2026-12: 0
+  2026-10: 1200
+  2026-11: 661
+  2026-12: 22

@@ -8,8 +8,8 @@ platforms:
 tags:
   - 配置管理
 source_code_url: https://github.com/OpenPrinting/cups
-stargazers_count: 1807
-updated_at: '2026-11-30'
+stargazers_count: 1808
+updated_at: '2026-12-02'
 archived: false
 current_release:
   tag: v2.4.20
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 50
   2026-10: 111
   2026-11: 78
-  2026-12: 0
+  2026-12: 8

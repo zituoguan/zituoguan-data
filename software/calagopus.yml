@@ -10,7 +10,7 @@ platforms:
   - deb
 tags:
   - 游戏 - 管理工具和控制面板
-stargazers_count: 940
+stargazers_count: 945
 updated_at: '2026-12-01'
 archived: false
 current_release:
@@ -25,4 +25,4 @@ commit_history:
   2026-09: 173
   2026-10: 139
   2026-11: 134
-  2026-12: 1
+  2026-12: 10

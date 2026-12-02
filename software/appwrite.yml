@@ -8,12 +8,12 @@ platforms:
 tags:
   - 软件开发 - 低代码
 source_code_url: https://github.com/appwrite/appwrite
-stargazers_count: 58704
-updated_at: '2026-12-01'
+stargazers_count: 58764
+updated_at: '2026-12-02'
 archived: false
 current_release:
-  tag: 2.7.4
-  published_at: '2026-11-19'
+  tag: 2.7.5
+  published_at: '2026-12-02'
 commit_history:
   2026-01: 532
   2026-02: 909
@@ -24,6 +24,6 @@ commit_history:
   2026-07: 1191
   2026-08: 1951
   2026-09: 4140
-  2026-10: 4872
-  2026-11: 5757
-  2026-12: 37
+  2026-10: 4873
+  2026-11: 5766
+  2026-12: 359

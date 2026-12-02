@@ -10,7 +10,7 @@ tags:
   - 数据库管理
   - 内容管理系统（CMS）
 stargazers_count: 187
-updated_at: '2026-11-27'
+updated_at: '2026-12-02'
 archived: false
 current_release:
   tag: v12.0.29
@@ -24,4 +24,4 @@ commit_history:
   2026-09: 8
   2026-10: 63
   2026-11: 28
-  2026-12: 0
+  2026-12: 6

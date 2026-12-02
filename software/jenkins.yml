@@ -8,7 +8,7 @@ platforms:
 tags:
   - 持续集成和持续部署
 source_code_url: https://github.com/jenkinsci/jenkins/
-stargazers_count: 26835
+stargazers_count: 26844
 updated_at: '2026-12-01'
 archived: false
 current_release:
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 98
   2026-10: 107
   2026-11: 193
-  2026-12: 2
+  2026-12: 9

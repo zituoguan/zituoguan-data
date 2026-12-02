@@ -9,8 +9,8 @@ platforms:
   - Docker
 tags:
   - 身份管理 - 单点登录（SSO）
-stargazers_count: 14998
-updated_at: '2026-12-01'
+stargazers_count: 15013
+updated_at: '2026-12-02'
 archived: false
 current_release:
   tag: v4.33.0
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 213
   2026-10: 236
   2026-11: 237
-  2026-12: 5
+  2026-12: 9

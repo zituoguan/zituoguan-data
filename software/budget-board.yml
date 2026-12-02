@@ -9,11 +9,11 @@ platforms:
 tags:
   - 财务与预算管理
 stargazers_count: 908
-updated_at: '2026-11-30'
+updated_at: '2026-12-02'
 archived: false
 current_release:
-  tag: v3.9.2
-  published_at: '2026-11-21'
+  tag: v3.9.3
+  published_at: '2026-12-02'
 commit_history:
   2026-05: 24
   2026-06: 38
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 22
   2026-10: 40
   2026-11: 27
-  2026-12: 0
+  2026-12: 1

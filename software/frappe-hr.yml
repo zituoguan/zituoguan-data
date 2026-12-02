@@ -10,8 +10,8 @@ platforms:
   - Node.js
 tags:
   - 人力资源管理（HRM）
-stargazers_count: 9145
-updated_at: '2026-12-01'
+stargazers_count: 9167
+updated_at: '2026-12-02'
 archived: false
 current_release:
   tag: v16.60.1
@@ -27,5 +27,5 @@ commit_history:
   2026-08: 124
   2026-09: 170
   2026-10: 237
-  2026-11: 160
-  2026-12: 3
+  2026-11: 162
+  2026-12: 151

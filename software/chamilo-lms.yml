@@ -9,7 +9,7 @@ tags:
   - 在线学习与课程
 source_code_url: https://github.com/chamilo/chamilo-lms
 stargazers_count: 1032
-updated_at: '2026-12-01'
+updated_at: '2026-12-02'
 archived: false
 current_release:
   tag: v3.0.2
@@ -25,5 +25,5 @@ commit_history:
   2026-08: 677
   2026-09: 546
   2026-10: 480
-  2026-11: 1576
-  2026-12: 10
+  2026-11: 1677
+  2026-12: 92

@@ -8,12 +8,12 @@ platforms:
 tags:
   - 持续集成和持续部署
 source_code_url: https://github.com/argoproj/argo-cd
-stargazers_count: 24730
-updated_at: '2026-12-01'
+stargazers_count: 24737
+updated_at: '2026-12-02'
 archived: false
 current_release:
-  tag: v3.6.3
-  published_at: '2026-11-24'
+  tag: v3.6.4
+  published_at: '2026-12-02'
 commit_history:
   2026-05: 208
   2026-06: 206
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 248
   2026-10: 272
   2026-11: 248
-  2026-12: 9
+  2026-12: 26

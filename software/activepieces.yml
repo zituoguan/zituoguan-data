@@ -8,12 +8,12 @@ platforms:
 tags:
   - 自动化
 source_code_url: https://github.com/activepieces/activepieces
-stargazers_count: 25818
-updated_at: '2026-12-01'
+stargazers_count: 25844
+updated_at: '2026-12-02'
 archived: false
 current_release:
-  tag: 0.94.0
-  published_at: '2026-11-25'
+  tag: 0.94.0-hotfix.1
+  published_at: '2026-12-01'
 commit_history:
   2026-01: 355
   2026-02: 191
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 392
   2026-10: 587
   2026-11: 509
-  2026-12: 12
+  2026-12: 50

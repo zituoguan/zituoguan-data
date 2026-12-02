@@ -9,8 +9,8 @@ tags:
   - 内容管理系统（CMS）
 source_code_url: https://github.com/elabftw/elabftw
 demo_url: https://demo.elabftw.net
-stargazers_count: 1505
-updated_at: '2026-11-30'
+stargazers_count: 1506
+updated_at: '2026-12-01'
 archived: false
 current_release:
   tag: 6.1.1
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 76
   2026-10: 89
   2026-11: 98
-  2026-12: 0
+  2026-12: 1

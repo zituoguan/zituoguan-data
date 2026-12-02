@@ -9,8 +9,8 @@ platforms:
   - Docker
 tags:
   - 视频监控
-stargazers_count: 4734
-updated_at: '2026-11-30'
+stargazers_count: 4738
+updated_at: '2026-12-02'
 archived: false
 current_release:
   tag: 0.45.0b1
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 6
   2026-10: 89
   2026-11: 71
-  2026-12: 0
+  2026-12: 2

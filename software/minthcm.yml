@@ -9,11 +9,11 @@ platforms:
 tags:
   - 人力资源管理（HRM）
 stargazers_count: 441
-updated_at: '2026-11-06'
+updated_at: '2026-12-01'
 archived: false
 current_release:
-  tag: 4.3.6
-  published_at: '2026-11-06'
+  tag: 4.3.7
+  published_at: '2026-12-01'
 commit_history:
   2026-01: 2
   2026-02: 0
@@ -25,5 +25,5 @@ commit_history:
   2026-08: 2
   2026-09: 1
   2026-10: 7
-  2026-11: 25
-  2026-12: 0
+  2026-11: 37
+  2026-12: 30

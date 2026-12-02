@@ -9,11 +9,11 @@ platforms:
 tags:
   - 数据库管理
 stargazers_count: 916
-updated_at: '2026-12-01'
+updated_at: '2026-12-02'
 archived: false
 current_release:
-  tag: 0.21.0
-  published_at: '2026-11-28'
+  tag: 0.21.1.2
+  published_at: '2026-12-01'
 commit_history:
   2026-05: 208
   2026-06: 156
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 157
   2026-10: 82
   2026-11: 65
-  2026-12: 4
+  2026-12: 16
