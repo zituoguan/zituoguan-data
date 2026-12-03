@@ -9,8 +9,8 @@ tags:
   - 相册
 source_code_url: https://github.com/immich-app/immich
 demo_url: https://github.com/immich-app/immich#demo
-stargazers_count: 120719
-updated_at: '2026-12-02'
+stargazers_count: 120804
+updated_at: '2026-12-03'
 archived: false
 current_release:
   tag: v3.4.2
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 217
   2026-10: 287
   2026-11: 364
-  2026-12: 20
+  2026-12: 45

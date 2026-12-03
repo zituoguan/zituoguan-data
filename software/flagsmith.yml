@@ -9,12 +9,12 @@ platforms:
 tags:
   - 软件开发 - 功能开关
 source_code_url: https://github.com/flagsmith/flagsmith
-stargazers_count: 10611
-updated_at: '2026-12-02'
+stargazers_count: 10613
+updated_at: '2026-12-03'
 archived: false
 current_release:
-  tag: v2.296.0
-  published_at: '2026-12-01'
+  tag: v2.297.1
+  published_at: '2026-12-03'
 commit_history:
   2026-01: 98
   2026-02: 96
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 129
   2026-10: 112
   2026-11: 203
-  2026-12: 15
+  2026-12: 28

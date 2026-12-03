@@ -8,8 +8,8 @@ platforms:
   - Node.js
 tags:
   - 自动化
-stargazers_count: 5885
-updated_at: '2026-11-28'
+stargazers_count: 5887
+updated_at: '2026-12-03'
 archived: false
 current_release:
   tag: v0.9.149
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 10
   2026-10: 18
   2026-11: 33
-  2026-12: 0
+  2026-12: 1

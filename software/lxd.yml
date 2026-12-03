@@ -8,12 +8,12 @@ platforms:
 tags:
   - 容器
 source_code_url: https://github.com/canonical/lxd
-stargazers_count: 4862
-updated_at: '2026-12-02'
+stargazers_count: 4864
+updated_at: '2026-12-03'
 archived: false
 current_release:
-  tag: lxd-6.10.2
-  published_at: '2026-11-26'
+  tag: lxd-6.10.3
+  published_at: '2026-12-03'
 commit_history:
   2026-04: 943
   2026-05: 697
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 757
   2026-10: 690
   2026-11: 344
-  2026-12: 9
+  2026-12: 15

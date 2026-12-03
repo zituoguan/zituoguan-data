@@ -8,8 +8,8 @@ platforms:
   - TypeScript
 tags:
   - 生成式人工智能（GenAI）
-stargazers_count: 1390
-updated_at: '2026-12-02'
+stargazers_count: 1391
+updated_at: '2026-12-03'
 archived: false
 current_release:
   tag: '2.261125204708'
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 0
   2026-10: 2
   2026-11: 19
-  2026-12: 1
+  2026-12: 8

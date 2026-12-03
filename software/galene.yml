@@ -8,8 +8,8 @@ platforms:
 tags:
   - 通信 - 视频会议
 source_code_url: https://github.com/jech/galene
-stargazers_count: 1455
-updated_at: '2026-11-20'
+stargazers_count: 1457
+updated_at: '2026-12-03'
 archived: false
 commit_history:
   2026-01: 0
@@ -22,5 +22,5 @@ commit_history:
   2026-08: 2
   2026-09: 11
   2026-10: 9
-  2026-11: 38
-  2026-12: 0
+  2026-11: 39
+  2026-12: 4

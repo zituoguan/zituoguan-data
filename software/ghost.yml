@@ -8,12 +8,12 @@ platforms:
 tags:
   - 博客平台
 source_code_url: https://github.com/TryGhost/Ghost
-stargazers_count: 55970
-updated_at: '2026-12-02'
+stargazers_count: 55972
+updated_at: '2026-12-03'
 archived: false
 current_release:
-  tag: v6.80.0
-  published_at: '2026-12-01'
+  tag: v6.81.0
+  published_at: '2026-12-03'
 commit_history:
   2026-01: 248
   2026-02: 413
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 636
   2026-10: 1115
   2026-11: 913
-  2026-12: 130
+  2026-12: 249

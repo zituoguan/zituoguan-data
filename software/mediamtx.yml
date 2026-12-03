@@ -10,12 +10,12 @@ tags:
   - 流媒体 - 多媒体流媒体
 source_code_url: https://github.com/bluenviron/mediamtx
 related_software_url: https://mediamtx.org/docs/kickoff/introduction
-stargazers_count: 20826
-updated_at: '2026-12-02'
+stargazers_count: 20831
+updated_at: '2026-12-03'
 archived: false
 current_release:
-  tag: v1.22.0
-  published_at: '2026-12-02'
+  tag: v1.22.1
+  published_at: '2026-12-03'
 commit_history:
   2026-01: 51
   2026-02: 75
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 71
   2026-10: 91
   2026-11: 105
-  2026-12: 8
+  2026-12: 15

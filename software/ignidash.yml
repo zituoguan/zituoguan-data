@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - 财务与预算管理
-stargazers_count: 307
-updated_at: '2026-11-26'
+stargazers_count: 308
+updated_at: '2026-12-02'
 archived: false
 commit_history:
   2026-05: 6
@@ -19,7 +19,7 @@ commit_history:
   2026-09: 0
   2026-10: 1
   2026-11: 31
-  2026-12: 0
+  2026-12: 4
 current_release:
   tag: v0.4.0
   published_at: '2026-11-25'

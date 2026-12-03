@@ -10,12 +10,12 @@ tags:
   - 财务与预算管理
 source_code_url: https://github.com/firefly-iii/firefly-iii
 demo_url: https://demo.firefly-iii.org/
-stargazers_count: 25393
+stargazers_count: 25397
 updated_at: '2026-12-01'
 archived: false
 current_release:
-  tag: develop-20261202
-  published_at: '2026-12-02'
+  tag: develop-20261203
+  published_at: '2026-12-03'
 commit_history:
   2026-01: 291
   2026-02: 320

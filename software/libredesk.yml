@@ -10,12 +10,12 @@ platforms:
   - Node.js
 tags:
   - 工单
-stargazers_count: 3247
-updated_at: '2026-12-01'
+stargazers_count: 3250
+updated_at: '2026-12-03'
 archived: false
 demo_url: https://demo.libredesk.io
 current_release:
-  tag: v2.10.0-rc.4
+  tag: v2.10.0
   published_at: '2026-12-02'
 commit_history:
   2026-01: 69
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 285
   2026-10: 236
   2026-11: 125
-  2026-12: 4
+  2026-12: 5

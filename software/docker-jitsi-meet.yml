@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 容器
-stargazers_count: 3641
-updated_at: '2026-11-24'
+stargazers_count: 3640
+updated_at: '2026-12-03'
 archived: false
 current_release:
-  tag: stable-11509-1
-  published_at: '2026-11-20'
+  tag: stable-11509-2
+  published_at: '2026-12-03'
 commit_history:
   2026-05: 4
   2026-06: 15
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 20
   2026-10: 12
   2026-11: 12
-  2026-12: 0
+  2026-12: 4
