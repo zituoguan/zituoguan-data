@@ -12,7 +12,7 @@ tags:
   - PaaS
 source_code_url: https://github.com/dokku/dokku
 stargazers_count: 32251
-updated_at: '2026-12-03'
+updated_at: '2026-12-04'
 archived: false
 current_release:
   tag: v0.38.34
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 217
   2026-10: 224
   2026-11: 285
-  2026-12: 40
+  2026-12: 48

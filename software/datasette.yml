@@ -9,8 +9,8 @@ platforms:
 tags:
   - 数据库管理
 source_code_url: https://github.com/simonw/datasette
-stargazers_count: 11762
-updated_at: '2026-12-03'
+stargazers_count: 11769
+updated_at: '2026-12-04'
 archived: false
 current_release:
   tag: 1.0a47
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 143
   2026-10: 10
   2026-11: 477
-  2026-12: 80
+  2026-12: 105

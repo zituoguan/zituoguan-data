@@ -10,7 +10,7 @@ tags:
   - 流媒体 - 多媒体流媒体
 source_code_url: https://github.com/xbmc/xbmc
 stargazers_count: 21591
-updated_at: '2026-12-03'
+updated_at: '2026-12-04'
 archived: false
 current_release:
   tag: 22.0rc2-Piers
@@ -25,6 +25,6 @@ commit_history:
   2026-07: 336
   2026-08: 630
   2026-09: 652
-  2026-10: 1011
+  2026-10: 1012
   2026-11: 1082
-  2026-12: 116
+  2026-12: 117

@@ -10,12 +10,12 @@ tags:
   - 文档管理 - 电子书
 source_code_url: https://github.com/kovidgoyal/calibre
 demo_url: https://calibre-ebook.com/demo
-stargazers_count: 26618
-updated_at: '2026-12-03'
+stargazers_count: 26622
+updated_at: '2026-12-04'
 archived: false
 current_release:
-  tag: v9.19.0
-  published_at: '2026-11-21'
+  tag: v9.20.0
+  published_at: '2026-12-04'
 commit_history:
   2026-01: 406
   2026-02: 151
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 259
   2026-10: 510
   2026-11: 425
-  2026-12: 44
+  2026-12: 53

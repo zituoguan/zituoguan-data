@@ -9,12 +9,12 @@ platforms:
 tags:
   - 分析
 source_code_url: https://github.com/metabase/metabase
-stargazers_count: 50782
-updated_at: '2026-12-03'
+stargazers_count: 50787
+updated_at: '2026-12-04'
 archived: false
 current_release:
-  tag: v0.65.7
-  published_at: '2026-11-29'
+  tag: v0.66.0-beta
+  published_at: '2026-12-04'
 commit_history:
   2026-01: 482
   2026-02: 492
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 666
   2026-10: 934
   2026-11: 862
-  2026-12: 249
+  2026-12: 270

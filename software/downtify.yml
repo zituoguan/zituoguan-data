@@ -9,8 +9,8 @@ platforms:
 tags:
   - 媒体管理
 depends_3rdparty: true
-stargazers_count: 1238
-updated_at: '2026-12-03'
+stargazers_count: 1244
+updated_at: '2026-12-04'
 archived: false
 current_release:
   tag: 3.15.0
@@ -24,4 +24,4 @@ commit_history:
   2026-09: 292
   2026-10: 274
   2026-11: 458
-  2026-12: 84
+  2026-12: 99

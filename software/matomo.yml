@@ -8,8 +8,8 @@ platforms:
 tags:
   - 分析
 source_code_url: https://github.com/matomo-org/matomo
-stargazers_count: 22088
-updated_at: '2026-12-03'
+stargazers_count: 22090
+updated_at: '2026-12-04'
 archived: false
 current_release:
   tag: 6.1.0-b2.20261203180510
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 114
   2026-10: 115
   2026-11: 134
-  2026-12: 25
+  2026-12: 27

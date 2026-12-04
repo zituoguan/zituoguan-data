@@ -11,7 +11,7 @@ platforms:
 tags:
   - 身份管理 - 单点登录（SSO）
 stargazers_count: 15020
-updated_at: '2026-12-03'
+updated_at: '2026-12-04'
 archived: false
 current_release:
   tag: v1.46.0
@@ -24,4 +24,4 @@ commit_history:
   2026-09: 104
   2026-10: 187
   2026-11: 146
-  2026-12: 16
+  2026-12: 32

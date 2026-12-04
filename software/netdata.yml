@@ -11,8 +11,8 @@ platforms:
 tags:
   - 监控和状态页面
   - 指标采集
-stargazers_count: 81770
-updated_at: '2026-12-03'
+stargazers_count: 81774
+updated_at: '2026-12-04'
 archived: false
 current_release:
   tag: v2.13.0
@@ -25,4 +25,4 @@ commit_history:
   2026-09: 322
   2026-10: 373
   2026-11: 482
-  2026-12: 71
+  2026-12: 91

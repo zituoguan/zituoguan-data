@@ -9,7 +9,7 @@ platforms:
 tags:
   - 通信 - 社交网络和论坛
 stargazers_count: 3020
-updated_at: '2026-12-03'
+updated_at: '2026-12-04'
 archived: false
 current_release:
   tag: authling/v0.5.0
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 445
   2026-10: 488
   2026-11: 397
-  2026-12: 46
+  2026-12: 48

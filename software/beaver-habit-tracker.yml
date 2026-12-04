@@ -10,7 +10,7 @@ tags:
   - 工时记录
 demo_url: https://beaverhabits.com/demo
 stargazers_count: 1869
-updated_at: '2026-11-30'
+updated_at: '2026-12-04'
 archived: false
 current_release:
   tag: v0.10.1
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 1
   2026-10: 3
   2026-11: 4
-  2026-12: 0
+  2026-12: 1

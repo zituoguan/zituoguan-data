@@ -9,7 +9,7 @@ platforms:
 tags:
   - 文档管理 - 电子书
 stargazers_count: 312
-updated_at: '2026-12-03'
+updated_at: '2026-12-04'
 archived: false
 current_release:
   tag: v7.5.1
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 48
   2026-10: 75
   2026-11: 132
-  2026-12: 8
+  2026-12: 9

@@ -9,7 +9,7 @@ platforms:
 tags:
   - 媒体管理
 stargazers_count: 7927
-updated_at: '2026-12-03'
+updated_at: '2026-12-04'
 archived: false
 current_release:
   tag: v0.25.0
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 200
   2026-10: 277
   2026-11: 260
-  2026-12: 8
+  2026-12: 11

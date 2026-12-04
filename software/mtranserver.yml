@@ -9,7 +9,7 @@ platforms:
 tags:
   - 版本控制
 stargazers_count: 4768
-updated_at: '2026-12-03'
+updated_at: '2026-12-04'
 archived: false
 commit_history:
   2026-05: 0
@@ -19,7 +19,7 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 50
-  2026-12: 72
+  2026-12: 84
 current_release:
-  tag: v5.6.3
-  published_at: '2026-12-02'
+  tag: v5.7.1
+  published_at: '2026-12-04'
