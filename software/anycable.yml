@@ -11,7 +11,7 @@ tags:
 source_code_url: https://github.com/anycable/anycable
 demo_url: https://demo.anycable.io
 stargazers_count: 2395
-updated_at: '2026-11-27'
+updated_at: '2026-12-04'
 archived: false
 current_release:
   tag: v1.6.22
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 9
   2026-10: 23
   2026-11: 45
-  2026-12: 0
+  2026-12: 2

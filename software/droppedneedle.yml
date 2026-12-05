@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - 流媒体 - 音频流媒体
-stargazers_count: 1622
-updated_at: '2026-12-04'
+stargazers_count: 1633
+updated_at: '2026-12-05'
 archived: false
 current_release:
   tag: v3.3.0
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 182
   2026-10: 1613
   2026-11: 851
-  2026-12: 88
+  2026-12: 152

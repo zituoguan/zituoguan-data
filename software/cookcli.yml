@@ -8,8 +8,8 @@ platforms:
   - Rust
 tags:
   - 食谱管理
-stargazers_count: 1459
-updated_at: '2026-12-01'
+stargazers_count: 1461
+updated_at: '2026-12-04'
 archived: false
 current_release:
   tag: v0.42.0
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 193
   2026-10: 145
   2026-11: 44
-  2026-12: 11
+  2026-12: 12

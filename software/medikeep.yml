@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - 健康和健身
-stargazers_count: 565
-updated_at: '2026-12-02'
+stargazers_count: 567
+updated_at: '2026-12-04'
 archived: false
 current_release:
   tag: v0.75.0
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 50
   2026-10: 66
   2026-11: 79
-  2026-12: 5
+  2026-12: 6

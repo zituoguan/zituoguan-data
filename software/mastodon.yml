@@ -9,7 +9,7 @@ tags:
   - 通信 - 社交网络和论坛
 source_code_url: https://github.com/mastodon/mastodon
 related_software_url: https://github.com/hyperupcall/awesome-mastodon
-stargazers_count: 50663
+stargazers_count: 50676
 updated_at: '2026-12-04'
 archived: false
 current_release:
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 307
   2026-10: 447
   2026-11: 426
-  2026-12: 60
+  2026-12: 66

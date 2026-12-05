@@ -9,7 +9,7 @@ platforms:
 tags:
   - 流媒体 - 音频流媒体
 stargazers_count: 149
-updated_at: '2026-12-03'
+updated_at: '2026-12-04'
 archived: false
 current_release:
   tag: v1.2.14-olax
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 133
   2026-10: 57
   2026-11: 25
-  2026-12: 2
+  2026-12: 3

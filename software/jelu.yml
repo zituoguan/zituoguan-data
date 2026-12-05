@@ -10,11 +10,11 @@ platforms:
 tags:
   - 书签和链接分享
 stargazers_count: 757
-updated_at: '2026-12-01'
+updated_at: '2026-12-04'
 archived: false
 current_release:
-  tag: v0.89.0
-  published_at: '2026-12-01'
+  tag: v0.90.3
+  published_at: '2026-12-04'
 commit_history:
   2026-01: 6
   2026-02: 4
@@ -26,5 +26,5 @@ commit_history:
   2026-08: 8
   2026-09: 21
   2026-10: 18
-  2026-11: 3
-  2026-12: 3
+  2026-11: 4
+  2026-12: 18

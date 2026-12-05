@@ -8,12 +8,12 @@ platforms:
   - TypeScript
 tags:
   - 监控和状态页面
-stargazers_count: 470
-updated_at: '2026-10-20'
+stargazers_count: 469
+updated_at: '2026-12-04'
 archived: false
 current_release:
-  tag: v1.0-rc2
-  published_at: '2026-09-03'
+  tag: v1.0-rc3
+  published_at: '2026-12-04'
 commit_history:
   2026-05: 198
   2026-06: 57
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 34
   2026-10: 9
   2026-11: 0
-  2026-12: 0
+  2026-12: 2

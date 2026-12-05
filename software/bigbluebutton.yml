@@ -8,12 +8,12 @@ platforms:
 tags:
   - 通信 - 视频会议
 source_code_url: https://github.com/bigbluebutton/bigbluebutton
-stargazers_count: 9297
+stargazers_count: 9295
 updated_at: '2026-12-04'
 archived: false
 current_release:
-  tag: v4.0.5
-  published_at: '2026-12-01'
+  tag: v3.0.43
+  published_at: '2026-12-04'
 commit_history:
   2026-01: 183
   2026-02: 96
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 331
   2026-10: 940
   2026-11: 656
-  2026-12: 44
+  2026-12: 75

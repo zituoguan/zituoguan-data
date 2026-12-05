@@ -10,11 +10,11 @@ tags:
   - 分析
 source_code_url: https://github.com/Countly/countly-server
 stargazers_count: 5930
-updated_at: '2026-12-03'
+updated_at: '2026-12-04'
 archived: false
 current_release:
-  tag: 25.03.60
-  published_at: '2026-11-25'
+  tag: 25.03.61
+  published_at: '2026-12-04'
 commit_history:
   2026-01: 162
   2026-02: 105
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 162
   2026-10: 431
   2026-11: 330
-  2026-12: 2
+  2026-12: 5

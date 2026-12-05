@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - AI 个人助手
-stargazers_count: 6428
+stargazers_count: 6427
 updated_at: '2026-12-04'
 archived: false
 current_release:
-  tag: v1.1.5-beta.3
-  published_at: '2026-11-30'
+  tag: v1.1.5
+  published_at: '2026-12-04'
 commit_history:
   2026-05: 105
   2026-06: 141
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 327
   2026-10: 287
   2026-11: 98
-  2026-12: 18
+  2026-12: 19

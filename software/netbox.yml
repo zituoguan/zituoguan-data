@@ -9,7 +9,7 @@ tags:
   - 配置管理数据库
 demo_url: https://demo.netbox.dev/
 source_code_url: https://github.com/netbox-community/netbox
-stargazers_count: 22019
+stargazers_count: 22029
 updated_at: '2026-12-04'
 archived: false
 current_release:
@@ -24,4 +24,4 @@ commit_history:
   2026-09: 71
   2026-10: 144
   2026-11: 130
-  2026-12: 20
+  2026-12: 22

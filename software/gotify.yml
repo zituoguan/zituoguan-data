@@ -11,11 +11,11 @@ tags:
 source_code_url: https://github.com/gotify/server
 related_software_url: https://github.com/gotify/android
 stargazers_count: 16254
-updated_at: '2026-12-02'
+updated_at: '2026-12-04'
 archived: false
 current_release:
-  tag: v3.1.1
-  published_at: '2026-09-15'
+  tag: v3.2.0
+  published_at: '2026-12-04'
 commit_history:
   2026-01: 13
   2026-02: 10
@@ -27,5 +27,5 @@ commit_history:
   2026-08: 26
   2026-09: 22
   2026-10: 34
-  2026-11: 38
-  2026-12: 2
+  2026-11: 40
+  2026-12: 12

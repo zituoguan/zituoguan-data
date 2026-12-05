@@ -9,7 +9,7 @@ platforms:
 tags:
   - 笔记工具
   - 知识管理
-stargazers_count: 17020
+stargazers_count: 17023
 updated_at: '2026-12-04'
 archived: false
 current_release:
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 216
   2026-10: 137
   2026-11: 142
-  2026-12: 17
+  2026-12: 19

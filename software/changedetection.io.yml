@@ -9,7 +9,7 @@ platforms:
 tags:
   - 自动化
 source_code_url: https://github.com/dgtlmoon/changedetection.io
-stargazers_count: 36218
+stargazers_count: 36230
 updated_at: '2026-12-04'
 archived: false
 current_release:
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 124
   2026-10: 115
   2026-11: 183
-  2026-12: 60
+  2026-12: 62

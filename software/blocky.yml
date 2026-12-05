@@ -9,12 +9,12 @@ platforms:
 tags:
   - DNS
 source_code_url: https://github.com/0xERR0R/blocky
-stargazers_count: 7285
-updated_at: '2026-12-01'
+stargazers_count: 7289
+updated_at: '2026-12-04'
 archived: false
 current_release:
-  tag: v0.37.0
-  published_at: '2026-11-21'
+  tag: v0.38.0
+  published_at: '2026-12-04'
 commit_history:
   2026-01: 15
   2026-02: 10
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 29
   2026-10: 37
   2026-11: 65
-  2026-12: 2
+  2026-12: 11

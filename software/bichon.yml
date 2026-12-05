@@ -9,7 +9,7 @@ platforms:
   - Docker
 tags:
   - 档案和数字保存
-stargazers_count: 2127
+stargazers_count: 2129
 updated_at: '2026-12-04'
 archived: false
 current_release:
@@ -24,4 +24,4 @@ commit_history:
   2026-09: 34
   2026-10: 74
   2026-11: 113
-  2026-12: 22
+  2026-12: 23
