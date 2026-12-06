@@ -8,8 +8,8 @@ platforms:
   - TypeScript
 tags:
   - 媒体管理
-stargazers_count: 7930
-updated_at: '2026-12-04'
+stargazers_count: 7947
+updated_at: '2026-12-05'
 archived: false
 current_release:
   tag: v0.25.0
@@ -21,5 +21,5 @@ commit_history:
   2026-08: 120
   2026-09: 200
   2026-10: 277
-  2026-11: 260
-  2026-12: 11
+  2026-11: 281
+  2026-12: 38

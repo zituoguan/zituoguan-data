@@ -10,11 +10,11 @@ tags:
   - 物联网（IoT）
 source_code_url: https://github.com/GladysAssistant/Gladys
 stargazers_count: 3291
-updated_at: '2026-12-04'
+updated_at: '2026-12-05'
 archived: false
 current_release:
-  tag: v5.3.6
-  published_at: '2026-11-29'
+  tag: v5.3.7
+  published_at: '2026-12-05'
 commit_history:
   2026-01: 15
   2026-02: 12
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 58
   2026-10: 100
   2026-11: 117
-  2026-12: 13
+  2026-12: 15

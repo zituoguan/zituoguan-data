@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - 通信 - 社交网络和论坛
-stargazers_count: 3025
-updated_at: '2026-12-04'
+stargazers_count: 3027
+updated_at: '2026-12-05'
 archived: false
 current_release:
   tag: authling/v0.6.0
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 445
   2026-10: 488
   2026-11: 397
-  2026-12: 54
+  2026-12: 57

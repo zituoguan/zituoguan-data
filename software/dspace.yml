@@ -9,7 +9,7 @@ tags:
   - 文档管理 - 机构知识库和数字图书馆
 source_code_url: https://github.com/DSpace/DSpace
 stargazers_count: 1120
-updated_at: '2026-12-03'
+updated_at: '2026-12-05'
 archived: false
 current_release:
   tag: dspace-9.4
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 257
   2026-10: 58
   2026-11: 40
-  2026-12: 4
+  2026-12: 22

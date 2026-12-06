@@ -9,11 +9,11 @@ platforms:
 tags:
   - 容器
 stargazers_count: 418
-updated_at: '2026-12-03'
+updated_at: '2026-12-05'
 archived: false
 current_release:
-  tag: 05819f55-ls66
-  published_at: '2026-12-03'
+  tag: 227704bc-ls67
+  published_at: '2026-12-05'
 commit_history:
   2026-05: 7
   2026-06: 4
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 10
   2026-10: 9
   2026-11: 4
-  2026-12: 1
+  2026-12: 3

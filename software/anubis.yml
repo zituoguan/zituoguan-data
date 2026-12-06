@@ -10,12 +10,12 @@ platforms:
   - Go
 tags:
   - 监控和状态页面
-stargazers_count: 24611
-updated_at: '2026-12-02'
+stargazers_count: 24625
+updated_at: '2026-12-05'
 archived: false
 current_release:
-  tag: v1.28.2
-  published_at: '2026-10-23'
+  tag: v1.29.0-pre1
+  published_at: '2026-12-05'
 commit_history:
   2026-01: 18
   2026-02: 12
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 25
   2026-10: 32
   2026-11: 16
-  2026-12: 1
+  2026-12: 5

@@ -9,12 +9,12 @@ platforms:
 tags:
   - 个人仪表板
 source_code_url: https://github.com/homarr-labs/homarr
-stargazers_count: 5495
-updated_at: '2026-12-05'
+stargazers_count: 5503
+updated_at: '2026-12-06'
 archived: false
 current_release:
-  tag: v2.15.0
-  published_at: '2026-11-28'
+  tag: v2.16.0
+  published_at: '2026-12-05'
 commit_history:
   2026-01: 154
   2026-02: 147
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 28
   2026-10: 327
   2026-11: 224
-  2026-12: 49
+  2026-12: 59

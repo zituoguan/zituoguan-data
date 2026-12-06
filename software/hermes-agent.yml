@@ -9,8 +9,8 @@ platforms:
   - Docker
 tags:
   - AI 智能体
-stargazers_count: 268396
-updated_at: '2026-12-05'
+stargazers_count: 268578
+updated_at: '2026-12-06'
 archived: false
 current_release:
   tag: canary.20261204T064749Z-v0.23.6
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 20527
   2026-10: 13324
   2026-11: 18726
-  2026-12: 2454
+  2026-12: 3163

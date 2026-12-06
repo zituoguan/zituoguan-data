@@ -8,8 +8,8 @@ platforms:
 tags:
   - 文档管理 - 电子书
 source_code_url: https://github.com/janeczku/calibre-web
-stargazers_count: 18653
-updated_at: '2026-11-29'
+stargazers_count: 18655
+updated_at: '2026-12-05'
 archived: false
 current_release:
   tag: 0.6.27
@@ -25,5 +25,5 @@ commit_history:
   2026-08: 84
   2026-09: 18
   2026-10: 13
-  2026-11: 46
-  2026-12: 0
+  2026-11: 47
+  2026-12: 12

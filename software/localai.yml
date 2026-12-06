@@ -10,12 +10,12 @@ platforms:
 tags:
   - 生成式人工智能（GenAI）
 related_software_url: https://localai.io/gallery.html
-stargazers_count: 50698
-updated_at: '2026-12-05'
+stargazers_count: 50717
+updated_at: '2026-12-06'
 archived: false
 current_release:
-  tag: v5.1.1
-  published_at: '2026-11-30'
+  tag: v5.2.0
+  published_at: '2026-12-05'
 commit_history:
   2026-01: 182
   2026-02: 179
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 586
   2026-10: 503
   2026-11: 2314
-  2026-12: 535
+  2026-12: 545

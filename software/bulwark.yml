@@ -8,8 +8,8 @@ platforms:
   - TypeScript
 tags:
   - 通信 - 电子邮件 - 完整解决方案
-stargazers_count: 1619
-updated_at: '2026-12-03'
+stargazers_count: 1623
+updated_at: '2026-12-05'
 archived: false
 current_release:
   tag: 1.22.2
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 507
   2026-10: 1869
   2026-11: 2840
-  2026-12: 70
+  2026-12: 73

@@ -8,8 +8,8 @@ platforms:
   - JavaScript
 tags:
   - 版本控制
-stargazers_count: 33150
-updated_at: '2026-11-23'
+stargazers_count: 33178
+updated_at: '2026-12-05'
 archived: false
 current_release:
   tag: v0.5.35
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 213
   2026-10: 155
   2026-11: 102
-  2026-12: 0
+  2026-12: 41
