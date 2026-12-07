@@ -9,7 +9,7 @@ platforms:
 tags:
   - 通信 - 电子邮件 - 完整解决方案
 stargazers_count: 791
-updated_at: '2026-12-01'
+updated_at: '2026-12-06'
 archived: false
 current_release:
   tag: v4.5.2
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 193
   2026-10: 373
   2026-11: 150
-  2026-12: 1
+  2026-12: 2

@@ -9,7 +9,7 @@ tags:
   - 库存管理
 source_code_url: https://github.com/inventree/InvenTree
 demo_url: https://inventree.org/demo
-stargazers_count: 8039
+stargazers_count: 8049
 updated_at: '2026-12-06'
 archived: false
 current_release:
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 119
   2026-10: 117
   2026-11: 178
-  2026-12: 33
+  2026-12: 37

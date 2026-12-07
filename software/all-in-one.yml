@@ -10,7 +10,7 @@ platforms:
 tags:
   - 文件传输 - 对象存储和文件服务器
 stargazers_count: 10938
-updated_at: '2026-12-04'
+updated_at: '2026-12-06'
 archived: false
 current_release:
   tag: helm-chart-15.2.0
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 154
   2026-10: 218
   2026-11: 333
-  2026-12: 27
+  2026-12: 31

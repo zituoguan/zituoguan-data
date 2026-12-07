@@ -10,12 +10,12 @@ platforms:
 tags:
   - 通信 - 定制通信系统
 source_code_url: https://github.com/caronc/apprise
-stargazers_count: 17942
-updated_at: '2026-12-05'
+stargazers_count: 17949
+updated_at: '2026-12-06'
 archived: false
 current_release:
-  tag: v2.3.0
-  published_at: '2026-11-20'
+  tag: v2.4.0
+  published_at: '2026-12-06'
 commit_history:
   2026-01: 15
   2026-02: 17
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 29
   2026-10: 85
   2026-11: 60
-  2026-12: 35
+  2026-12: 38

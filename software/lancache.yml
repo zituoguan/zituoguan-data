@@ -11,7 +11,7 @@ tags:
 source_code_url: https://github.com/lancachenet/monolithic
 depends_3rdparty: true
 stargazers_count: 917
-updated_at: '2026-11-21'
+updated_at: '2026-12-06'
 archived: false
 commit_history:
   2026-01: 8
@@ -25,4 +25,4 @@ commit_history:
   2026-09: 0
   2026-10: 1
   2026-11: 5
-  2026-12: 0
+  2026-12: 1

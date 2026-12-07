@@ -9,8 +9,8 @@ tags:
   - 监控和状态页面
 source_code_url: https://github.com/kuvasz-uptime/kuvasz
 demo_url: https://kuvasz-uptime.dev/demo/
-stargazers_count: 754
-updated_at: '2026-12-05'
+stargazers_count: 756
+updated_at: '2026-12-06'
 archived: false
 current_release:
   tag: 4.9.0
@@ -24,4 +24,4 @@ commit_history:
   2026-09: 26
   2026-10: 44
   2026-11: 22
-  2026-12: 4
+  2026-12: 5

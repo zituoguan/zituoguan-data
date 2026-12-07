@@ -8,8 +8,8 @@ platforms:
   - TypeScript
 tags:
   - 通信 - 社交网络和论坛
-stargazers_count: 9016
-updated_at: '2026-12-05'
+stargazers_count: 9017
+updated_at: '2026-12-06'
 archived: false
 current_release:
   tag: v4.5.3
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 10
   2026-10: 5
   2026-11: 28
-  2026-12: 6
+  2026-12: 8

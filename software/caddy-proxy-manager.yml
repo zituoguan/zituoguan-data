@@ -10,7 +10,7 @@ platforms:
 tags:
   - 代理
 stargazers_count: 13
-updated_at: '2026-12-02'
+updated_at: '2026-12-06'
 archived: false
 current_release:
   tag: v1.16.0
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 113
   2026-10: 72
   2026-11: 47
-  2026-12: 20
+  2026-12: 26

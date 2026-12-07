@@ -14,8 +14,8 @@ stargazers_count: 1160
 updated_at: '2026-12-06'
 archived: false
 current_release:
-  tag: fess-15.9.0
-  published_at: '2026-10-15'
+  tag: fess-15.10.0
+  published_at: '2026-12-06'
 commit_history:
   2026-01: 38
   2026-02: 13
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 146
   2026-10: 208
   2026-11: 252
-  2026-12: 62
+  2026-12: 69

@@ -11,8 +11,8 @@ tags:
   - 媒体管理
 depends_3rdparty: true
 demo_url: https://mytube-demo.vercel.app
-stargazers_count: 1313
-updated_at: '2026-12-04'
+stargazers_count: 1316
+updated_at: '2026-12-07'
 archived: false
 commit_history:
   2026-04: 188
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 251
   2026-10: 71
   2026-11: 200
-  2026-12: 57
+  2026-12: 65
