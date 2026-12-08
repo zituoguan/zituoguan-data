@@ -10,7 +10,7 @@ tags:
 source_code_url: https://github.com/Koha-Community/Koha
 demo_url: https://koha-community.org/demo/
 stargazers_count: 601
-updated_at: '2026-11-26'
+updated_at: '2026-12-07'
 archived: false
 commit_history:
   2026-01: 345
@@ -23,5 +23,5 @@ commit_history:
   2026-08: 218
   2026-09: 442
   2026-10: 476
-  2026-11: 626
-  2026-12: 0
+  2026-11: 632
+  2026-12: 5

@@ -10,7 +10,7 @@ tags:
   - 通信 - IRC
 source_code_url: https://github.com/ergochat/ergo
 stargazers_count: 3381
-updated_at: '2026-12-04'
+updated_at: '2026-12-07'
 archived: false
 current_release:
   tag: v2.19.1
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 1
   2026-10: 9
   2026-11: 7
-  2026-12: 8
+  2026-12: 9

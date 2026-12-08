@@ -10,8 +10,8 @@ tags:
   - 文件传输和同步
 source_code_url: https://github.com/cloudreve/cloudreve
 demo_url: https://demo.cloudreve.org
-stargazers_count: 29040
-updated_at: '2026-11-27'
+stargazers_count: 29050
+updated_at: '2026-12-08'
 archived: false
 current_release:
   tag: 4.19.1
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 8
   2026-10: 0
   2026-11: 14
-  2026-12: 0
+  2026-12: 5

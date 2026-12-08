@@ -9,12 +9,12 @@ platforms:
   - Docker
 tags:
   - 虚拟专用网络（VPN）
-stargazers_count: 31580
-updated_at: '2026-12-05'
+stargazers_count: 31605
+updated_at: '2026-12-07'
 archived: false
 current_release:
-  tag: v0.85.0-canary.pr-7098.1
-  published_at: '2026-12-03'
+  tag: v0.85.0
+  published_at: '2026-12-07'
 commit_history:
   2026-05: 74
   2026-06: 106
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 126
   2026-10: 142
   2026-11: 113
-  2026-12: 21
+  2026-12: 27

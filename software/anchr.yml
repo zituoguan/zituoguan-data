@@ -8,8 +8,8 @@ platforms:
 tags:
   - 人力资源管理（HRM）
 source_code_url: https://github.com/muety/anchr
-stargazers_count: 406
-updated_at: '2026-12-04'
+stargazers_count: 407
+updated_at: '2026-12-07'
 archived: false
 current_release:
   tag: 3.7.3
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 2
   2026-10: 0
   2026-11: 3
-  2026-12: 1
+  2026-12: 5

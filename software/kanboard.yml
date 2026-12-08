@@ -8,8 +8,8 @@ platforms:
 tags:
   - 任务管理和待办清单
 source_code_url: https://github.com/kanboard/kanboard
-stargazers_count: 9999
-updated_at: '2026-12-07'
+stargazers_count: 9998
+updated_at: '2026-12-08'
 archived: false
 current_release:
   tag: v1.2.58
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 4
   2026-10: 28
   2026-11: 49
-  2026-12: 22
+  2026-12: 24

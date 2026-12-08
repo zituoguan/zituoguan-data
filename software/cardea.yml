@@ -10,11 +10,11 @@ platforms:
 tags:
   - 远程访问
 stargazers_count: 39
-updated_at: '2026-12-02'
+updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: v1.9.3
-  published_at: '2026-11-02'
+  tag: v1.10.0
+  published_at: '2026-12-08'
 commit_history:
   2026-04: 47
   2026-05: 38
@@ -24,4 +24,4 @@ commit_history:
   2026-09: 18
   2026-10: 2
   2026-11: 9
-  2026-12: 9
+  2026-12: 34

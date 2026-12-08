@@ -8,8 +8,8 @@ platforms:
 tags:
   - RSS 阅读器
 source_code_url: https://github.com/samuelclay/NewsBlur
-stargazers_count: 7713
-updated_at: '2026-12-05'
+stargazers_count: 7716
+updated_at: '2026-12-08'
 archived: false
 current_release:
   tag: v0.2.2
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 814
   2026-10: 876
   2026-11: 780
-  2026-12: 146
+  2026-12: 166

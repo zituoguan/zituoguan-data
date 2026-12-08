@@ -9,8 +9,8 @@ tags:
   - 投票和活动
 source_code_url: https://github.com/clearflask/clearflask
 demo_url: https://product.clearflask.com
-stargazers_count: 454
-updated_at: '2026-11-27'
+stargazers_count: 455
+updated_at: '2026-12-07'
 archived: false
 current_release:
   tag: 2.7.4
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 14
   2026-10: 87
   2026-11: 22
-  2026-12: 0
+  2026-12: 4

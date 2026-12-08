@@ -9,8 +9,8 @@ tags:
   - 食谱管理
 source_code_url: https://github.com/mealie-recipes/mealie
 demo_url: https://demo.mealie.io
-stargazers_count: 14095
-updated_at: '2026-12-07'
+stargazers_count: 14113
+updated_at: '2026-12-08'
 archived: false
 current_release:
   tag: v3.32.0
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 242
   2026-10: 223
   2026-11: 276
-  2026-12: 55
+  2026-12: 64

@@ -8,12 +8,12 @@ platforms:
 tags:
   - 搜索引擎
 source_code_url: https://github.com/elastic/elasticsearch
-stargazers_count: 79011
-updated_at: '2026-12-07'
+stargazers_count: 78996
+updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: v9.4.10
-  published_at: '2026-11-23'
+  tag: v9.6.0
+  published_at: '2026-12-07'
 commit_history:
   2026-01: 751
   2026-02: 874
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 1309
   2026-10: 1545
   2026-11: 1525
-  2026-12: 366
+  2026-12: 480

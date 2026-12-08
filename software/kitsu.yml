@@ -9,7 +9,7 @@ platforms:
 tags:
   - 投票和活动
 stargazers_count: 795
-updated_at: '2026-12-06'
+updated_at: '2026-12-07'
 archived: false
 current_release:
   tag: v1.0.83
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 443
   2026-10: 747
   2026-11: 630
-  2026-12: 105
+  2026-12: 233

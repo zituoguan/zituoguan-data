@@ -11,8 +11,8 @@ tags:
   - 客户关系管理（CRM）
 source_code_url: https://github.com/Dolibarr/dolibarr
 demo_url: https://www.dolibarr.org/onlinedemo.php
-stargazers_count: 7935
-updated_at: '2026-12-07'
+stargazers_count: 7941
+updated_at: '2026-12-08'
 archived: false
 current_release:
   tag: 24.0.4
@@ -27,6 +27,6 @@ commit_history:
   2026-07: 522
   2026-08: 1049
   2026-09: 2014
-  2026-10: 2263
-  2026-11: 2535
-  2026-12: 642
+  2026-10: 2267
+  2026-11: 2537
+  2026-12: 764

@@ -9,8 +9,8 @@ platforms:
 tags:
   - 通信 - 电子邮件 - 完整解决方案
 source_code_url: https://github.com/Mailu/Mailu
-stargazers_count: 7652
-updated_at: '2026-12-06'
+stargazers_count: 7653
+updated_at: '2026-12-07'
 archived: false
 current_release:
   tag: 2024.06.78
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 69
   2026-10: 95
   2026-11: 172
-  2026-12: 41
+  2026-12: 43

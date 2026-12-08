@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 企业资源规划（ERP）
-stargazers_count: 1454
-updated_at: '2026-12-06'
+stargazers_count: 1458
+updated_at: '2026-12-07'
 archived: false
 current_release:
-  tag: v0.2.10
-  published_at: '2026-12-03'
+  tag: v0.2.11
+  published_at: '2026-12-07'
 commit_history:
   2026-05: 53
   2026-06: 77
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 221
   2026-10: 171
   2026-11: 191
-  2026-12: 70
+  2026-12: 80

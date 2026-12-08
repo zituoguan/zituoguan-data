@@ -9,8 +9,8 @@ tags:
   - 档案和数字保存
 source_code_url: https://github.com/archivesspace/archivesspace
 demo_url: https://archivesspace.org/application/sandbox
-stargazers_count: 450
-updated_at: '2026-12-03'
+stargazers_count: 451
+updated_at: '2026-12-07'
 archived: false
 current_release:
   tag: v4.2.1
@@ -26,5 +26,5 @@ commit_history:
   2026-08: 60
   2026-09: 81
   2026-10: 148
-  2026-11: 159
-  2026-12: 23
+  2026-11: 161
+  2026-12: 57

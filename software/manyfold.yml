@@ -8,8 +8,8 @@ platforms:
 tags:
   - 制造设备管理
 source_code_url: https://github.com/manyfold3d/manyfold
-stargazers_count: 2277
-updated_at: '2026-11-27'
+stargazers_count: 2280
+updated_at: '2026-12-07'
 archived: false
 current_release:
   tag: v0.154.4
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 480
   2026-10: 514
   2026-11: 506
-  2026-12: 0
+  2026-12: 3

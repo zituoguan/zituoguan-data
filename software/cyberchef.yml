@@ -9,12 +9,12 @@ tags:
   - 配置管理
 source_code_url: https://github.com/gchq/CyberChef
 demo_url: https://gchq.github.io/CyberChef
-stargazers_count: 36681
-updated_at: '2026-12-05'
+stargazers_count: 36694
+updated_at: '2026-12-07'
 archived: false
 current_release:
-  tag: v11.6.0
-  published_at: '2026-11-20'
+  tag: v11.7.0
+  published_at: '2026-12-07'
 commit_history:
   2026-01: 7
   2026-02: 31
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 42
   2026-10: 15
   2026-11: 22
-  2026-12: 7
+  2026-12: 9

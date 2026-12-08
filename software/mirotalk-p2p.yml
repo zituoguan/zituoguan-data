@@ -10,8 +10,8 @@ tags:
   - 通信 - 视频会议
 source_code_url: https://github.com/miroslavpejic85/mirotalk
 demo_url: https://p2p.mirotalk.com/newcall
-stargazers_count: 4873
-updated_at: '2026-12-06'
+stargazers_count: 4874
+updated_at: '2026-12-07'
 archived: false
 commit_history:
   2026-01: 20
@@ -25,4 +25,4 @@ commit_history:
   2026-09: 80
   2026-10: 161
   2026-11: 120
-  2026-12: 27
+  2026-12: 28

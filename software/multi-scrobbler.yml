@@ -10,12 +10,12 @@ platforms:
 tags:
   - 流媒体 - 音频流媒体
 depends_3rdparty: false
-stargazers_count: 1423
-updated_at: '2026-12-06'
+stargazers_count: 1428
+updated_at: '2026-12-07'
 archived: false
 current_release:
-  tag: 0.21.5
-  published_at: '2026-12-06'
+  tag: 0.21.6
+  published_at: '2026-12-07'
 commit_history:
   2026-01: 103
   2026-02: 89
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 317
   2026-10: 205
   2026-11: 447
-  2026-12: 27
+  2026-12: 30

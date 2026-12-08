@@ -9,7 +9,7 @@ tags:
   - 通信 - 社交网络和论坛
 source_code_url: https://github.com/humhub/humhub
 stargazers_count: 6796
-updated_at: '2026-12-06'
+updated_at: '2026-12-07'
 archived: false
 current_release:
   tag: v1.19.5
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 83
   2026-10: 103
   2026-11: 43
-  2026-12: 22
+  2026-12: 23

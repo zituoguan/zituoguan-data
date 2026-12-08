@@ -10,12 +10,12 @@ platforms:
 tags:
   - 搜索引擎
 source_code_url: https://github.com/meilisearch/MeiliSearch
-stargazers_count: 60148
-updated_at: '2026-12-03'
+stargazers_count: 60164
+updated_at: '2026-12-07'
 archived: false
 current_release:
-  tag: v1.59.0
-  published_at: '2026-11-30'
+  tag: v1.60.0
+  published_at: '2026-12-07'
 commit_history:
   2026-01: 188
   2026-02: 153
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 132
   2026-10: 152
   2026-11: 140
-  2026-12: 30
+  2026-12: 40

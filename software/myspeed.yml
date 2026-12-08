@@ -9,8 +9,8 @@ platforms:
   - Node.js
 tags:
   - 网络工具
-stargazers_count: 3067
-updated_at: '2026-12-05'
+stargazers_count: 3069
+updated_at: '2026-12-07'
 archived: false
 current_release:
   tag: v1.0.9
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 32
   2026-10: 28
   2026-11: 38
-  2026-12: 4
+  2026-12: 8

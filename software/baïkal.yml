@@ -9,11 +9,11 @@ tags:
   - 日历和联系人
 source_code_url: https://github.com/sabre-io/Baikal
 stargazers_count: 3392
-updated_at: '2026-12-04'
+updated_at: '2026-12-07'
 archived: false
 current_release:
-  tag: 0.13.0
-  published_at: '2026-10-19'
+  tag: 0.13.1
+  published_at: '2026-12-07'
 commit_history:
   2026-01: 1
   2026-02: 0
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 0
   2026-10: 4
   2026-11: 1
-  2026-12: 3
+  2026-12: 9
