@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 自动化
-stargazers_count: 2896
-updated_at: '2026-12-07'
+stargazers_count: 2897
+updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: v26.10.0
-  published_at: '2026-11-19'
+  tag: v26.11.0
+  published_at: '2026-12-08'
 commit_history:
   2026-05: 20
   2026-06: 33
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 24
   2026-10: 14
   2026-11: 14
-  2026-12: 2
+  2026-12: 5

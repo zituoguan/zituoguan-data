@@ -10,7 +10,7 @@ tags:
   - 文件传输 - 单击和拖放上传
 source_code_url: https://github.com/axeloz/filesharing
 stargazers_count: 295
-updated_at: '2026-12-05'
+updated_at: '2026-12-08'
 archived: false
 current_release:
   tag: 2.15.1
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 0
   2026-10: 10
   2026-11: 23
-  2026-12: 6
+  2026-12: 9

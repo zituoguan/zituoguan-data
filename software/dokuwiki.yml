@@ -8,12 +8,12 @@ platforms:
 tags:
   - 维基
 source_code_url: https://github.com/dokuwiki/dokuwiki
-stargazers_count: 4758
-updated_at: '2026-11-29'
+stargazers_count: 4759
+updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: release-2026-07-14c
-  published_at: '2026-09-02'
+  tag: release-2026-07-14d
+  published_at: '2026-12-08'
 commit_history:
   2026-01: 1
   2026-02: 2
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 22
   2026-10: 6
   2026-11: 52
-  2026-12: 0
+  2026-12: 1

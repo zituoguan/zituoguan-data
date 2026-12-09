@@ -11,12 +11,12 @@ platforms:
 tags:
   - 软件开发 - IDE 和工具
 source_code_url: https://github.com/coder/coder
-stargazers_count: 17594
-updated_at: '2026-12-08'
+stargazers_count: 17605
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v2.40.0
-  published_at: '2026-12-01'
+  tag: v2.40.1
+  published_at: '2026-12-08'
 commit_history:
   2026-01: 228
   2026-02: 370
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 680
   2026-10: 725
   2026-11: 635
-  2026-12: 126
+  2026-12: 181

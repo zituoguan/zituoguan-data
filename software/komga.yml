@@ -9,7 +9,7 @@ platforms:
 tags:
   - 文档管理 - 电子书
 source_code_url: https://github.com/gotson/komga
-stargazers_count: 6909
+stargazers_count: 6911
 updated_at: '2026-12-08'
 archived: false
 current_release:
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 196
   2026-10: 112
   2026-11: 89
-  2026-12: 21
+  2026-12: 22

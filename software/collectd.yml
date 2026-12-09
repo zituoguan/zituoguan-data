@@ -9,11 +9,11 @@ tags:
   - 指标采集
 source_code_url: https://github.com/collectd/collectd
 stargazers_count: 3373
-updated_at: '2026-12-08'
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: collectd-6.1.9
-  published_at: '2026-12-07'
+  tag: collectd-5.12.1
+  published_at: '2026-12-08'
 commit_history:
   2026-04: 0
   2026-05: 2
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 0
   2026-10: 5
   2026-11: 0
-  2026-12: 155
+  2026-12: 159

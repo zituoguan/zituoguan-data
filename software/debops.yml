@@ -10,11 +10,11 @@ tags:
   - 通信 - 电子邮件 - 完整解决方案
 source_code_url: https://github.com/debops/debops
 stargazers_count: 1431
-updated_at: '2026-12-02'
+updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: v3.4.1
-  published_at: '2026-11-17'
+  tag: v3.4.2
+  published_at: '2026-12-08'
 commit_history:
   2026-01: 4
   2026-02: 6
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 153
   2026-10: 178
   2026-11: 536
-  2026-12: 53
+  2026-12: 89

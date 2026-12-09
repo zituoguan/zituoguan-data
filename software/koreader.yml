@@ -8,7 +8,7 @@ platforms:
   - Lua
 tags:
   - RSS 阅读器
-stargazers_count: 31679
+stargazers_count: 31701
 updated_at: '2026-12-08'
 archived: false
 current_release:
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 99
   2026-10: 90
   2026-11: 64
-  2026-12: 30
+  2026-12: 33

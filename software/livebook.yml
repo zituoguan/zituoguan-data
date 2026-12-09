@@ -9,12 +9,12 @@ platforms:
 tags:
   - 笔记工具
 source_code_url: https://github.com/livebook-dev/livebook
-stargazers_count: 6000
-updated_at: '2026-11-30'
+stargazers_count: 6002
+updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: nightly
-  published_at: '2024-10-25'
+  tag: v0.19.12
+  published_at: '2026-12-08'
 commit_history:
   2026-01: 21
   2026-02: 26
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 3
   2026-10: 18
   2026-11: 9
-  2026-12: 0
+  2026-12: 4

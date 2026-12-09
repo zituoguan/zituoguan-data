@@ -8,12 +8,12 @@ platforms:
 tags:
   - 财务与预算管理
 source_code_url: https://github.com/getlago/lago
-stargazers_count: 10974
-updated_at: '2026-12-07'
+stargazers_count: 10986
+updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: v1.57.0
-  published_at: '2026-11-05'
+  tag: v1.58.0
+  published_at: '2026-12-08'
 commit_history:
   2026-01: 17
   2026-02: 16
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 18
   2026-10: 31
   2026-11: 64
-  2026-12: 15
+  2026-12: 18

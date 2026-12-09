@@ -8,12 +8,12 @@ platforms:
 tags:
   - 通信 - 定制通信系统
 source_code_url: https://github.com/element-hq/element-web
-stargazers_count: 13698
+stargazers_count: 13699
 updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: v1.12.37-rc.0
-  published_at: '2026-12-01'
+  tag: v1.12.37-rc.1
+  published_at: '2026-12-08'
 commit_history:
   2026-01: 236
   2026-02: 280
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 257
   2026-10: 214
   2026-11: 274
-  2026-12: 95
+  2026-12: 117

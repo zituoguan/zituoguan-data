@@ -8,8 +8,8 @@ licenses:
   - GPL-3.0
 tags:
   - 档案和数字保存
-stargazers_count: 2315
-updated_at: '2026-11-30'
+stargazers_count: 2318
+updated_at: '2026-12-08'
 archived: false
 current_release:
   tag: 2611.3.1
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 94
   2026-10: 52
   2026-11: 284
-  2026-12: 0
+  2026-12: 4

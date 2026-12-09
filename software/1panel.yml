@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - 控制面板
-stargazers_count: 37615
-updated_at: '2026-12-08'
+stargazers_count: 37620
+updated_at: '2026-12-09'
 archived: false
 current_release:
   tag: v2.5.0
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 115
   2026-10: 113
   2026-11: 205
-  2026-12: 37
+  2026-12: 43

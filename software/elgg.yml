@@ -9,7 +9,7 @@ tags:
   - 通信 - 社交网络和论坛
 source_code_url: https://github.com/Elgg/Elgg
 stargazers_count: 1680
-updated_at: '2026-12-03'
+updated_at: '2026-12-08'
 archived: false
 current_release:
   tag: 7.1.4
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 26
   2026-10: 31
   2026-11: 88
-  2026-12: 15
+  2026-12: 25
