@@ -9,12 +9,12 @@ platforms:
 tags:
   - 自动化
 source_code_url: https://github.com/n8n-io/n8n
-stargazers_count: 213589
-updated_at: '2026-12-09'
+stargazers_count: 213651
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: n8n@3.6.0
-  published_at: '2026-12-08'
+  tag: v2
+  published_at: '2026-12-10'
 commit_history:
   2026-01: 531
   2026-02: 527
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 1437
   2026-10: 1679
   2026-11: 1857
-  2026-12: 620
+  2026-12: 756

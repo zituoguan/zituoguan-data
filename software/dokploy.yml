@@ -9,12 +9,12 @@ platforms:
   - Docker
 tags:
   - PaaS
-stargazers_count: 38968
+stargazers_count: 39004
 updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: v0.31.8
-  published_at: '2026-12-04'
+  tag: v0.31.9
+  published_at: '2026-12-09'
 commit_history:
   2026-05: 81
   2026-06: 65

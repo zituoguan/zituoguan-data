@@ -10,12 +10,12 @@ platforms:
 tags:
   - 代理
 source_code_url: https://github.com/imgproxy/imgproxy
-stargazers_count: 11243
-updated_at: '2026-11-30'
+stargazers_count: 11244
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v4.0.26
-  published_at: '2026-11-30'
+  tag: v4.0.27
+  published_at: '2026-12-09'
 commit_history:
   2026-01: 8
   2026-02: 8
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 44
   2026-10: 28
   2026-11: 43
-  2026-12: 0
+  2026-12: 5

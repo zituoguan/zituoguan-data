@@ -9,11 +9,11 @@ tags:
   - 内容管理系统（CMS）
 source_code_url: https://github.com/getkirby/kirby
 stargazers_count: 1547
-updated_at: '2026-12-01'
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: 6.0.1
-  published_at: '2026-12-01'
+  tag: 6.0.2
+  published_at: '2026-12-09'
 commit_history:
   2026-01: 93
   2026-02: 38
@@ -25,5 +25,5 @@ commit_history:
   2026-08: 61
   2026-09: 169
   2026-10: 784
-  2026-11: 850
-  2026-12: 29
+  2026-11: 851
+  2026-12: 121

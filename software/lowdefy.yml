@@ -9,8 +9,8 @@ platforms:
 tags:
   - 软件开发 - IDE 和工具
 source_code_url: https://github.com/lowdefy/lowdefy
-stargazers_count: 3024
-updated_at: '2026-11-14'
+stargazers_count: 3026
+updated_at: '2026-12-09'
 archived: false
 current_release:
   tag: v7.4.0
@@ -25,6 +25,6 @@ commit_history:
   2026-07: 332
   2026-08: 444
   2026-09: 1174
-  2026-10: 1762
-  2026-11: 113
-  2026-12: 0
+  2026-10: 1828
+  2026-11: 1020
+  2026-12: 103

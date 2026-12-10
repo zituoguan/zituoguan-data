@@ -9,7 +9,7 @@ tags:
   - 投票和活动
 source_code_url: https://github.com/LimeSurvey/LimeSurvey
 demo_url: https://demo.limesurvey.org
-stargazers_count: 3813
+stargazers_count: 3814
 updated_at: '2026-12-09'
 archived: false
 commit_history:
@@ -24,4 +24,4 @@ commit_history:
   2026-09: 327
   2026-10: 561
   2026-11: 280
-  2026-12: 64
+  2026-12: 77

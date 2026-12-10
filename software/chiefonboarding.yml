@@ -8,7 +8,7 @@ platforms:
 tags:
   - 自动化
 source_code_url: https://github.com/chiefonboarding/ChiefOnboarding
-stargazers_count: 945
+stargazers_count: 944
 updated_at: '2026-12-09'
 archived: false
 current_release:
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 4
   2026-10: 2
   2026-11: 15
-  2026-12: 5
+  2026-12: 6

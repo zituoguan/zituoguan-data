@@ -10,12 +10,12 @@ platforms:
 tags:
   - 生成式人工智能（GenAI）
 related_software_url: https://lobehub.com/mcp
-stargazers_count: 86542
-updated_at: '2026-12-09'
+stargazers_count: 86577
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v0.0.0-nightly.pr24671.43714
-  published_at: '2026-12-08'
+  tag: v2.3.8-canary.2
+  published_at: '2026-12-10'
 commit_history:
   2026-01: 940
   2026-02: 378
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 928
   2026-10: 1320
   2026-11: 1428
-  2026-12: 365
+  2026-12: 429

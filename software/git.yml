@@ -8,8 +8,8 @@ platforms:
 tags:
   - 版本控制
 source_code_url: https://github.com/git/git
-stargazers_count: 64684
-updated_at: '2026-12-07'
+stargazers_count: 64695
+updated_at: '2026-12-10'
 archived: false
 commit_history:
   2026-04: 282
@@ -20,4 +20,4 @@ commit_history:
   2026-09: 262
   2026-10: 475
   2026-11: 311
-  2026-12: 34
+  2026-12: 43

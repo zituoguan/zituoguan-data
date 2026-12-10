@@ -8,8 +8,8 @@ platforms:
 tags:
   - DNS
 source_code_url: https://github.com/AdguardTeam/AdGuardHome
-stargazers_count: 39169
-updated_at: '2026-12-08'
+stargazers_count: 39205
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: v1.1.0-b.2
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 26
   2026-10: 21
   2026-11: 51
-  2026-12: 8
+  2026-12: 11

@@ -9,12 +9,12 @@ tags:
   - 财务与预算管理
   - 库存管理
 source_code_url: https://github.com/bigcapitalhq/bigcapital
-stargazers_count: 4305
-updated_at: '2026-12-08'
+stargazers_count: 4307
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v0.25.52
-  published_at: '2026-12-02'
+  tag: v0.25.53
+  published_at: '2026-12-09'
 commit_history:
   2026-01: 67
   2026-02: 92
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 185
   2026-10: 137
   2026-11: 349
-  2026-12: 113
+  2026-12: 125

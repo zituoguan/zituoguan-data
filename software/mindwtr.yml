@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 笔记工具
-stargazers_count: 2563
+stargazers_count: 2572
 updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v1.4.0-rc.1
-  published_at: '2026-12-02'
+  tag: v1.4.0-rc.2
+  published_at: '2026-12-09'
 commit_history:
   2026-05: 527
   2026-06: 744
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 1461
   2026-10: 2049
   2026-11: 1490
-  2026-12: 170
+  2026-12: 178

@@ -10,12 +10,12 @@ platforms:
 tags:
   - 知识管理
 demo_url: https://app.affine.pro/
-stargazers_count: 82645
-updated_at: '2026-12-08'
+stargazers_count: 82701
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v2026.12.7-canary.907
-  published_at: '2026-12-07'
+  tag: v2026.12.10-canary.906
+  published_at: '2026-12-10'
 commit_history:
   2026-01: 57
   2026-02: 95
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 29
   2026-10: 36
   2026-11: 109
-  2026-12: 19
+  2026-12: 20

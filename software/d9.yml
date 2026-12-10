@@ -9,12 +9,12 @@ platforms:
 tags:
   - 数据库管理
   - 内容管理系统（CMS）
-stargazers_count: 187
-updated_at: '2026-12-08'
+stargazers_count: 188
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v12.0.31
-  published_at: '2026-12-03'
+  tag: v12.0.32
+  published_at: '2026-12-09'
 commit_history:
   2026-04: 14
   2026-05: 3
@@ -24,4 +24,4 @@ commit_history:
   2026-09: 8
   2026-10: 63
   2026-11: 28
-  2026-12: 11
+  2026-12: 14

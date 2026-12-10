@@ -12,8 +12,8 @@ tags:
 source_code_url: https://github.com/jellyfin/jellyfin
 demo_url: https://demo.jellyfin.org/stable
 related_software_url: https://github.com/awesome-jellyfin/awesome-jellyfin
-stargazers_count: 60311
-updated_at: '2026-12-08'
+stargazers_count: 60352
+updated_at: '2026-12-09'
 archived: false
 current_release:
   tag: v12.4
@@ -29,5 +29,5 @@ commit_history:
   2026-08: 332
   2026-09: 205
   2026-10: 90
-  2026-11: 73
-  2026-12: 10
+  2026-11: 74
+  2026-12: 13

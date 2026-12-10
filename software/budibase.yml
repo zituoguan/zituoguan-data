@@ -10,12 +10,12 @@ platforms:
 tags:
   - 软件开发 - 低代码
 source_code_url: https://github.com/Budibase/budibase
-stargazers_count: 28467
-updated_at: '2026-12-07'
+stargazers_count: 28470
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v4.5.0-cloud.2
-  published_at: '2026-12-07'
+  tag: v4.5.0
+  published_at: '2026-12-09'
 commit_history:
   2026-01: 1343
   2026-02: 1668
@@ -27,5 +27,5 @@ commit_history:
   2026-08: 891
   2026-09: 844
   2026-10: 967
-  2026-11: 687
-  2026-12: 137
+  2026-11: 699
+  2026-12: 210

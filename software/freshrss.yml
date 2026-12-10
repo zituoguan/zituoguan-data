@@ -10,8 +10,8 @@ tags:
   - RSS 阅读器
 source_code_url: https://github.com/FreshRSS/FreshRSS
 demo_url: https://demo.freshrss.org/i/
-stargazers_count: 16751
-updated_at: '2026-12-09'
+stargazers_count: 16755
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: 1.31.0
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 66
   2026-10: 96
   2026-11: 100
-  2026-12: 48
+  2026-12: 60

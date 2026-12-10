@@ -13,12 +13,12 @@ tags:
   - 笔记工具
   - 相册
 related_software_url: https://github.com/bewcloud
-stargazers_count: 1263
-updated_at: '2026-11-23'
+stargazers_count: 1265
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v4.24.0
-  published_at: '2026-11-23'
+  tag: v4.25.0
+  published_at: '2026-12-09'
 commit_history:
   2026-01: 5
   2026-02: 13
@@ -31,4 +31,4 @@ commit_history:
   2026-09: 1
   2026-10: 15
   2026-11: 6
-  2026-12: 0
+  2026-12: 1

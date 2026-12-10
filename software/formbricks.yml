@@ -10,12 +10,12 @@ platforms:
 tags:
   - 投票和活动
 demo_url: https://app.formbricks.com
-stargazers_count: 13348
-updated_at: '2026-12-08'
+stargazers_count: 13356
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: 6.2.7
-  published_at: '2026-12-07'
+  tag: 6.2.9
+  published_at: '2026-12-10'
 commit_history:
   2026-01: 65
   2026-02: 88
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 234
   2026-10: 243
   2026-11: 293
-  2026-12: 84
+  2026-12: 110
