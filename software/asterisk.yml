@@ -10,7 +10,7 @@ tags:
   - 通信 - SIP
 source_code_url: https://github.com/asterisk/asterisk
 stargazers_count: 3758
-updated_at: '2026-12-03'
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: certified-22.8-cert6
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 27
   2026-10: 28
   2026-11: 21
-  2026-12: 9
+  2026-12: 16

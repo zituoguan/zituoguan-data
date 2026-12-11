@@ -10,12 +10,12 @@ tags:
   - 物联网（IoT）
 source_code_url: https://github.com/home-assistant/core
 demo_url: https://home-assistant.io/demo/
-stargazers_count: 92746
-updated_at: '2026-12-10'
+stargazers_count: 92795
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: 2026.12.1
-  published_at: '2026-12-07'
+  tag: 2026.12.2
+  published_at: '2026-12-10'
 commit_history:
   2026-01: 1024
   2026-02: 1524
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 1749
   2026-10: 4603
   2026-11: 4174
-  2026-12: 1173
+  2026-12: 1335

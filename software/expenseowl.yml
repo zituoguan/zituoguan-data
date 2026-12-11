@@ -10,12 +10,12 @@ platforms:
 tags:
   - 财务与预算管理
 source_code_url: https://github.com/tanq16/expenseowl
-stargazers_count: 1536
-updated_at: '2025-10-02'
+stargazers_count: 1535
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v4.1
-  published_at: '2025-10-02'
+  tag: v4.2
+  published_at: '2026-12-10'
 commit_history:
   2026-01: 0
   2026-02: 0
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 0
-  2026-12: 0
+  2026-12: 15

@@ -10,8 +10,8 @@ platforms:
 tags:
   - 通信 - 定制通信系统
 source_code_url: https://github.com/mattermost/mattermost
-stargazers_count: 39833
-updated_at: '2026-12-10'
+stargazers_count: 39839
+updated_at: '2026-12-11'
 archived: false
 current_release:
   tag: v12.2.0
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 282
   2026-10: 296
   2026-11: 391
-  2026-12: 184
+  2026-12: 212

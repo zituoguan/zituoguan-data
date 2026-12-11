@@ -9,8 +9,8 @@ tags:
   - 电子商务
 source_code_url: https://github.com/bagisto/bagisto
 demo_url: https://demo.bagisto.com/
-stargazers_count: 28516
-updated_at: '2026-12-10'
+stargazers_count: 28526
+updated_at: '2026-12-11'
 archived: false
 current_release:
   tag: v2.5.2
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 195
   2026-10: 198
   2026-11: 178
-  2026-12: 70
+  2026-12: 136

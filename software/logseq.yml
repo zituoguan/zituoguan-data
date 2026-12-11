@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - AI 第二大脑
-stargazers_count: 45845
-updated_at: '2026-12-09'
+stargazers_count: 45855
+updated_at: '2026-12-11'
 archived: false
 current_release:
   tag: nightly
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 382
   2026-10: 123
   2026-11: 154
-  2026-12: 82
+  2026-12: 85

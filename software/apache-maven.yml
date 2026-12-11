@@ -9,11 +9,11 @@ tags:
   - 自动化
 source_code_url: https://github.com/apache/maven
 stargazers_count: 5395
-updated_at: '2026-12-10'
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: maven-3.10.2
-  published_at: '2026-11-22'
+  tag: maven-3.10.3
+  published_at: '2026-12-10'
 commit_history:
   2026-04: 23
   2026-05: 51
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 121
   2026-10: 152
   2026-11: 160
-  2026-12: 21
+  2026-12: 26

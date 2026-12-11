@@ -8,7 +8,7 @@ platforms:
   - TypeScript
 tags:
   - 知识管理
-stargazers_count: 1886
+stargazers_count: 1888
 updated_at: '2026-12-10'
 archived: false
 current_release:
@@ -21,5 +21,5 @@ commit_history:
   2026-08: 23
   2026-09: 21
   2026-10: 26
-  2026-11: 28
-  2026-12: 29
+  2026-11: 45
+  2026-12: 38

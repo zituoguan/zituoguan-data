@@ -8,8 +8,8 @@ platforms:
 tags:
   - 通信 - 电子邮件 - 邮件列表和通讯
 source_code_url: https://github.com/mautic/mautic
-stargazers_count: 11207
-updated_at: '2026-12-09'
+stargazers_count: 11210
+updated_at: '2026-12-11'
 archived: false
 current_release:
   tag: 7.3.0
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 384
   2026-10: 665
   2026-11: 702
-  2026-12: 44
+  2026-12: 49

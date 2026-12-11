@@ -8,8 +8,8 @@ platforms:
 tags:
   - 监控和状态页面
 source_code_url: https://github.com/librenms/librenms
-stargazers_count: 5058
-updated_at: '2026-12-10'
+stargazers_count: 5060
+updated_at: '2026-12-11'
 archived: false
 current_release:
   tag: 26.11.0
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 195
   2026-10: 302
   2026-11: 304
-  2026-12: 77
+  2026-12: 96

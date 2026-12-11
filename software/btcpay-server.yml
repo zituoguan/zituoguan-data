@@ -9,12 +9,12 @@ tags:
   - 财务与预算管理
 source_code_url: https://github.com/btcpayserver/btcpayserver
 demo_url: https://mainnet.demo.btcpayserver.org/
-stargazers_count: 7962
+stargazers_count: 7965
 updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v2.4.7
-  published_at: '2026-10-29'
+  tag: v2.5.0
+  published_at: '2026-12-10'
 commit_history:
   2026-01: 113
   2026-02: 48
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 79
   2026-10: 247
   2026-11: 118
-  2026-12: 77
+  2026-12: 80

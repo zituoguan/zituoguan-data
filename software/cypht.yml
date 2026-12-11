@@ -9,7 +9,7 @@ tags:
   - 通信 - 电子邮件 - Web 邮件客户端
 source_code_url: https://github.com/cypht-org/cypht
 stargazers_count: 1844
-updated_at: '2026-12-09'
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: v2.15.0
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 75
   2026-10: 60
   2026-11: 91
-  2026-12: 4
+  2026-12: 6

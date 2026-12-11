@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 通信 - 视频会议
-stargazers_count: 1419
-updated_at: '2026-12-09'
+stargazers_count: 1420
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v2281.0.0+24acdeb1
-  published_at: '2026-12-09'
+  tag: v2282.0.0+4233135f
+  published_at: '2026-12-10'
 commit_history:
   2026-05: 8
   2026-06: 7
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 20
   2026-10: 27
   2026-11: 28
-  2026-12: 13
+  2026-12: 14

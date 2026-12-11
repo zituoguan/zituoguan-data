@@ -9,7 +9,7 @@ platforms:
 tags:
   - 流媒体 - 多媒体流媒体
 demo_url: https://kyoo.zoriya.dev
-stargazers_count: 2570
+stargazers_count: 2572
 updated_at: '2026-12-10'
 archived: false
 current_release:
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 110
   2026-10: 138
   2026-11: 218
-  2026-12: 62
+  2026-12: 73

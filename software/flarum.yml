@@ -8,12 +8,12 @@ platforms:
 tags:
   - 通信 - 社交网络和论坛
 source_code_url: https://github.com/flarum/flarum
-stargazers_count: 16453
+stargazers_count: 16452
 updated_at: '2026-11-21'
 archived: false
 current_release:
-  tag: v2.0.0
-  published_at: '2026-10-09'
+  tag: v1.8.23
+  published_at: '2026-12-10'
 commit_history:
   2026-01: 0
   2026-02: 2
