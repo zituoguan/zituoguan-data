@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - 数据库管理
-stargazers_count: 8741
-updated_at: '2026-12-10'
+stargazers_count: 8748
+updated_at: '2026-12-11'
 archived: false
 current_release:
   tag: mariadb-13.1.2
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 146
   2026-10: 416
   2026-11: 278
-  2026-12: 77
+  2026-12: 78

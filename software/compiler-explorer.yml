@@ -8,8 +8,8 @@ platforms:
   - TypeScript
 tags:
   - 版本控制
-stargazers_count: 19227
-updated_at: '2026-12-10'
+stargazers_count: 19225
+updated_at: '2026-12-12'
 archived: false
 commit_history:
   2026-05: 44
@@ -19,4 +19,4 @@ commit_history:
   2026-09: 101
   2026-10: 174
   2026-11: 226
-  2026-12: 181
+  2026-12: 183

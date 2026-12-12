@@ -10,7 +10,7 @@ platforms:
   - Go
 tags:
   - 相册
-stargazers_count: 31001
+stargazers_count: 31023
 updated_at: '2026-12-11'
 archived: false
 current_release:
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 2155
   2026-10: 2242
   2026-11: 647
-  2026-12: 277
+  2026-12: 284

@@ -10,7 +10,7 @@ platforms:
 tags:
   - 财务与预算管理
 demo_url: https://ezbookkeeping-demo.mayswind.net/
-stargazers_count: 6253
+stargazers_count: 6257
 updated_at: '2026-12-11'
 archived: false
 current_release:
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 118
   2026-10: 70
   2026-11: 114
-  2026-12: 22
+  2026-12: 23

@@ -9,11 +9,11 @@ tags:
   - 流媒体 - 音频流媒体
 source_code_url: https://github.com/IrosTheBeggar/mStream
 stargazers_count: 2447
-updated_at: '2026-12-09'
+updated_at: '2026-12-12'
 archived: false
 current_release:
-  tag: v6.35.1
-  published_at: '2026-12-07'
+  tag: v6.36.1
+  published_at: '2026-12-12'
 commit_history:
   2026-01: 1
   2026-02: 51
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 345
   2026-10: 194
   2026-11: 152
-  2026-12: 80
+  2026-12: 97

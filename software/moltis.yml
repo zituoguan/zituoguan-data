@@ -9,7 +9,7 @@ platforms:
 tags:
   - 通信 - 社交网络和论坛
 stargazers_count: 3002
-updated_at: '2026-12-08'
+updated_at: '2026-12-11'
 archived: false
 current_release:
   tag: '20261023.01'
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 25
   2026-10: 16
   2026-11: 0
-  2026-12: 21
+  2026-12: 23

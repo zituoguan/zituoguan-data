@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 虚拟专用网络（VPN）
-stargazers_count: 111167
-updated_at: '2026-12-11'
+stargazers_count: 111172
+updated_at: '2026-12-12'
 archived: false
 current_release:
-  tag: v0.72.0
-  published_at: '2026-11-04'
+  tag: v0.72.1
+  published_at: '2026-12-11'
 commit_history:
   2026-05: 5
   2026-06: 19
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 3
   2026-10: 28
   2026-11: 13
-  2026-12: 16
+  2026-12: 20

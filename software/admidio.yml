@@ -11,11 +11,11 @@ tags:
 source_code_url: https://github.com/Admidio/admidio
 demo_url: https://www.admidio.org/demo/
 stargazers_count: 492
-updated_at: '2026-12-10'
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: v6.0.0-beta.2
-  published_at: '2026-12-02'
+  tag: v5.0.20
+  published_at: '2026-12-12'
 commit_history:
   2026-01: 50
   2026-02: 82
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 299
   2026-10: 686
   2026-11: 290
-  2026-12: 65
+  2026-12: 85

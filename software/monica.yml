@@ -9,8 +9,8 @@ platforms:
 tags:
   - 客户关系管理（CRM）
 source_code_url: https://github.com/monicahq/monica
-stargazers_count: 26001
-updated_at: '2026-12-10'
+stargazers_count: 26008
+updated_at: '2026-12-12'
 archived: false
 current_release:
   tag: v6.0.0-preview.2
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 182
   2026-10: 90
   2026-11: 199
-  2026-12: 74
+  2026-12: 81

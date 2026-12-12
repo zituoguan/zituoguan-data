@@ -8,7 +8,7 @@ platforms:
   - Docker
 tags:
   - 物联网（IoT）
-stargazers_count: 12265
+stargazers_count: 12269
 updated_at: '2026-12-11'
 archived: false
 current_release:
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 819
   2026-10: 1807
   2026-11: 1294
-  2026-12: 446
+  2026-12: 449
