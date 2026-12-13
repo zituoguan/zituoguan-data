@@ -9,7 +9,7 @@ platforms:
 tags:
   - 制造设备管理
 source_code_url: https://github.com/fluidd-core/fluidd
-stargazers_count: 1859
+stargazers_count: 1861
 updated_at: '2026-12-12'
 archived: false
 current_release:
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 22
   2026-10: 32
   2026-11: 60
-  2026-12: 32
+  2026-12: 35

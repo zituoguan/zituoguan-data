@@ -9,11 +9,11 @@ platforms:
 tags:
   - 软件开发 - IDE 和工具
 stargazers_count: 561
-updated_at: '2026-12-09'
+updated_at: '2026-12-12'
 archived: false
 current_release:
-  tag: '33.18'
-  published_at: '2026-12-09'
+  tag: '34.0'
+  published_at: '2026-12-12'
 commit_history:
   2026-05: 2
   2026-06: 4
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 36
   2026-10: 16
   2026-11: 28
-  2026-12: 8
+  2026-12: 10

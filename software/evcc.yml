@@ -10,12 +10,12 @@ platforms:
   - Go
 tags:
   - 物联网（IoT）
-stargazers_count: 7721
+stargazers_count: 7723
 updated_at: '2026-12-12'
 archived: false
 current_release:
-  tag: 0.320.0
-  published_at: '2026-11-28'
+  tag: 0.321.0
+  published_at: '2026-12-12'
 commit_history:
   2026-01: 213
   2026-02: 162
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 272
   2026-10: 381
   2026-11: 341
-  2026-12: 108
+  2026-12: 119

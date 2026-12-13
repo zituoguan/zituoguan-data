@@ -9,11 +9,11 @@ platforms:
 tags:
   - 分析
 stargazers_count: 238
-updated_at: '2026-12-08'
+updated_at: '2026-12-13'
 archived: false
 current_release:
-  tag: v4.33.0
-  published_at: '2026-12-06'
+  tag: v4.35.0
+  published_at: '2026-12-13'
 commit_history:
   2026-05: 15
   2026-06: 13
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 8
   2026-10: 14
   2026-11: 12
-  2026-12: 5
+  2026-12: 6

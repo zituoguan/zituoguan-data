@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 通信 - 定制通信系统
-stargazers_count: 11612
-updated_at: '2026-12-12'
+stargazers_count: 11637
+updated_at: '2026-12-13'
 archived: false
 current_release:
-  tag: fluxer-gateway@2026.1212.24946
-  published_at: '2026-12-12'
+  tag: fluxer-release@2026.1213.20510
+  published_at: '2026-12-13'
 commit_history:
   2026-05: 0
   2026-06: 47
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 587
   2026-10: 1553
   2026-11: 743
-  2026-12: 308
+  2026-12: 350

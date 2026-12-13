@@ -10,12 +10,12 @@ platforms:
 tags:
   - 投票和活动
 demo_url: https://gath.io/
-stargazers_count: 469
-updated_at: '2026-11-18'
+stargazers_count: 470
+updated_at: '2026-12-12'
 archived: false
 current_release:
-  tag: v1.7.0
-  published_at: '2026-11-17'
+  tag: v1.7.1
+  published_at: '2026-12-12'
 commit_history:
   2026-01: 6
   2026-02: 29
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 17
   2026-10: 0
   2026-11: 13
-  2026-12: 0
+  2026-12: 14

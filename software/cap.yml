@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 密码管理器
-stargazers_count: 8699
-updated_at: '2026-12-11'
+stargazers_count: 8705
+updated_at: '2026-12-12'
 archived: false
 current_release:
-  tag: widget@0.1.66
-  published_at: '2026-12-11'
+  tag: capjs-core@0.1.25
+  published_at: '2026-12-12'
 commit_history:
   2026-05: 54
   2026-06: 18
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 18
   2026-10: 10
   2026-11: 74
-  2026-12: 8
+  2026-12: 17
