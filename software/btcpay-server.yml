@@ -9,7 +9,8 @@ tags:
   - 财务与预算管理
 source_code_url: https://github.com/btcpayserver/btcpayserver
 demo_url: https://mainnet.demo.btcpayserver.org/
-stargazers_count: 7966
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/btcpay-server.webp
+stargazers_count: 7965
 updated_at: '2026-12-10'
 archived: false
 current_release:

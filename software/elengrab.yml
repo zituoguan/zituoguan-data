@@ -1,0 +1,25 @@
+name: Elengrab
+website_url: https://github.com/neosy/elengrab
+source_code_url: https://github.com/neosy/elengrab
+description: 快速跨平台视频和音频下载器与媒体查看器，提供灵活的格式与质量选项。支持 YouTube、Instagram、TikTok、Twitch 等 1000 多个网站。
+licenses:
+  - AGPL-3.0
+platforms:
+  - Go
+  - Docker
+tags:
+  - 媒体管理
+demo_url: https://elengrab.n-hub.ru
+stargazers_count: 57
+updated_at: '2026-12-08'
+archived: false
+current_release:
+  tag: v0.29.3
+  published_at: '2026-12-08'
+commit_history:
+  2026-07: 50
+  2026-08: 42
+  2026-09: 79
+  2026-10: 92
+  2026-11: 92
+  2026-12: 4

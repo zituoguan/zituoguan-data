@@ -1,6 +1,6 @@
 name: Lowdefy
 website_url: https://www.lowdefy.com/
-description: 使用YAML / JSON在自托管的开源平台上，在几分钟内构建内部工具、BI仪表板、管理面板、CRUD应用程序和工作流。连接到您的数据源，通过Serverless、Netlify或Docker进行托管。
+description: 使用 YAML / JSON 在几分钟内构建内部工具、BI 仪表板、管理面板、CRUD 应用和工作流。
 licenses:
   - Apache-2.0
 platforms:
@@ -9,8 +9,8 @@ platforms:
 tags:
   - 软件开发 - IDE 和工具
 source_code_url: https://github.com/lowdefy/lowdefy
-stargazers_count: 3025
-updated_at: '2026-12-11'
+stargazers_count: 3026
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: v7.4.0
@@ -18,7 +18,7 @@ current_release:
 commit_history:
   2026-01: 188
   2026-02: 325
-  2026-03: 253
+  2026-03: 785
   2026-04: 363
   2026-05: 175
   2026-06: 44
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 1174
   2026-10: 1828
   2026-11: 1020
-  2026-12: 139
+  2026-12: 120

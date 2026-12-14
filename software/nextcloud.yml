@@ -1,6 +1,6 @@
 name: Nextcloud
 website_url: https://nextcloud.com/
-description: 从任何设备按照您的方式访问和共享您的文件、日历、联系人、邮件以及[更多](https://apps.nextcloud.com/)。
+description: "从任何设备按照您的方式访问和共享您的文件、日历、联系人、邮件以及[更多](https://apps.nextcloud.com/)。"
 licenses:
   - AGPL-3.0
 platforms:
@@ -10,23 +10,25 @@ tags:
   - 文件传输和同步
   - 协同办公
 source_code_url: https://github.com/nextcloud/server
+related_software_url: https://apps.nextcloud.com
 demo_url: https://try.nextcloud.com/
-stargazers_count: 36219
-updated_at: '2026-07-20'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/nextcloud.webp
+stargazers_count: 37790
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: v34.0.2rc1
-  published_at: '2026-07-16'
+  tag: v35.0.4
+  published_at: '2026-12-10'
 commit_history:
-  2025-08: 712
-  2025-09: 558
-  2025-10: 587
-  2025-11: 569
-  2025-12: 418
   2026-01: 723
   2026-02: 576
-  2026-03: 433
+  2026-03: 448
   2026-04: 610
   2026-05: 638
-  2026-06: 797
-  2026-07: 396
+  2026-06: 802
+  2026-07: 712
+  2026-08: 873
+  2026-09: 919
+  2026-10: 834
+  2026-11: 817
+  2026-12: 712

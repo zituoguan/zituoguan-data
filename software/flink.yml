@@ -1,7 +1,7 @@
 name: "Flink"
 website_url: "https://gitlab.com/rtraceio/web/flink"
 source_code_url: "https://gitlab.com/rtraceio/web/flink"
-description: "创建二维码、可嵌入的链接预览以及网站的元数据抓取/爬取。"
+description: 创建二维码、可嵌入的链接预览以及网站的元数据抓取/爬取。
 licenses:
   - MIT
 platforms:
@@ -9,3 +9,4 @@ platforms:
 tags:
   - URL 缩短服务
 demo_url: "https://flink.is"
+icon_url: "https://cdn.jsdelivr.net/gh/selfhst/icons/webp/flink.webp"

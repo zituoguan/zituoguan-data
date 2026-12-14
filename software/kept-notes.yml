@@ -1,0 +1,24 @@
+name: Kept Notes
+website_url: https://keepitkept.xyz
+source_code_url: https://github.com/ericerkz/kept
+description: 用于文本笔记、清单、图片、绘图、链接和附件的笔记应用，可通过标签和颜色整理，并支持提醒（Google Keep 的替代品）。
+licenses:
+  - AGPL-3.0
+  - MIT
+platforms:
+  - Node.js
+  - Docker
+tags:
+  - 任务管理和待办清单
+  - 笔记工具
+stargazers_count: 649
+updated_at: '2026-12-09'
+archived: false
+current_release:
+  tag: v1.9.10
+  published_at: '2026-12-07'
+commit_history:
+  2026-09: 18
+  2026-10: 76
+  2026-11: 105
+  2026-12: 77

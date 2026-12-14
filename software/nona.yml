@@ -1,0 +1,23 @@
+name: Nona
+website_url: https://nonaconfig.com
+source_code_url: https://github.com/Ryware/nona-config
+description: 远程配置和功能开关服务，提供统一的 REST API、多环境以及官方 JavaScript 和 .NET 客户端（Firebase Remote Config 的替代品）。
+licenses:
+  - Apache-2.0
+platforms:
+  - Docker
+tags:
+  - 软件开发 - 功能开关
+stargazers_count: 53
+updated_at: '2026-12-01'
+archived: false
+current_release:
+  tag: 4.1.1
+  published_at: '2026-11-30'
+commit_history:
+  2026-07: 199
+  2026-08: 137
+  2026-09: 89
+  2026-10: 0
+  2026-11: 9
+  2026-12: 14

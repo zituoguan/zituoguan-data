@@ -1,7 +1,7 @@
 name: Compiler Explorer
 website_url: https://github.com/compiler-explorer/compiler-explorer
 source_code_url: https://github.com/compiler-explorer/compiler-explorer
-description: Run compilers interactively from your web browser and interact with the assembly。
+description: 在浏览器中交互式运行编译器，并与生成的汇编代码交互。
 licenses:
   - MIT
 platforms:

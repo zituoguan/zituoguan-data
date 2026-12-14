@@ -1,0 +1,26 @@
+name: OrcaQ
+website_url: https://orca-q.com
+description: 现代数据库客户端和 IDE，可管理、查询和探索多种数据库，内置 AI 助手。
+licenses:
+  - MIT
+platforms:
+  - Node.js
+  - deb
+  - Docker
+tags:
+  - 数据库管理
+source_code_url: https://github.com/cin12211/orca-q
+stargazers_count: 230
+updated_at: '2026-12-07'
+archived: false
+current_release:
+  tag: v1.1.19
+  published_at: '2026-12-07'
+commit_history:
+  2026-06: 20
+  2026-07: 8
+  2026-08: 59
+  2026-09: 41
+  2026-10: 38
+  2026-11: 56
+  2026-12: 15

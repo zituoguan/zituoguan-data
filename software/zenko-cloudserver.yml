@@ -1,6 +1,6 @@
 name: Zenko CloudServer
 website_url: https://www.zenko.io/cloudserver
-description: Zenko CloudServer，一个处理Amazon S3协议的开源服务器实现。
+description: 在前端实现 Amazon S3 协议，并具备面向 Azure、Google 等多个云的后端存储能力。
 licenses:
   - Apache-2.0
 platforms:
@@ -9,22 +9,22 @@ platforms:
 tags:
   - 文件传输 - 对象存储和文件服务器
 source_code_url: https://github.com/scality/cloudserver
-stargazers_count: 1932
-updated_at: '2026-07-15'
+stargazers_count: 1958
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: 9.4.0-preview.6
-  published_at: '2026-07-16'
+  tag: 9.6.5
+  published_at: '2026-12-10'
 commit_history:
-  2025-08: 87
-  2025-09: 109
-  2025-10: 49
-  2025-11: 44
-  2025-12: 83
   2026-01: 100
-  2026-02: 45
-  2026-03: 15
+  2026-02: 95
+  2026-03: 65
   2026-04: 82
   2026-05: 18
   2026-06: 38
-  2026-07: 10
+  2026-07: 83
+  2026-08: 77
+  2026-09: 112
+  2026-10: 149
+  2026-11: 177
+  2026-12: 81

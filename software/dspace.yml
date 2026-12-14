@@ -12,12 +12,12 @@ stargazers_count: 1121
 updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: dspace-9.4
+  tag: dspace-10.1
   published_at: '2026-09-14'
 commit_history:
   2026-01: 45
-  2026-02: 126
-  2026-03: 178
+  2026-02: 132
+  2026-03: 310
   2026-04: 276
   2026-05: 509
   2026-06: 77

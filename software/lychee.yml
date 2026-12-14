@@ -9,8 +9,9 @@ platforms:
 tags:
   - 相册
 source_code_url: https://github.com/LycheeOrg/Lychee
-stargazers_count: 4347
-updated_at: '2026-12-12'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/lychee.webp
+stargazers_count: 4349
+updated_at: '2026-12-11'
 archived: false
 current_release:
   tag: v7.13.1
@@ -27,4 +28,4 @@ commit_history:
   2026-09: 102
   2026-10: 88
   2026-11: 83
-  2026-12: 64
+  2026-12: 58

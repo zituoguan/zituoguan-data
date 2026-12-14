@@ -1,6 +1,6 @@
 name: Veloren
 website_url: https://veloren.net/
-description: 多人在线角色扮演游戏。开源游戏，灵感来自Cube World、塞尔达传说、矮人要塞和Minecraft。
+description: 多人在线角色扮演游戏。灵感来自 Cube World、塞尔达传说、矮人要塞和 Minecraft。
 licenses:
   - GPL-3.0
 platforms:
@@ -8,8 +8,8 @@ platforms:
 tags:
   - 游戏
 source_code_url: https://gitlab.com/veloren/veloren
-stargazers_count: 2349
-updated_at: '2026-04-01'
+stargazers_count: 2407
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: v0.18.0

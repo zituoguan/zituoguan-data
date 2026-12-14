@@ -1,7 +1,7 @@
 name: Koreader
 website_url: https://github.com/koreader/koreader
 source_code_url: https://github.com/koreader/koreader
-description: An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices。
+description: 支持 PDF、DjVu、EPUB、FB2 等多种格式的电子书阅读应用，可运行于 Cervantes、Kindle、Kobo、PocketBook 和 Android 设备。
 licenses:
   - MIT
 platforms:

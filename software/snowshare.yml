@@ -1,0 +1,30 @@
+name: snowshare
+website_url: https://github.com/TuroYT/snowshare
+source_code_url: https://github.com/TuroYT/snowshare
+demo_url: https://s.romain-pinsolle.fr
+description: 文件和链接分享平台，支持 URL 缩短、代码片段分享和文件上传，具备可自定义的过期时间、隐私设置和二维码。
+licenses:
+  - CC0-1.0
+platforms:
+  - Node.js
+  - Docker
+tags:
+  - 文件传输 - 单击和拖放上传
+  - 代码粘贴工具
+  - URL 缩短服务
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/snowshare.webp
+stargazers_count: 115
+updated_at: '2026-12-10'
+archived: false
+current_release:
+  tag: v1.5.12
+  published_at: '2026-11-30'
+commit_history:
+  2026-05: 121
+  2026-06: 65
+  2026-07: 27
+  2026-08: 22
+  2026-09: 34
+  2026-10: 16
+  2026-11: 34
+  2026-12: 21

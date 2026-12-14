@@ -9,13 +9,15 @@ platforms:
 tags:
   - 媒体管理
 depends_3rdparty: true
-stargazers_count: 1352
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/downtify.webp
+stargazers_count: 1340
 updated_at: '2026-12-07'
 archived: false
 current_release:
   tag: 3.15.0
   published_at: '2026-12-02'
 commit_history:
+  2026-03: 0
   2026-04: 50
   2026-05: 68
   2026-06: 42

@@ -1,20 +1,26 @@
 name: TREK
-website_url: https://github.com/mauriceboe/TREK
-source_code_url: https://github.com/mauriceboe/TREK
-description: 实时协作旅行规划工具。
+website_url: https://github.com/liketrek/TREK
+source_code_url: https://github.com/liketrek/TREK
+description: 协作式旅行规划工具，支持交互式地图、逐日行程、预算、行李清单、预订、旅途日志和 PWA。
 licenses:
-  - GPL-3.0
+  - AGPL-3.0
 platforms:
   - Docker
+  - K8S
 tags:
   - 任务管理和待办清单
-stargazers_count: 10368
-updated_at: '2026-07-11'
+  - 旅行规划与管理
+demo_url: https://demo.liketrek.com/
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/trek.webp
+stargazers_count: 16257
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v3.3.0
-  published_at: '2026-07-11'
+  tag: v5.3.0
+  published_at: '2026-12-10'
 commit_history:
-  2026-05: 26
-  2026-06: 69
-  2026-07: 14
+  2026-08: 572
+  2026-09: 766
+  2026-10: 1780
+  2026-11: 1332
+  2026-12: 288

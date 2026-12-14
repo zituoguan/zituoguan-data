@@ -1,0 +1,25 @@
+name: Chobble Tickets
+website_url: https://tickets.chobble.com
+source_code_url: https://github.com/chobbledotcom/tickets
+description: 带二维码签到和加密参与者记录的活动票务系统。完整产品采用 AGPL-3.0，无开源核心限制、无品牌要求，可作为边缘脚本运行而无需常驻服务器（Eventbrite 的替代品）。
+licenses:
+  - AGPL-3.0
+platforms:
+  - Deno
+  - Docker
+tags:
+  - 预约与日程管理
+  - 电子商务
+demo_url: https://tickets.crumpsallfolkclub.co.uk
+stargazers_count: 38
+updated_at: '2026-12-11'
+archived: false
+current_release:
+  tag: v2026-12-10-033620
+  published_at: '2026-12-10'
+commit_history:
+  2026-08: 152
+  2026-09: 87
+  2026-10: 303
+  2026-11: 209
+  2026-12: 159

@@ -1,7 +1,7 @@
 name: Calmness
 website_url: https://github.com/remvze/calmness
 source_code_url: https://github.com/remvze/calmness
-description: Breathing exercise in your browser.
+description: 浏览器中的呼吸练习。
 licenses:
   - MIT
 platforms:

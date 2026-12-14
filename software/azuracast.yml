@@ -8,7 +8,8 @@ platforms:
 tags:
   - 流媒体 - 音频流媒体
 source_code_url: https://github.com/AzuraCast/AzuraCast
-stargazers_count: 4140
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/azuracast.webp
+stargazers_count: 4139
 updated_at: '2026-12-08'
 archived: false
 current_release:

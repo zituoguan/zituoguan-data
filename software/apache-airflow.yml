@@ -9,12 +9,13 @@ platforms:
 tags:
   - 自动化
 source_code_url: https://github.com/apache/airflow/
-stargazers_count: 47916
-updated_at: '2026-12-13'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/apache-airflow.webp
+stargazers_count: 47890
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: ts-sdk/1.0.0
-  published_at: '2026-11-13'
+  tag: 3.4.0
+  published_at: '2026-11-06'
 commit_history:
   2026-01: 590
   2026-02: 593
@@ -27,4 +28,4 @@ commit_history:
   2026-09: 829
   2026-10: 1137
   2026-11: 786
-  2026-12: 424
+  2026-12: 349

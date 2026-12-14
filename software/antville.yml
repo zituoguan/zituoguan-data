@@ -1,6 +1,6 @@
 name: Antville
 website_url: https://antville.org
-description: 一个旨在开发高性能、功能丰富的博客托管软件的免费、开源项目。
+description: 功能丰富的博客托管软件，可托管数万个博客。
 licenses:
   - Apache-2.0
 platforms:
@@ -8,8 +8,9 @@ platforms:
 tags:
   - 博客平台
 source_code_url: https://github.com/antville/antville
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/antville.webp
 stargazers_count: 90
-updated_at: '2026-12-11'
+updated_at: '2026-12-06'
 archived: false
 current_release:
   tag: 1.6.0
@@ -26,4 +27,4 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 13
-  2026-12: 28
+  2026-12: 2

@@ -8,16 +8,22 @@ platforms:
   - Docker
 tags:
   - 任务管理和待办清单
-stargazers_count: 20763
-updated_at: '2026-07-20'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/super-productivity.webp
+stargazers_count: 24530
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: v18.15.1
-  published_at: '2026-07-17'
+  tag: v20.3.2
+  published_at: '2026-12-06'
 commit_history:
   2026-02: 485
   2026-03: 648
   2026-04: 295
   2026-05: 683
   2026-06: 528
-  2026-07: 292
+  2026-07: 409
+  2026-08: 287
+  2026-09: 296
+  2026-10: 556
+  2026-11: 484
+  2026-12: 180

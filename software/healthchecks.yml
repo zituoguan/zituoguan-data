@@ -1,20 +1,25 @@
 name: Healthchecks
-website_url: https://healthchecks.io/docs/self_hosted/
+website_url: https://healthchecks.io/
 description: 针对定时任务、后台服务和计划任务的监控。
 licenses:
   - BSD-3-Clause
 platforms:
   - Python
+  - Docker
 tags:
   - 监控和状态页面
 source_code_url: https://github.com/healthchecks/healthchecks
-stargazers_count: 10611
-updated_at: '2026-12-11'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/healthchecks.webp
+stargazers_count: 10604
+updated_at: '2026-12-09'
 archived: false
 current_release:
   tag: v5.0.3
   published_at: '2026-10-27'
 commit_history:
+  2026-01: 28
+  2026-02: 12
+  2026-03: 47
   2026-04: 22
   2026-05: 18
   2026-06: 56
@@ -23,4 +28,4 @@ commit_history:
   2026-09: 15
   2026-10: 55
   2026-11: 28
-  2026-12: 13
+  2026-12: 8

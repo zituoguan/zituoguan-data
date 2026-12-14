@@ -9,6 +9,7 @@ tags:
   - 内容管理系统（CMS）
 source_code_url: https://github.com/contao/contao/
 demo_url: https://demo.contao.org/contao
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/contao.webp
 stargazers_count: 453
 updated_at: '2026-12-11'
 archived: false
@@ -24,4 +25,4 @@ commit_history:
   2026-09: 231
   2026-10: 159
   2026-11: 190
-  2026-12: 60
+  2026-12: 41

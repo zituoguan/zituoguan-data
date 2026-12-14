@@ -1,0 +1,10 @@
+name: Väinö
+website_url: https://supponexus.com/products/vaino
+source_code_url: https://supponexus.com/products/vaino
+description: 面向树莓派的高保真音乐服务器，提供 iOS 和 Android 配套应用。
+licenses:
+  - ⊘ Proprietary
+platforms:
+  - Python
+tags:
+  - 流媒体 - 音频流媒体

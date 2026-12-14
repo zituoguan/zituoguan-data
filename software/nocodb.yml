@@ -9,22 +9,23 @@ platforms:
 tags:
   - 数据库管理
 source_code_url: https://github.com/nocodb/nocodb
-stargazers_count: 64159
-updated_at: '2026-07-20'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/nocodb.webp
+stargazers_count: 65717
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: 2026.07.0
-  published_at: '2026-07-14'
+  tag: 2026.11.0
+  published_at: '2026-11-26'
 commit_history:
-  2025-08: 898
-  2025-09: 1380
-  2025-10: 520
-  2025-11: 26
-  2025-12: 38
   2026-01: 463
   2026-02: 686
   2026-03: 1082
   2026-04: 749
   2026-05: 752
-  2026-06: 942
-  2026-07: 289
+  2026-06: 943
+  2026-07: 325
+  2026-08: 526
+  2026-09: 969
+  2026-10: 689
+  2026-11: 682
+  2026-12: 185

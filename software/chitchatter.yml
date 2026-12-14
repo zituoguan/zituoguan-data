@@ -8,6 +8,7 @@ platforms:
 tags:
   - 通信 - 定制通信系统
 source_code_url: https://github.com/jeremyckahn/chitchatter
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/chitchatter.webp
 stargazers_count: 2355
 updated_at: '2026-12-11'
 archived: false

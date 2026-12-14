@@ -1,0 +1,20 @@
+name: Mother-of-All-Self-Hosting
+website_url: https://github.com/mother-of-all-self-hosting/mash-playbook
+source_code_url: https://github.com/mother-of-all-self-hosting/mash-playbook
+description: Ansible 剧本，帮助你在自己的服务器上以 Docker 容器方式托管各类服务。
+licenses:
+  - AGPL-3.0
+platforms:
+  - Ansible
+  - Docker
+tags:
+  - 自托管解决方案
+stargazers_count: 1185
+updated_at: '2026-12-11'
+archived: false
+commit_history:
+  2026-08: 296
+  2026-09: 348
+  2026-10: 977
+  2026-11: 1470
+  2026-12: 682

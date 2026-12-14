@@ -1,0 +1,24 @@
+name: Hopp
+website_url: https://gethopp.app
+source_code_url: https://github.com/gethopp/hopp
+description: 支持低延迟 4K 屏幕共享、绘图和远程控制的远程结对编程应用，提供 macOS 和 Windows 客户端（Tuple、Pop、Drovio 的替代品）。
+licenses:
+  - AGPL-3.0
+platforms:
+  - Docker
+tags:
+  - 软件开发 - IDE 和工具
+stargazers_count: 757
+updated_at: '2026-11-09'
+archived: false
+current_release:
+  tag: v1.0.33
+  published_at: '2026-10-17'
+commit_history:
+  2026-06: 24
+  2026-07: 19
+  2026-08: 19
+  2026-09: 7
+  2026-10: 8
+  2026-11: 2
+  2026-12: 0

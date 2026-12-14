@@ -1,7 +1,7 @@
 name: AniBridge
 website_url: https://http://anibridge.eliasbenb.dev
 source_code_url: https://github.com/anibridge/anibridge
-description: The smart way to keep your anime lists perfectly synchronized。
+description: 让动漫列表始终保持完美同步的智能方式。
 licenses:
   - GPL-3.0
 platforms:

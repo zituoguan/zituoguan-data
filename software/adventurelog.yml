@@ -1,20 +1,27 @@
 name: AdventureLog
 website_url: https://adventurelog.app
 source_code_url: https://github.com/seanmorley15/AdventureLog
-description: 自托管的旅行追踪和行程规划工具。记录到访地点、规划行程、分享旅行经历。
+description: 旅行追踪与行程规划工具。
 licenses:
   - GPL-3.0
 platforms:
   - Docker
 tags:
   - 日志管理
-stargazers_count: 3960
+  - 旅行规划与管理
+demo_url: https://demo.adventurelog.app/signup
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/adventure-log.webp
+stargazers_count: 3953
 updated_at: '2026-11-24'
 archived: false
 current_release:
   tag: v0.14.0
   published_at: '2026-11-24'
 commit_history:
+  2026-01: 3
+  2026-02: 3
+  2026-03: 10
+  2026-04: 1
   2026-05: 3
   2026-06: 72
   2026-07: 65

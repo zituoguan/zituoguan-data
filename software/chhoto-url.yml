@@ -1,5 +1,5 @@
 name: Chhoto URL
-website_url: https://github.com/SinTan1729/chhoto-url
+website_url: https://chhoto.link
 description: 简单、极其快速且没有臃肿的 URL 缩短工具（simply-shorten 的分支）。
 licenses:
   - MIT
@@ -9,6 +9,7 @@ platforms:
 tags:
   - URL 缩短服务
 source_code_url: https://github.com/SinTan1729/chhoto-url
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/chhoto-url.webp
 stargazers_count: 1041
 updated_at: '2026-12-09'
 archived: false

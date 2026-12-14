@@ -12,22 +12,23 @@ tags:
   - 文件传输和同步
   - 协同办公
 source_code_url: https://github.com/haiwen/seafile
-stargazers_count: 15005
-updated_at: '2026-07-14'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/seafile.webp
+stargazers_count: 15536
+updated_at: '2026-11-25'
 archived: false
 current_release:
   tag: v9.0.5
   published_at: '2024-02-27'
 commit_history:
-  2025-08: 1
-  2025-09: 1
-  2025-10: 3
-  2025-11: 6
-  2025-12: 2
   2026-01: 4
   2026-02: 2
   2026-03: 3
   2026-04: 4
   2026-05: 1
   2026-06: 9
-  2026-07: 4
+  2026-07: 6
+  2026-08: 2
+  2026-09: 0
+  2026-10: 6
+  2026-11: 1
+  2026-12: 0

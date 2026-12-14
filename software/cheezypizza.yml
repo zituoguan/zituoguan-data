@@ -1,0 +1,21 @@
+name: CheezyPizza
+website_url: https://www.cheezypizza.in
+source_code_url: https://github.com/hariharjeevan/cheezypizza
+description: 使用 WebRTC 在浏览器之间直接传输文件。无需上传、无云存储、无中间人。快速、安全、点对点的文件共享。源自 file.pizza。
+licenses:
+  - BSD-3-Clause
+platforms:
+  - Docker
+tags:
+  - 文件传输 - 点对点文件共享
+  - 文件传输 - 单击和拖放上传
+demo_url: https://www.cheezypizza.in
+icon_url: https://www.cheezypizza.in/favicon.ico
+stargazers_count: 199
+updated_at: '2026-12-07'
+archived: false
+commit_history:
+  2026-09: 3
+  2026-10: 0
+  2026-11: 2
+  2026-12: 4

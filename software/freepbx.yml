@@ -1,4 +1,4 @@
-name: FreePBX
+name: Freepbx
 website_url: https://www.freepbx.org
 description: 基于Web的开源图形用户界面，用于控制和管理Asterisk。
 licenses:
@@ -8,3 +8,4 @@ platforms:
 tags:
   - 通信 - SIP
 source_code_url: https://git.freepbx.org/projects/FREEPBX
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/freepbx.webp

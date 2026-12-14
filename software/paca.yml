@@ -1,0 +1,24 @@
+name: Paca
+website_url: https://paca-ai.org
+source_code_url: https://github.com/Paca-AI/paca
+description: AI 原生项目管理平台，AI 智能体和人类在同一看板和冲刺中像 Scrum 队友一样协作。可通过配置文件和 WASM 插件配置（Jira、Trello、ClickUp 的替代品）。
+licenses:
+  - Apache-2.0
+platforms:
+  - Docker
+  - K8S
+tags:
+  - 软件开发 - 项目管理
+stargazers_count: 2181
+updated_at: '2026-12-11'
+archived: false
+current_release:
+  tag: v0.22.3
+  published_at: '2026-12-07'
+commit_history:
+  2026-07: 264
+  2026-08: 314
+  2026-09: 237
+  2026-10: 313
+  2026-11: 603
+  2026-12: 201

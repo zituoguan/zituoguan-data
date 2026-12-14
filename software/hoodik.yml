@@ -1,21 +1,22 @@
 name: Hoodik
-website_url: https://github.com/hudikhq/hoodik
+website_url: https://hoodik.io
 source_code_url: https://github.com/hudikhq/hoodik
-description: Hoodik 是一个自托管的  应用。
+description: 端到端加密的云存储服务器。文件在浏览器中加密和解密，服务器只保存密文。可运行于 SQLite 或 PostgreSQL，数据块存储于本地磁盘或任何兼容 S3 的服务。
 licenses:
-  - GPL-3.0
+  - CC-BY-NC-4.0
 platforms:
   - Docker
 tags:
   - 文件传输 - 对象存储和文件服务器
-stargazers_count: 1579
+  - 文件传输和同步
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/hoodik.webp
+stargazers_count: 1574
 updated_at: '2026-12-08'
 archived: false
 current_release:
   tag: v2.6.2
   published_at: '2026-11-19'
 commit_history:
-  2026-05: 3
   2026-06: 1
   2026-07: 18
   2026-08: 10

@@ -1,6 +1,6 @@
 name: SwingMusic
 website_url: https://swingmusic.vercel.app/
-description: Swing Music 是一个漂亮的、自托管的音乐播放器和本地音频文件的流媒体服务器。就像更酷的 Spotify ... 但请自备音乐。
+description: 美观的音乐播放器和本地音频文件流媒体服务器。像更酷的 Spotify……但请自备音乐。
 licenses:
   - MIT
 platforms:
@@ -9,18 +9,14 @@ platforms:
 tags:
   - 流媒体 - 音频流媒体
 source_code_url: https://github.com/swingmx/swingmusic
-stargazers_count: 2023
-updated_at: '2026-07-06'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/swingmusic.webp
+stargazers_count: 2111
+updated_at: '2026-12-09'
 archived: false
 current_release:
   tag: v3.0.0
   published_at: '2026-06-12'
 commit_history:
-  2025-08: 22
-  2025-09: 0
-  2025-10: 0
-  2025-11: 0
-  2025-12: 10
   2026-01: 13
   2026-02: 0
   2026-03: 0
@@ -28,3 +24,8 @@ commit_history:
   2026-05: 4
   2026-06: 9
   2026-07: 5
+  2026-08: 6
+  2026-09: 0
+  2026-10: 2
+  2026-11: 20
+  2026-12: 10

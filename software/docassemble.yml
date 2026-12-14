@@ -1,6 +1,6 @@
 name: docassemble
 website_url: https://docassemble.org/
-description: 一个用于引导性访谈和文档生成的免费、开源的专家系统，基于Python、YAML和Markdown。
+description: 基于 Python、YAML 和 Markdown，用于引导性访谈和文档组装的系统。
 licenses:
   - MIT
 platforms:
@@ -10,13 +10,14 @@ tags:
   - 投票和活动
 source_code_url: https://github.com/jhpyle/docassemble
 demo_url: https://demo.docassemble.org/run/legal
-stargazers_count: 1026
-updated_at: '2026-12-12'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/docassemble.webp
+stargazers_count: 1025
+updated_at: '2026-12-07'
 archived: false
 commit_history:
   2026-01: 31
   2026-02: 4
-  2026-03: 29
+  2026-03: 30
   2026-04: 21
   2026-05: 26
   2026-06: 14
@@ -25,4 +26,4 @@ commit_history:
   2026-09: 27
   2026-10: 25
   2026-11: 3
-  2026-12: 34
+  2026-12: 19

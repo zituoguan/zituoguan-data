@@ -10,6 +10,7 @@ platforms:
 tags:
   - 维基
 demo_url: https://demo.leafwiki.com
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/leafwiki.webp
 stargazers_count: 1280
 updated_at: '2026-12-08'
 archived: false
@@ -17,6 +18,7 @@ current_release:
   tag: v0.15.2
   published_at: '2026-12-08'
 commit_history:
+  2026-03: 85
   2026-04: 87
   2026-05: 95
   2026-06: 119

@@ -8,7 +8,8 @@ platforms:
   - Docker
 tags:
   - 流媒体 - 多媒体流媒体
-stargazers_count: 1454
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/meelo.webp
+stargazers_count: 1452
 updated_at: '2026-12-11'
 archived: false
 current_release:

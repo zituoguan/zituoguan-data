@@ -1,5 +1,5 @@
 name: Pagure
-website_url: https://pagure.io/pagure
+website_url: https://forge.fedoraproject.org/apps/pagure
 description: 轻量、强大且灵活的以 Git 为中心的代码托管平台，其功能为联邦化和去中心化开发奠定了基础。
 licenses:
   - GPL-2.0
@@ -9,5 +9,5 @@ platforms:
   - deb
 tags:
   - 软件开发 - 项目管理
-source_code_url: https://pagure.io/pagure
+source_code_url: https://forge.fedoraproject.org/apps/pagure
 demo_url: https://pagure.io/

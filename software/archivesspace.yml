@@ -10,7 +10,7 @@ tags:
 source_code_url: https://github.com/archivesspace/archivesspace
 demo_url: https://archivesspace.org/application/sandbox
 stargazers_count: 452
-updated_at: '2026-12-11'
+updated_at: '2026-12-08'
 archived: false
 current_release:
   tag: v5.0.0-RC1
@@ -19,7 +19,7 @@ commit_history:
   2026-01: 186
   2026-02: 87
   2026-03: 43
-  2026-04: 0
+  2026-04: 63
   2026-05: 85
   2026-06: 53
   2026-07: 85
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 81
   2026-10: 148
   2026-11: 161
-  2026-12: 63
+  2026-12: 62

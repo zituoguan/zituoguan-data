@@ -1,11 +1,13 @@
-name: "memEx"
-website_url: "https://codeberg.org/shibao/memEx"
-source_code_url: "https://codeberg.org/shibao/memEx"
-description: "受 Zettelkasten 和 org-mode 启发的结构化个人知识库。"
+name: memEx
+website_url: https://memex-app.shibao.dev
+source_code_url: https://gitlab.com/shibaobun/memex
+description: 受 Zettelkasten 和 org-mode 启发的结构化个人知识库。
 licenses:
   - AGPL-3.0
 platforms:
   - Docker
 tags:
   - 知识管理
-  
+stargazers_count: 2
+updated_at: '2026-12-10'
+archived: false

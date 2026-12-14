@@ -9,14 +9,15 @@ platforms:
 tags:
   - 相册
 source_code_url: https://github.com/LibrePhotos/librephotos
-stargazers_count: 8208
-updated_at: '2026-12-13'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/librephotos.webp
+stargazers_count: 8205
+updated_at: '2026-12-11'
 archived: false
 related_software_url: https://docs.librephotos.com/docs/user-guide/mobile/
 commit_history:
   2026-01: 37
-  2026-02: 80
-  2026-03: 3
+  2026-02: 160
+  2026-03: 42
   2026-04: 194
   2026-05: 40
   2026-06: 53
@@ -25,7 +26,7 @@ commit_history:
   2026-09: 96
   2026-10: 472
   2026-11: 197
-  2026-12: 229
+  2026-12: 201
 current_release:
   tag: 1.8.0
   published_at: '2026-12-08'

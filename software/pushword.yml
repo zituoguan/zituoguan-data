@@ -1,0 +1,25 @@
+name: Pushword
+website_url: https://pushword.piedweb.com
+source_code_url: https://github.com/Pushword/Pushword
+description: 基于 Symfony 的内容管理系统，页面采用 Markdown、主题采用 Twig，可选基于 Git 的平面文件存储。
+licenses:
+  - MIT
+platforms:
+  - PHP
+tags:
+  - 内容管理系统（CMS）
+related_software_url: https://pushword.piedweb.com/extensions
+stargazers_count: 30
+updated_at: '2026-12-11'
+archived: false
+current_release:
+  tag: 1.0.153
+  published_at: '2026-12-11'
+commit_history:
+  2026-06: 136
+  2026-07: 198
+  2026-08: 506
+  2026-09: 254
+  2026-10: 464
+  2026-11: 236
+  2026-12: 155

@@ -1,0 +1,27 @@
+name: LinuxCNC
+website_url: https://www.linuxcnc.org/
+source_code_url: https://github.com/LinuxCNC/linuxcnc
+description: 基于 Linux 的 CNC 机床控制器。可驱动铣床、车床、3D 打印机、激光切割机、等离子切割机、机械臂、六足机器人等。
+licenses:
+  - GPL-2.0
+  - LGPL-3.0
+platforms:
+  - C
+  - deb
+tags:
+  - 制造设备管理
+stargazers_count: 2566
+updated_at: '2026-12-10'
+archived: false
+current_release:
+  tag: v2.10.0-pre2
+  published_at: '2026-09-28'
+commit_history:
+  2026-05: 290
+  2026-06: 259
+  2026-07: 169
+  2026-08: 346
+  2026-09: 365
+  2026-10: 311
+  2026-11: 305
+  2026-12: 95

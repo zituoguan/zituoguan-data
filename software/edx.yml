@@ -1,6 +1,6 @@
 name: edX
 website_url: https://www.edx.org/
-description: Open edX平台是edX.org的开源代码。
+description: 支撑 edX.org 网站的在线学习平台。
 licenses:
   - AGPL-3.0
 platforms:

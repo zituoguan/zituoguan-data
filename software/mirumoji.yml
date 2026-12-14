@@ -1,0 +1,27 @@
+name: Mirumoji
+website_url: https://svdc1.github.io/mirumoji/docs
+demo_url: https://svdc1.github.io/mirumoji/
+source_code_url: https://github.com/svdC1/mirumoji
+description: 日语沉浸式学习工具包，提供可点击的分词字幕、词典查询和转写生成。
+licenses:
+  - MIT
+platforms:
+  - Docker
+  - Python
+tags:
+  - 在线学习与课程
+stargazers_count: 47
+updated_at: '2026-07-21'
+archived: false
+current_release:
+  tag: v3.7.2
+  published_at: '2026-07-21'
+commit_history:
+  2026-05: 20
+  2026-06: 99
+  2026-07: 89
+  2026-08: 0
+  2026-09: 0
+  2026-10: 0
+  2026-11: 0
+  2026-12: 0

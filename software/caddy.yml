@@ -10,7 +10,8 @@ platforms:
   - Docker
 tags:
   - Web 服务器
-stargazers_count: 80145
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/caddy.webp
+stargazers_count: 80196
 updated_at: '2026-12-02'
 archived: false
 current_release:

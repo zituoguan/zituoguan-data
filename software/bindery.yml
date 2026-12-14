@@ -1,0 +1,26 @@
+name: Bindery
+website_url: https://github.com/jarynclouatre/bindery
+source_code_url: https://github.com/jarynclouatre/bindery
+description: 监视文件夹的电子书和漫画转换工具。通过 kepubify 将 EPUB 转为 Kobo KEPUB、通过 Kindle Comic Converter 处理 CBZ/CBR/PDF，支持按设备配置、ComicInfo.xml 命名、章节合并为卷以及 Web 界面。
+licenses:
+  - MIT
+platforms:
+  - Docker
+tags:
+  - 文档管理 - 电子书
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/bindery.webp
+stargazers_count: 67
+updated_at: '2026-09-09'
+archived: false
+current_release:
+  tag: v4.3.2
+  published_at: '2026-09-09'
+commit_history:
+  2026-05: 3
+  2026-06: 1
+  2026-07: 47
+  2026-08: 26
+  2026-09: 2
+  2026-10: 0
+  2026-11: 0
+  2026-12: 0

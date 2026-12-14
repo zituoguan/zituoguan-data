@@ -1,6 +1,6 @@
 name: Screego
 website_url: https://screego.net
-description: Screego 是一个简单的工具，可以通过 Web 浏览器快速分享您的屏幕给一个或多个人。
+description: 通过 Web 浏览器快速与一人或多人共享屏幕的简单工具。
 licenses:
   - GPL-3.0
 platforms:
@@ -10,18 +10,13 @@ tags:
   - 通信 - 定制通信系统
 source_code_url: https://github.com/screego/server
 demo_url: https://app.screego.net/
-stargazers_count: 10457
-updated_at: '2026-05-13'
+stargazers_count: 10767
+updated_at: '2026-10-25'
 archived: false
 current_release:
-  tag: v1.12.4
-  published_at: '2026-05-13'
+  tag: v1.12.6
+  published_at: '2026-09-27'
 commit_history:
-  2025-08: 0
-  2025-09: 0
-  2025-10: 0
-  2025-11: 0
-  2025-12: 1
   2026-01: 6
   2026-02: 0
   2026-03: 0
@@ -29,3 +24,8 @@ commit_history:
   2026-05: 3
   2026-06: 0
   2026-07: 0
+  2026-08: 3
+  2026-09: 2
+  2026-10: 1
+  2026-11: 0
+  2026-12: 0

@@ -1,6 +1,6 @@
 name: Taskwarrior
 website_url: https://taskwarrior.org/
-description: Taskwarrior 是一款自由开源软件，可以通过命令行管理您的待办事项列表。它灵活、快速、高效且不显眼。它完成任务后离开您的视线。
+description: 通过命令行管理待办事项的工具。灵活、快速、高效且不打扰。完成工作后便退出你的视线。
 licenses:
   - MIT
 platforms:
@@ -8,3 +8,4 @@ platforms:
 tags:
   - 任务管理和待办清单
 source_code_url: https://taskwarrior.org/download/#git
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/taskwarrior.webp

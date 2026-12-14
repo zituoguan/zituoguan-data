@@ -10,20 +10,23 @@ platforms:
   - Node.js
 tags:
   - 文件传输和同步
-stargazers_count: 5723
-updated_at: '2026-07-19'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/open-cloud.webp
+stargazers_count: 6502
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: v7.3.0
-  published_at: '2026-07-14'
+  tag: v9.3.0
+  published_at: '2026-12-08'
 commit_history:
-  2025-10: 82
-  2025-11: 140
-  2025-12: 158
   2026-01: 147
   2026-02: 86
-  2026-03: 98
+  2026-03: 99
   2026-04: 117
   2026-05: 152
   2026-06: 157
-  2026-07: 63
+  2026-07: 106
+  2026-08: 299
+  2026-09: 223
+  2026-10: 385
+  2026-11: 382
+  2026-12: 183

@@ -1,0 +1,24 @@
+name: RelayTV
+website_url: https://relaytv.app
+description: 将连接电视的 Linux 主机变成本地播放端点。可从手机发送链接、浏览 Jellyfin 或 Emby 媒体库、播放 IPTV 频道，并通过 Home Assistant 或 HTTP 控制播放（Chromecast 的替代品）。
+licenses:
+  - GPL-3.0
+platforms:
+  - Docker
+tags:
+  - 流媒体 - 多媒体流媒体
+  - 流媒体 - 视频流媒体
+source_code_url: https://github.com/mcgeezy/relaytv
+related_software_url: https://github.com/mcgeezy/relaytv-android
+icon_url: https://relaytv.app/assets/img/logo.png
+stargazers_count: 102
+updated_at: '2026-12-07'
+archived: false
+current_release:
+  tag: v0.14.1
+  published_at: '2026-12-07'
+commit_history:
+  2026-09: 9
+  2026-10: 52
+  2026-11: 20
+  2026-12: 21

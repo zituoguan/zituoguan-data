@@ -1,5 +1,5 @@
 name: EMQX
-website_url: https://www.emqx.io/
+website_url: https://www.emqx.com/
 description: 可扩展的 MQTT 消息代理。单个集群可连接超过 1 亿物联网设备，以 1 毫秒延迟实现每秒 100 万条消息的实时数据传输与处理。
 licenses:
   - Apache-2.0
@@ -10,16 +10,17 @@ tags:
   - 物联网（IoT）
 source_code_url: https://github.com/emqx/emqx
 demo_url: https://www.emqx.com/en/mqtt/public-mqtt5-broker
-stargazers_count: 17012
-updated_at: '2026-12-11'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/emqx.webp
+stargazers_count: 17004
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: e5.10.6
-  published_at: '2026-12-08'
+  tag: 6.3.3
+  published_at: '2026-11-11'
 commit_history:
   2026-01: 438
   2026-02: 679
-  2026-03: 490
+  2026-03: 501
   2026-04: 348
   2026-05: 535
   2026-06: 778
@@ -28,4 +29,4 @@ commit_history:
   2026-09: 1315
   2026-10: 1200
   2026-11: 710
-  2026-12: 352
+  2026-12: 257

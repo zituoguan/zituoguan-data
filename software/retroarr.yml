@@ -1,0 +1,25 @@
+name: RetroArr
+website_url: https://retroarr.app
+source_code_url: https://github.com/RiDDiX/RetroArr
+description: 面向 PC 和复古游戏机的游戏库管理器，具备元数据抓取、索引器搜索、下载自动化和基于浏览器的模拟功能（RomM 的替代品）。
+licenses:
+  - MIT
+platforms:
+  - Docker
+  - .NET
+tags:
+  - 游戏 - 管理工具和控制面板
+depends_3rdparty: true
+stargazers_count: 28
+updated_at: '2026-12-09'
+archived: false
+current_release:
+  tag: v1.0.245
+  published_at: '2026-12-09'
+commit_history:
+  2026-07: 0
+  2026-08: 59
+  2026-09: 40
+  2026-10: 12
+  2026-11: 34
+  2026-12: 6

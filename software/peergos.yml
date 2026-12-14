@@ -8,19 +8,19 @@ platforms:
 tags:
   - 文件传输和同步
 source_code_url: https://github.com/Peergos/Peergos
-stargazers_count: 2434
-updated_at: '2026-07-20'
+stargazers_count: 2563
+updated_at: '2026-12-08'
 archived: false
 commit_history:
-  2025-08: 56
-  2025-09: 82
-  2025-10: 75
-  2025-11: 52
-  2025-12: 31
   2026-01: 4
   2026-02: 168
   2026-03: 50
   2026-04: 155
   2026-05: 86
   2026-06: 135
-  2026-07: 17
+  2026-07: 28
+  2026-08: 190
+  2026-09: 189
+  2026-10: 260
+  2026-11: 257
+  2026-12: 105

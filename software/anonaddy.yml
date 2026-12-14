@@ -1,5 +1,5 @@
 name: AnonAddy
-website_url: https://addy.io/
+website_url: https://anonaddy.com
 description: 用于创建别名的电子邮件转发服务。
 licenses:
   - MIT
@@ -9,7 +9,8 @@ platforms:
 tags:
   - 通信 - 电子邮件 - 完整解决方案
 source_code_url: https://github.com/anonaddy/anonaddy
-stargazers_count: 4978
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/anonaddy.webp
+stargazers_count: 4977
 updated_at: '2026-11-17'
 archived: false
 current_release:
@@ -17,7 +18,7 @@ current_release:
   published_at: '2026-10-29'
 commit_history:
   2026-01: 9
-  2026-02: 5
+  2026-02: 6
   2026-03: 0
   2026-04: 3
   2026-05: 32

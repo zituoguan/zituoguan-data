@@ -1,7 +1,7 @@
 name: Iptv Sources
 website_url: https://github.com/HerbertHe/iptv-sources
 source_code_url: https://github.com/HerbertHe/iptv-sources
-description: Autoupdate iptv sources。
+description: 自动更新 IPTV 源。
 licenses:
   - MIT
 platforms:

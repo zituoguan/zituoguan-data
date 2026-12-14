@@ -1,0 +1,26 @@
+name: StackRender
+website_url: https://stackrender.io/
+description: 数据库模式设计与 SQL 迁移生成器，支持 PostgreSQL、MySQL、MariaDB、SQLite、SQL Server 和 Oracle。
+licenses:
+  - AGPL-3.0
+platforms:
+  - Node.js
+  - Docker
+tags:
+  - 数据库管理
+source_code_url: https://github.com/stackrender/stackrender
+demo_url: https://app.stackrender.io/
+stargazers_count: 564
+updated_at: '2026-10-04'
+archived: false
+current_release:
+  tag: v1.4.0
+  published_at: '2026-06-10'
+commit_history:
+  2026-06: 9
+  2026-07: 0
+  2026-08: 10
+  2026-09: 4
+  2026-10: 1
+  2026-11: 0
+  2026-12: 0

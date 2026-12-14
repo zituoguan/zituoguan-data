@@ -9,8 +9,9 @@ platforms:
 tags:
   - 通信 - 电子邮件 - 完整解决方案
 source_code_url: https://github.com/Mailu/Mailu
-stargazers_count: 7660
-updated_at: '2026-12-12'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/mailu.webp
+stargazers_count: 7658
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: 2024.06.79
@@ -18,8 +19,8 @@ current_release:
 commit_history:
   2026-01: 4
   2026-02: 0
-  2026-03: 7
-  2026-04: 6
+  2026-03: 8
+  2026-04: 4
   2026-05: 16
   2026-06: 20
   2026-07: 28
@@ -27,4 +28,4 @@ commit_history:
   2026-09: 69
   2026-10: 95
   2026-11: 172
-  2026-12: 63
+  2026-12: 49

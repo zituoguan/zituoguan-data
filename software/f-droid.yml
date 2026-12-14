@@ -10,6 +10,7 @@ platforms:
 tags:
   - 软件开发 - 项目管理
 source_code_url: https://gitlab.com/fdroid/fdroidserver
-stargazers_count: 435
-updated_at: '2026-03-26'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/f-droid.webp
+stargazers_count: 453
+updated_at: '2026-12-09'
 archived: false

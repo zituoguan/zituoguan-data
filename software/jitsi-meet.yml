@@ -11,7 +11,8 @@ tags:
   - 通信 - 视频会议
 source_code_url: https://github.com/jitsi/jitsi-meet
 demo_url: https://meet.jit.si
-stargazers_count: 30411
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/jitsi-meet.webp
+stargazers_count: 30399
 updated_at: '2026-12-11'
 archived: false
 current_release:
@@ -29,4 +30,4 @@ commit_history:
   2026-09: 132
   2026-10: 151
   2026-11: 230
-  2026-12: 152
+  2026-12: 132

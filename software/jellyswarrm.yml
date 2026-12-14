@@ -1,7 +1,7 @@
 name: Jellyswarrm
 website_url: https://github.com/LLukas22/Jellyswarrm
 source_code_url: https://github.com/LLukas22/Jellyswarrm
-description: Bring all your Jellyfin servers together。
+description: 将你的所有 Jellyfin 服务器汇聚在一起。
 licenses:
   - GPL-3.0
 platforms:

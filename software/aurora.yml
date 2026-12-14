@@ -1,7 +1,7 @@
 name: Aurora
 website_url: https://github.com/aurora-develop/aurora
 source_code_url: https://github.com/aurora-develop/aurora
-description: Free chatgpt API。
+description: 免费的 ChatGPT API。
 licenses:
   - MIT
 platforms:

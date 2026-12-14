@@ -1,0 +1,14 @@
+name: "AI-Git-Bot"
+website_url: "https://gitbot.eu"
+source_code_url: "https://github.com/tmseidel/ai-git-bot/"
+description: 面向 Git 仓库的 AI 工作流自动化——PR 审查、测试生成、问题细化、编码智能体、文档与翻译同步，支持 Gitea、GitHub、GitLab、Bitbucket 和 Azure DevOps。
+licenses:
+  - MIT
+platforms:
+  - Java
+  - Docker
+tags:
+  - 自动化
+  - 软件开发 - 测试
+depends_3rdparty: true
+icon_url: "https://gitbot.eu/images/logo.png"

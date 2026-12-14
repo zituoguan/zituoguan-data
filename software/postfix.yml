@@ -9,3 +9,4 @@ platforms:
 tags:
   - 通信 - 电子邮件 - 邮件传输代理
 source_code_url: http://www.postfix.org/
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/postfix.webp

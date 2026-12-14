@@ -1,0 +1,11 @@
+name: "ClyoCloud"
+website_url: "https://clyo.cloud/"
+source_code_url: "https://code.weexnes.dev/ClyoCloud"
+description: 注重隐私、效率与美观的个人云存储和媒体管理应用。
+licenses:
+  - AGPL-3.0
+platforms:
+  - Node.js
+tags:
+  - 文件传输 - 基于 Web 的文件管理器
+  - 流媒体 - 视频流媒体

@@ -1,7 +1,7 @@
 name: "Readeck"
 website_url: "https://readeck.org/en/"
 source_code_url: "https://codeberg.org/readeck/readeck"
-description: "保存你喜欢并想永久保留的网页可读内容。可视为书签管理器和稍后阅读工具。"
+description: 保存你喜欢并想永久保留的网页可读内容。可视为书签管理器和稍后阅读工具。
 licenses:
   - AGPL-3.0
 platforms:
@@ -10,4 +10,5 @@ platforms:
 tags:
   - 书签和链接分享
   - 档案和数字保存
-related_software_url: https://codeberg.org/readeck/browser-extension
+related_software_url: "https://codeberg.org/readeck/browser-extension"
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/readeck.webp

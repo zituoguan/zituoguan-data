@@ -1,0 +1,23 @@
+name: Expensave
+website_url: https://github.com/algirdasc/expensave
+source_code_url: https://github.com/algirdasc/expensave
+description: 面向个人和家庭预算管理的记账工具。可在共享日历上记录支出、导入银行账单，并通过报表监控财务状况。
+licenses:
+  - GPL-3.0
+platforms:
+  - Docker
+tags:
+  - 财务与预算管理
+stargazers_count: 59
+updated_at: '2026-12-05'
+archived: false
+current_release:
+  tag: v1.1.7
+  published_at: '2026-11-20'
+commit_history:
+  2026-07: 39
+  2026-08: 37
+  2026-09: 11
+  2026-10: 36
+  2026-11: 7
+  2026-12: 4

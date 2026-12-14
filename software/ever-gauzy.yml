@@ -1,6 +1,6 @@
 name: Ever Gauzy
 website_url: https://gauzy.co
-source_code_url: https://github.com/ever-co/ever-gauzy
+source_code_url: https://github.com/ever-co/gauzy
 description: 开放的业务管理平台，适用于协作型、按需和共享经济（ERP/CRM/HRM/ATS/PM）。
 licenses:
   - AGPL-3.0
@@ -13,17 +13,17 @@ tags:
   - 企业资源规划（ERP）
   - 任务管理和待办清单
 demo_url: https://demo.gauzy.co
-stargazers_count: 8924
-updated_at: '2026-12-03'
+stargazers_count: 8943
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: v111.325.0
-  published_at: '2026-12-03'
+  tag: v111.332.2
+  published_at: '2026-12-10'
 commit_history:
   2026-01: 179
   2026-02: 190
   2026-03: 97
-  2026-04: 30
+  2026-04: 26
   2026-05: 139
   2026-06: 81
   2026-07: 143
@@ -31,4 +31,4 @@ commit_history:
   2026-09: 662
   2026-10: 3942
   2026-11: 4342
-  2026-12: 72
+  2026-12: 335

@@ -10,22 +10,23 @@ tags:
   - 财务与预算管理
 depends_3rdparty: true
 demo_url: https://demo.receiptwrangler.io
-stargazers_count: 252
-updated_at: '2026-07-19'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/receipt-wrangler.webp
+stargazers_count: 306
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v7.0.0
-  published_at: '2026-06-30'
+  tag: v7.3.0
+  published_at: '2026-10-24'
 commit_history:
-  2025-08: 20
-  2025-09: 84
-  2025-10: 11
-  2025-11: 0
-  2025-12: 2
   2026-01: 50
   2026-02: 0
   2026-03: 59
   2026-04: 112
   2026-05: 42
   2026-06: 144
-  2026-07: 181
+  2026-07: 236
+  2026-08: 22
+  2026-09: 39
+  2026-10: 18
+  2026-11: 22
+  2026-12: 7

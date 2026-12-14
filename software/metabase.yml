@@ -9,8 +9,9 @@ platforms:
 tags:
   - 分析
 source_code_url: https://github.com/metabase/metabase
-stargazers_count: 50915
-updated_at: '2026-12-13'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/metabase.webp
+stargazers_count: 50885
+updated_at: '2026-12-11'
 archived: false
 current_release:
   tag: v0.65.9
@@ -27,4 +28,4 @@ commit_history:
   2026-09: 666
   2026-10: 934
   2026-11: 862
-  2026-12: 549
+  2026-12: 503

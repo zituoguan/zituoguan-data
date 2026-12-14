@@ -8,8 +8,9 @@ platforms:
 tags:
   - 流媒体 - 音频流媒体
 source_code_url: https://github.com/moode-player/moode
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/moode-audio.webp
 stargazers_count: 1473
-updated_at: '2026-12-12'
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: r1038
@@ -26,4 +27,4 @@ commit_history:
   2026-09: 65
   2026-10: 111
   2026-11: 190
-  2026-12: 73
+  2026-12: 61

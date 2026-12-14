@@ -8,19 +8,23 @@ platforms:
   - Docker
 tags:
   - 远程访问
-stargazers_count: 14107
-updated_at: '2026-07-19'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/termix.webp
+stargazers_count: 16231
+updated_at: '2026-12-02'
 archived: false
 current_release:
-  tag: release-2.5.1-tag
-  published_at: '2026-07-19'
+  tag: v26.12.0
+  published_at: '2026-12-02'
 commit_history:
-  2025-11: 8
-  2025-12: 1
   2026-01: 20
   2026-02: 6
   2026-03: 23
   2026-04: 10
   2026-05: 21
   2026-06: 36
-  2026-07: 15
+  2026-07: 23
+  2026-08: 22
+  2026-09: 13
+  2026-10: 52
+  2026-11: 25
+  2026-12: 2

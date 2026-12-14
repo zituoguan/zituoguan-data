@@ -10,12 +10,13 @@ tags:
   - 笔记工具
 source_code_url: https://github.com/usememos/memos
 demo_url: https://demo.usememos.com/explore
-stargazers_count: 65066
-updated_at: '2026-12-13'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/memos.webp
+stargazers_count: 65030
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: 26.12.0-rc.1
-  published_at: '2026-12-02'
+  tag: 26.11.3
+  published_at: '2026-11-28'
 commit_history:
   2026-01: 113
   2026-02: 67
@@ -28,4 +29,4 @@ commit_history:
   2026-09: 107
   2026-10: 88
   2026-11: 116
-  2026-12: 31
+  2026-12: 18

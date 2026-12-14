@@ -2,14 +2,15 @@ name: GoAccess
 website_url: http://goaccess.io/
 description: 实时 Web 日志分析器和交互式查看器，可在终端或浏览器中运行。
 licenses:
-  - MIT
+  - GPL-2.0
 platforms:
   - C
 tags:
   - 分析
   - 日志管理
 source_code_url: https://github.com/allinurl/goaccess
-stargazers_count: 21207
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/goaccess.webp
+stargazers_count: 21204
 updated_at: '2026-12-09'
 archived: false
 commit_history:

@@ -11,9 +11,9 @@ tags:
   - 物联网（IoT）
   - 远程访问
 related_software_url: https://gitlab.com/fmd-foss/fmd-android
-stargazers_count: 187
-updated_at: '2026-03-23'
+stargazers_count: 224
+updated_at: '2026-10-30'
 archived: false
 current_release:
-  tag: v0.14.2
-  published_at: '2026-03-23'
+  tag: v0.17.1
+  published_at: '2026-10-30'

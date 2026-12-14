@@ -1,4 +1,4 @@
-name: Wildduck
+name: wildduck
 website_url: https://wildduck.email/
 description: 可伸缩的无单点故障IMAP/POP3邮件服务器。
 licenses:
@@ -9,22 +9,22 @@ platforms:
 tags:
   - 通信 - 电子邮件 - 完整解决方案
 source_code_url: https://github.com/zone-eu/wildduck
-stargazers_count: 2105
-updated_at: '2026-07-17'
+stargazers_count: 2116
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v1.49.4
-  published_at: '2026-06-11'
+  tag: v1.56.0
+  published_at: '2026-12-09'
 commit_history:
-  2025-08: 8
-  2025-09: 5
-  2025-10: 23
-  2025-11: 24
-  2025-12: 13
   2026-01: 31
   2026-02: 13
   2026-03: 22
   2026-04: 14
   2026-05: 22
   2026-06: 20
-  2026-07: 4
+  2026-07: 7
+  2026-08: 18
+  2026-09: 21
+  2026-10: 103
+  2026-11: 16
+  2026-12: 4

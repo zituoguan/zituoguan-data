@@ -8,7 +8,8 @@ platforms:
 tags:
   - 内容管理系统（CMS）
 source_code_url: https://github.com/joomla/joomla-cms
-stargazers_count: 5178
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/joomla.webp
+stargazers_count: 5177
 updated_at: '2026-12-11'
 archived: false
 current_release:

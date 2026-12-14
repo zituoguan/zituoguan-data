@@ -1,0 +1,10 @@
+name: llamafile
+website_url: https://docs.mozilla.ai/llamafile/
+source_code_url: https://github.com/mozilla-ai/llamafile
+description: 可移植的 C++ 工具，可将本地 LLM 打包为单文件可执行程序运行，并提供 Web 界面、兼容 OpenAI 的服务器和 CLI。
+licenses:
+  - Apache-2.0
+platforms:
+  - C++
+tags:
+  - 生成式人工智能（GenAI）

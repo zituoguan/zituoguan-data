@@ -1,6 +1,6 @@
 name: Thelia
 website_url: https://thelia.net/
-description: Thelia 是一款开源且灵活的电子商务解决方案。
+description: 灵活的电子商务解决方案。
 licenses:
   - LGPL-3.0
 platforms:
@@ -9,22 +9,22 @@ tags:
   - 电子商务
 source_code_url: https://github.com/thelia/thelia
 demo_url: https://demo.thelia.net/
-stargazers_count: 877
-updated_at: '2026-06-15'
+stargazers_count: 884
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: 2.6.0
-  published_at: '2025-11-17'
+  tag: 3.4.2
+  published_at: '2026-12-11'
 commit_history:
-  2025-08: 6
-  2025-09: 1
-  2025-10: 5
-  2025-11: 13
-  2025-12: 0
   2026-01: 6
   2026-02: 3
   2026-03: 2
   2026-04: 8
   2026-05: 1
-  2026-06: 2
-  2026-07: 0
+  2026-06: 50
+  2026-07: 33
+  2026-08: 260
+  2026-09: 170
+  2026-10: 910
+  2026-11: 548
+  2026-12: 184

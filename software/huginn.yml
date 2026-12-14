@@ -8,8 +8,9 @@ platforms:
 tags:
   - 自动化
 source_code_url: https://github.com/huginn/huginn
-stargazers_count: 50767
-updated_at: '2026-12-12'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/huginn.webp
+stargazers_count: 50757
+updated_at: '2026-11-29'
 archived: false
 current_release:
   tag: v2026.11.30
@@ -17,7 +18,7 @@ current_release:
 commit_history:
   2026-01: 0
   2026-02: 7
-  2026-03: 124
+  2026-03: 125
   2026-04: 37
   2026-05: 41
   2026-06: 26
@@ -26,4 +27,4 @@ commit_history:
   2026-09: 74
   2026-10: 97
   2026-11: 87
-  2026-12: 4
+  2026-12: 0

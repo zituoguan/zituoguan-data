@@ -1,6 +1,6 @@
 name: Channels DVR Server
 website_url: https://getchannels.com/dvr-server/
-description: 灵活的服务器，为 [Channels](https://getchannels.com) 提供整个家庭的自托管 DVR 体验。
+description: "灵活的服务器，为 [Channels](https://getchannels.com) 提供整个家庭的自托管 DVR 体验。"
 licenses:
   - ⊘ Proprietary
 platforms:

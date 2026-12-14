@@ -1,20 +1,25 @@
 name: NutriTrace
-website_url: https://github.com/TraceApps/nutritrace
+website_url: https://traceapps.github.io/docs/
 source_code_url: https://github.com/TraceApps/nutritrace
-description: NutriTrace 是一个自托管的  应用。
+description: 营养与饮食追踪工具，支持条码扫描、可穿戴设备集成（Fitbit、Withings、Garmin、Health Connect）、自适应卡路里目标、多用户共享和内置 AI 助手（MyFitnessPal、Cronometer 的替代品）。
 licenses:
-  - GPL-3.0
+  - AGPL-3.0
 platforms:
   - Docker
 tags:
   - 任务管理和待办清单
-stargazers_count: 147
-updated_at: '2026-07-19'
+  - 健康和健身
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/nutritrace.webp
+stargazers_count: 440
+updated_at: '2026-10-11'
 archived: false
 current_release:
-  tag: v1.0.1
-  published_at: '2026-07-19'
+  tag: v1.4.0
+  published_at: '2026-10-10'
 commit_history:
-  2026-05: 48
-  2026-06: 8
-  2026-07: 8
+  2026-07: 12
+  2026-08: 11
+  2026-09: 10
+  2026-10: 2
+  2026-11: 0
+  2026-12: 0

@@ -11,22 +11,23 @@ tags:
   - 远程访问
 source_code_url: https://github.com/heyputer/puter
 demo_url: https://puter.com/
-stargazers_count: 42810
-updated_at: '2026-07-20'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/puter.webp
+stargazers_count: 44356
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: 26.07.1
-  published_at: '2026-07-15'
+  tag: '26.11'
+  published_at: '2026-11-02'
 commit_history:
-  2025-08: 178
-  2025-09: 260
-  2025-10: 238
-  2025-11: 172
-  2025-12: 201
   2026-01: 149
   2026-02: 233
   2026-03: 174
   2026-04: 125
   2026-05: 324
   2026-06: 120
-  2026-07: 114
+  2026-07: 220
+  2026-08: 249
+  2026-09: 363
+  2026-10: 513
+  2026-11: 411
+  2026-12: 124

@@ -8,7 +8,8 @@ platforms:
 tags:
   - 内容管理系统（CMS）
 source_code_url: https://github.com/getkirby/kirby
-stargazers_count: 1549
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/kirby.webp
+stargazers_count: 1547
 updated_at: '2026-12-09'
 archived: false
 current_release:
@@ -17,7 +18,7 @@ current_release:
 commit_history:
   2026-01: 93
   2026-02: 38
-  2026-03: 18
+  2026-03: 22
   2026-04: 129
   2026-05: 141
   2026-06: 127

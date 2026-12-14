@@ -10,8 +10,9 @@ platforms:
 tags:
   - 视频监控
 source_code_url: https://github.com/blakeblackshear/frigate
-stargazers_count: 38556
-updated_at: '2026-12-11'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/frigate.webp
+stargazers_count: 38484
+updated_at: '2026-12-09'
 archived: false
 current_release:
   tag: v0.18.4
@@ -19,7 +20,7 @@ current_release:
 commit_history:
   2026-01: 57
   2026-02: 140
-  2026-03: 219
+  2026-03: 222
   2026-04: 139
   2026-05: 97
   2026-06: 74
@@ -28,4 +29,4 @@ commit_history:
   2026-09: 290
   2026-10: 149
   2026-11: 226
-  2026-12: 56
+  2026-12: 55

@@ -1,10 +1,24 @@
 name: Grimmory
-website_url: https://grimmory.org
+website_url: https://grimmory.org/
 source_code_url: https://github.com/grimmory-tools/grimmory
-description: Grimmory 是一个自托管的  应用。
+description: 电子书、漫画和有声书库，内置阅读器、元数据检索、多用户支持、OPDS 和 Kobo/KOReader 同步。
 licenses:
-  - GPL-3.0
+  - AGPL-3.0
 platforms:
   - Docker
 tags:
   - 版本控制
+  - 文档管理 - 电子书
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/grimmory.webp
+stargazers_count: 4866
+updated_at: '2026-12-06'
+archived: false
+current_release:
+  tag: v3.5.1
+  published_at: '2026-11-20'
+commit_history:
+  2026-08: 89
+  2026-09: 164
+  2026-10: 123
+  2026-11: 148
+  2026-12: 21

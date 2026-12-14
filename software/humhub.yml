@@ -8,7 +8,8 @@ platforms:
 tags:
   - 通信 - 社交网络和论坛
 source_code_url: https://github.com/humhub/humhub
-stargazers_count: 6799
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/humhub.webp
+stargazers_count: 6798
 updated_at: '2026-12-10'
 archived: false
 current_release:

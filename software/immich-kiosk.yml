@@ -9,8 +9,9 @@ platforms:
   - Go
 tags:
   - 相册
-related_software: https://github.com/immich-app/immich
-stargazers_count: 1785
+related_software_url: https://github.com/immich-app/immich
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/immich-kiosk.webp
+stargazers_count: 1784
 updated_at: '2026-12-10'
 archived: false
 current_release:
@@ -19,7 +20,7 @@ current_release:
 commit_history:
   2026-01: 82
   2026-02: 141
-  2026-03: 67
+  2026-03: 70
   2026-04: 90
   2026-05: 89
   2026-06: 136

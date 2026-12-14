@@ -9,13 +9,14 @@ tags:
   - 投票和活动
 source_code_url: https://github.com/LimeSurvey/LimeSurvey
 demo_url: https://demo.limesurvey.org
-stargazers_count: 3816
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/limesurvey.webp
+stargazers_count: 3815
 updated_at: '2026-12-11'
 archived: false
 commit_history:
   2026-01: 32
-  2026-02: 43
-  2026-03: 83
+  2026-02: 47
+  2026-03: 133
   2026-04: 164
   2026-05: 160
   2026-06: 153
@@ -24,4 +25,4 @@ commit_history:
   2026-09: 327
   2026-10: 561
   2026-11: 280
-  2026-12: 86
+  2026-12: 85

@@ -9,22 +9,23 @@ tags:
   - 代码粘贴工具
 source_code_url: https://github.com/PrivateBin/PrivateBin
 demo_url: https://privatebin.net/
-stargazers_count: 8461
-updated_at: '2026-07-20'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/privatebin.webp
+stargazers_count: 8801
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: 2.0.5
-  published_at: '2026-07-11'
+  tag: 2.1.1
+  published_at: '2026-11-04'
 commit_history:
-  2025-08: 31
-  2025-09: 47
-  2025-10: 116
-  2025-11: 74
-  2025-12: 22
   2026-01: 50
   2026-02: 59
   2026-03: 19
   2026-04: 30
-  2026-05: 45
-  2026-06: 52
-  2026-07: 64
+  2026-05: 55
+  2026-06: 82
+  2026-07: 114
+  2026-08: 38
+  2026-09: 66
+  2026-10: 156
+  2026-11: 80
+  2026-12: 25

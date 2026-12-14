@@ -9,8 +9,8 @@ tags:
   - 工单
 source_code_url: https://github.com/itflow-org/itflow
 demo_url: https://demo.itflow.org
-stargazers_count: 1091
-updated_at: '2026-12-11'
+stargazers_count: 1089
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: v26.12
@@ -18,7 +18,7 @@ current_release:
 commit_history:
   2026-01: 80
   2026-02: 70
-  2026-03: 119
+  2026-03: 135
   2026-04: 42
   2026-05: 17
   2026-06: 27
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 66
   2026-10: 178
   2026-11: 297
-  2026-12: 136
+  2026-12: 109

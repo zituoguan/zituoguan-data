@@ -8,7 +8,8 @@ platforms:
 tags:
   - 投票和活动
 source_code_url: https://github.com/heyform/heyform
-stargazers_count: 9109
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/heyform.webp
+stargazers_count: 9108
 updated_at: '2026-12-11'
 archived: false
 current_release:

@@ -1,0 +1,22 @@
+name: imagor
+website_url: https://github.com/cshum/imagor
+description: 基于 libvips 的快速、安全的图像处理服务器和 Go 库，支持按需缩放、裁剪、滤镜、格式转换和图像合成，具备签名 URL 和流式管道，适用于高并发吞吐。
+licenses:
+  - Apache-2.0
+platforms:
+  - Docker
+tags:
+  - 代理
+source_code_url: https://github.com/cshum/imagor
+stargazers_count: 4074
+updated_at: '2026-12-11'
+archived: false
+current_release:
+  tag: v1.10.8
+  published_at: '2026-12-11'
+commit_history:
+  2026-08: 27
+  2026-09: 16
+  2026-10: 50
+  2026-11: 48
+  2026-12: 20

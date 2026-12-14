@@ -1,25 +1,26 @@
 name: Fluxer
-website_url: https://docs.fluxer.app/operator/get-started/
+website_url: https://fluxer.com
 source_code_url: https://github.com/fluxerapp/fluxer
-description: 即时消息和 VoIP 通信平台。
+description: 面向好友、群组和社区的即时通讯与 VoIP 平台（Discord 的替代品）。
 licenses:
-  - GPL-3.0
+  - AGPL-3.0
 platforms:
   - Docker
 tags:
   - 通信 - 定制通信系统
-stargazers_count: 11637
-updated_at: '2026-12-13'
+demo_url: https://fluxer.com
+related_software_url: https://github.com/awesome-fluxer/awesome-fluxer
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/fluxer.webp
+stargazers_count: 11565
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: fluxer-release@2026.1213.20510
-  published_at: '2026-12-13'
+  tag: fluxer-release@2026.1211.21323
+  published_at: '2026-12-11'
 commit_history:
-  2026-05: 0
-  2026-06: 47
   2026-07: 59
   2026-08: 692
   2026-09: 587
   2026-10: 1553
   2026-11: 743
-  2026-12: 350
+  2026-12: 289

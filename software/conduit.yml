@@ -8,9 +8,10 @@ platforms:
 tags:
   - 通信 - 定制通信系统
 source_code_url: https://gitlab.com/famedly/conduit
-stargazers_count: 938
-updated_at: '2026-03-05'
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/conduit.webp
+stargazers_count: 964
+updated_at: '2026-11-30'
 archived: false
 current_release:
-  tag: v0.10.12
-  published_at: '2026-02-12'
+  tag: v0.10.17
+  published_at: '2026-11-14'

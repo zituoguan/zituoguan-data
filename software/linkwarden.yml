@@ -9,7 +9,8 @@ platforms:
 tags:
   - 书签和链接分享
 source_code_url: https://github.com/linkwarden/linkwarden
-stargazers_count: 20679
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/linkwarden.webp
+stargazers_count: 20662
 updated_at: '2026-12-04'
 archived: false
 current_release:
@@ -18,7 +19,7 @@ current_release:
 commit_history:
   2026-01: 23
   2026-02: 44
-  2026-03: 34
+  2026-03: 40
   2026-04: 12
   2026-05: 36
   2026-06: 62

@@ -1,4 +1,4 @@
-name: Elasticsearch
+name: ElasticSearch
 website_url: https://www.elastic.co/elasticsearch/
 description: 分布式的、RESTful的搜索和分析引擎。
 licenses:
@@ -8,16 +8,17 @@ platforms:
 tags:
   - 搜索引擎
 source_code_url: https://github.com/elastic/elasticsearch
-stargazers_count: 79491
-updated_at: '2026-12-13'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/elasticsearch.webp
+stargazers_count: 79488
+updated_at: '2026-12-11'
 archived: false
 current_release:
   tag: v9.6.0
   published_at: '2026-12-07'
 commit_history:
   2026-01: 751
-  2026-02: 874
-  2026-03: 1252
+  2026-02: 931
+  2026-03: 1350
   2026-04: 1695
   2026-05: 1375
   2026-06: 1416
@@ -26,4 +27,4 @@ commit_history:
   2026-09: 1309
   2026-10: 1545
   2026-11: 1525
-  2026-12: 794
+  2026-12: 712

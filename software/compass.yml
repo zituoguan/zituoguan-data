@@ -1,0 +1,25 @@
+name: Compass
+website_url: https://adinhodovic.github.io/compass/
+source_code_url: https://github.com/adinhodovic/compass
+description: 面向服务、仪表板和文档的导航页，可从 Docker、Kubernetes、Tailscale 等来源自动发现服务。
+licenses:
+  - Apache-2.0
+platforms:
+  - Go
+  - Docker
+  - K8S
+tags:
+  - 个人仪表板
+stargazers_count: 107
+updated_at: '2026-12-06'
+archived: false
+current_release:
+  tag: 0.14.1
+  published_at: '2026-12-04'
+commit_history:
+  2026-07: 9
+  2026-08: 20
+  2026-09: 20
+  2026-10: 7
+  2026-11: 34
+  2026-12: 15

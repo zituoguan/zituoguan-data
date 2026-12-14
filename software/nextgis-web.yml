@@ -1,0 +1,22 @@
+name: NextGIS Web
+website_url: https://nextgis.com/nextgis-web/
+description: 用于地理空间数据管理、Web 地图发布和以 QGIS 为中心的协作工作流的 Web GIS 服务器。
+licenses:
+  - GPL-3.0
+platforms:
+  - Docker
+tags:
+  - 地图和全球定位系统（GPS）
+source_code_url: https://github.com/nextgis/nextgisweb
+demo_url: https://sandbox.nextgis.com
+stargazers_count: 294
+updated_at: '2026-12-10'
+archived: false
+commit_history:
+  2026-06: 63
+  2026-07: 49
+  2026-08: 48
+  2026-09: 86
+  2026-10: 68
+  2026-11: 48
+  2026-12: 12

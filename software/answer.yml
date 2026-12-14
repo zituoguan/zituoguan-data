@@ -9,16 +9,17 @@ platforms:
 tags:
   - 通信 - 社交网络和论坛
 source_code_url: https://github.com/apache/answer
-stargazers_count: 15733
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/apache-answer.webp
+stargazers_count: 15730
 updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v2.0.4-RC1
-  published_at: '2026-12-09'
+  tag: v2.0.3
+  published_at: '2026-10-09'
 commit_history:
   2026-01: 59
   2026-02: 1
-  2026-03: 0
+  2026-03: 10
   2026-04: 2
   2026-05: 28
   2026-06: 0

@@ -1,0 +1,22 @@
+name: Spacebin
+website_url: https://spaceb.in
+source_code_url: https://github.com/lukewhrit/spacebin
+description: Pastebin 服务器，支持服务端语法高亮、无 JavaScript 界面、密码加密的粘贴、集合和可选用户账户。
+licenses:
+  - Apache-2.0
+platforms:
+  - Go
+  - Docker
+tags:
+  - 代码粘贴工具
+demo_url: https://spaceb.in
+stargazers_count: 167
+updated_at: '2026-11-18'
+archived: false
+current_release:
+  tag: v1.2.2
+  published_at: '2026-11-18'
+commit_history:
+  2026-10: 45
+  2026-11: 8
+  2026-12: 0

@@ -1,4 +1,4 @@
-name: DokuWiki
+name: Dokuwiki
 website_url: https://www.dokuwiki.org/DokuWiki
 description: 易于使用、轻量级、符合标准的维基引擎，具有简单的语法，允许在维基之外阅读数据。所有数据都存储在纯文本文件中，因此不需要数据库。
 licenses:
@@ -8,7 +8,8 @@ platforms:
 tags:
   - 维基
 source_code_url: https://github.com/dokuwiki/dokuwiki
-stargazers_count: 4763
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/dokuwiki.webp
+stargazers_count: 4760
 updated_at: '2026-12-08'
 archived: false
 current_release:
@@ -17,13 +18,13 @@ current_release:
 commit_history:
   2026-01: 1
   2026-02: 2
-  2026-03: 49
-  2026-04: 121
+  2026-03: 50
+  2026-04: 94
   2026-05: 68
   2026-06: 69
   2026-07: 79
   2026-08: 31
-  2026-09: 22
+  2026-09: 21
   2026-10: 6
   2026-11: 52
   2026-12: 1

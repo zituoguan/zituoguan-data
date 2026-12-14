@@ -1,10 +1,26 @@
 name: Tellor
-website_url: https://github.com/Voldrix/Tellor
+website_url: https://tellor.cc/
 source_code_url: https://github.com/Voldrix/Tellor
-description: Tellor 是一个自托管的  应用。
+description: 极简的单用户看板待办应用。简洁、紧凑的界面，可从 Trello 导入看板。
 licenses:
   - MIT
 platforms:
-  - Docker
+  - PHP
 tags:
   - 版本控制
+  - 任务管理和待办清单
+demo_url: https://tellor.cc/demo/?b=18486f63be6bb5f2
+stargazers_count: 16
+updated_at: '2026-12-10'
+archived: false
+current_release:
+  tag: v1.3.0
+  published_at: '2026-12-10'
+commit_history:
+  2026-06: 0
+  2026-07: 1
+  2026-08: 0
+  2026-09: 0
+  2026-10: 0
+  2026-11: 3
+  2026-12: 1

@@ -10,16 +10,17 @@ tags:
   - 通信 - 定制通信系统
 source_code_url: https://github.com/mumble-voip/mumble
 related_software_url: https://wiki.mumble.info/wiki/3rd_Party_Applications
-stargazers_count: 8467
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/mumble.webp
+stargazers_count: 8463
 updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v1.6.0-alpha2
-  published_at: '2026-10-25'
+  tag: v1.5.939
+  published_at: '2026-10-11'
 commit_history:
   2026-01: 39
   2026-02: 32
-  2026-03: 33
+  2026-03: 36
   2026-04: 31
   2026-05: 11
   2026-06: 8

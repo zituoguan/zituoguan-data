@@ -1,25 +1,12 @@
 name: Maintainerr
 website_url: https://maintainerr.info
 source_code_url: https://github.com/Maintainerr/Maintainerr
-description: 服务器和服务的监控与告警平台。 AI 驱动的智能应用和智能体平台。
+description: 基于规则的媒体库维护工具，为 Plex、Jellyfin 和 Emby 自动清理媒体。
 licenses:
-  - GPL-3.0
+  - MIT
 platforms:
   - Docker
+  - K8S
 tags:
   - 流媒体 - 视频流媒体
-stargazers_count: 2478
-updated_at: '2026-12-13'
-archived: false
-current_release:
-  tag: v3.34.0
-  published_at: '2026-12-09'
-commit_history:
-  2026-05: 268
-  2026-06: 208
-  2026-07: 180
-  2026-08: 449
-  2026-09: 282
-  2026-10: 191
-  2026-11: 169
-  2026-12: 92
+  - 媒体管理

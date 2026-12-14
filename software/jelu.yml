@@ -9,7 +9,8 @@ platforms:
   - Docker
 tags:
   - 书签和链接分享
-stargazers_count: 762
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/jelu.webp
+stargazers_count: 761
 updated_at: '2026-12-08'
 archived: false
 current_release:
@@ -18,7 +19,7 @@ current_release:
 commit_history:
   2026-01: 6
   2026-02: 4
-  2026-03: 17
+  2026-03: 19
   2026-04: 6
   2026-05: 14
   2026-06: 8

@@ -9,8 +9,9 @@ tags:
   - 通信 - 社交网络和论坛
 source_code_url: https://github.com/discourse/discourse
 demo_url: https://try.discourse.org/
-stargazers_count: 48188
-updated_at: '2026-12-12'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/discourse.webp
+stargazers_count: 48187
+updated_at: '2026-12-11'
 archived: false
 commit_history:
   2026-01: 403
@@ -24,7 +25,7 @@ commit_history:
   2026-09: 820
   2026-10: 712
   2026-11: 938
-  2026-12: 402
+  2026-12: 366
 current_release:
   tag: _gh-attach-assets
   published_at: '2026-07-15'

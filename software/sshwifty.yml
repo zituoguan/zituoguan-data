@@ -1,6 +1,6 @@
 name: Sshwifty
 website_url: https://github.com/nirui/sshwifty
-description: Sshwifty是为Web而制作的SSH和Telnet连接器。
+description: 为 Web 打造的 SSH 和 Telnet 连接器。
 licenses:
   - AGPL-3.0
 platforms:
@@ -10,18 +10,14 @@ tags:
   - 远程访问
 source_code_url: https://github.com/nirui/sshwifty
 demo_url: https://sshwifty-demo.nirui.org
-stargazers_count: 3113
-updated_at: '2026-07-08'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/sshwifty.webp
+stargazers_count: 3133
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: 0.4.8-beta-release-prebuild
-  published_at: '2026-07-08'
+  tag: 0.4.15-beta-release-prebuild
+  published_at: '2026-12-09'
 commit_history:
-  2025-08: 8
-  2025-09: 0
-  2025-10: 4
-  2025-11: 8
-  2025-12: 6
   2026-01: 2
   2026-02: 0
   2026-03: 10
@@ -29,3 +25,8 @@ commit_history:
   2026-05: 15
   2026-06: 0
   2026-07: 3
+  2026-08: 3
+  2026-09: 2
+  2026-10: 2
+  2026-11: 11
+  2026-12: 10

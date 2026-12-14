@@ -1,6 +1,6 @@
 name: Open Source POS
 website_url: https://github.com/opensourcepos/opensourcepos
-description: 开源销售点是一个基于Web的销售点系统。
+description: 基于 Web 的销售点系统。
 licenses:
   - MIT
 platforms:
@@ -8,22 +8,22 @@ platforms:
 tags:
   - 电子商务
 source_code_url: https://github.com/opensourcepos/opensourcepos
-stargazers_count: 4298
-updated_at: '2026-07-10'
+stargazers_count: 4552
+updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: unstable
-  published_at: '2026-07-10'
+  tag: 3.4.3
+  published_at: '2026-10-22'
 commit_history:
-  2025-08: 12
-  2025-09: 0
-  2025-10: 6
-  2025-11: 10
-  2025-12: 8
   2026-01: 1
   2026-02: 2
   2026-03: 85
   2026-04: 83
   2026-05: 17
   2026-06: 8
-  2026-07: 3
+  2026-07: 8
+  2026-08: 32
+  2026-09: 31
+  2026-10: 92
+  2026-11: 37
+  2026-12: 15

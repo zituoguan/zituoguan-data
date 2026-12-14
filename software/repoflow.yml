@@ -1,6 +1,6 @@
-name: RepoFlow
-website_url: https://www.repoflow.io
-description: 简化 npm、PyPI、Docker、Go、Helm 等的包管理。提供 10GB 存储、10GB 带宽、100 个包和无限用户的免费云端试用，或可自托管（仅限个人使用）。
+name: "RepoFlow"
+website_url: "https://www.repoflow.io"
+description: 简化 npm、PyPI、Docker、Go、Helm 等的包管理。云端可免费试用，提供 10GB 存储、10GB 带宽、100 个包和无限用户；也可在自有服务器上部署，仅限个人使用。
 licenses:
   - ⊘ Proprietary
 platforms:
@@ -9,3 +9,4 @@ platforms:
 tags:
   - 软件开发 - IDE 和工具
 source_code_url: https://www.repoflow.io
+icon_url: "https://cdn.jsdelivr.net/gh/selfhst/icons/webp/repoflow.webp"

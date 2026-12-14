@@ -1,0 +1,24 @@
+name: PlugNPiN
+website_url: https://deepspace2.github.io/PlugNPiN
+source_code_url: https://github.com/deepspace2/plugnpin
+description: 自动抓取带有特定标签的容器，并在 Pi-Hole/AdGuard Home 中创建本地 DNS/CNAME 记录、在 Nginx Proxy Manager 中创建代理主机。
+licenses:
+  - GPL-3.0
+platforms:
+  - Docker
+tags:
+  - 网络工具
+stargazers_count: 70
+updated_at: '2026-12-05'
+archived: false
+current_release:
+  tag: v1.1.0
+  published_at: '2026-12-02'
+commit_history:
+  2026-06: 9
+  2026-07: 5
+  2026-08: 0
+  2026-09: 0
+  2026-10: 0
+  2026-11: 2
+  2026-12: 1

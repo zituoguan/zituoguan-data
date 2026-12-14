@@ -1,0 +1,25 @@
+name: TimeTracker
+website_url: https://timetracker.drytrix.com/
+source_code_url: https://github.com/drytrix/TimeTracker
+description: 跨项目和客户跟踪时间，具备计时器、看板任务、CRM、费用跟踪、多币种发票（PDF、Peppol/ZugFerd 电子发票）、报表、OIDC/SSO 和 REST API。
+licenses:
+  - GPL-3.0
+platforms:
+  - Docker
+tags:
+  - 工时记录
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/timetracker.webp
+stargazers_count: 653
+updated_at: '2026-12-11'
+archived: false
+current_release:
+  tag: v5.24.0
+  published_at: '2026-12-06'
+commit_history:
+  2026-06: 59
+  2026-07: 67
+  2026-08: 130
+  2026-09: 85
+  2026-10: 92
+  2026-11: 425
+  2026-12: 94

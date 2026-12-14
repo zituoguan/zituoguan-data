@@ -1,7 +1,7 @@
 name: Cherry
 website_url: https://github.com/haishanh/cherry
 source_code_url: https://github.com/haishanh/cherry
-description: Cherry is a self-hostable bookmark service。
+description: Cherry 是一款可自托管的书签服务。
 licenses:
   - MIT
 platforms:

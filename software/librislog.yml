@@ -1,7 +1,7 @@
 name: Librislog
 website_url: https://github.com/codebude/librislog
 source_code_url: https://github.com/codebude/librislog
-description: Just a book tracker.
+description: 简单的书籍追踪工具。
 licenses:
   - MIT
 platforms:

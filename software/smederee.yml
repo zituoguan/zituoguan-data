@@ -1,6 +1,6 @@
-name: Smederee
-website_url: https://smeder.ee
-source_code_url: https://smeder.ee/~jan0sch/smederee
+name: "Smederee"
+website_url: "https://smeder.ee"
+source_code_url: "https://smeder.ee/~jan0sch/smederee"
 description: 一个节俭的平台，致力于帮助人们一起构建出色的软件，充分发挥Darcs版本控制系统的力量。
 licenses:
   - AGPL-3.0

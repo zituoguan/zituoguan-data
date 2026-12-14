@@ -9,6 +9,7 @@ platforms:
 tags:
   - 媒体管理
 depends_3rdparty: true
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/lidify.webp
 stargazers_count: 615
 updated_at: '2026-12-08'
 archived: false

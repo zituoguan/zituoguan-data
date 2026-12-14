@@ -1,0 +1,27 @@
+name: 1time
+website_url: https://1time.io
+source_code_url: https://github.com/shingrus/1time.io
+description: 零知识的一次性秘密分享。可为密码、API 密钥或文件创建一次性链接，在浏览器端加密、明文不会到达服务器，并在允许的查看次数（默认一次）后自动销毁。
+licenses:
+  - MIT
+platforms:
+  - Docker
+tags:
+  - 代码粘贴工具
+  - 文件传输 - 单击和拖放上传
+demo_url: https://1time.io
+stargazers_count: 157
+updated_at: '2026-12-10'
+archived: false
+current_release:
+  tag: v1.5.0-quantum-safe
+  published_at: '2026-12-08'
+commit_history:
+  2026-06: 21
+  2026-07: 29
+  2026-08: 42
+  2026-09: 38
+  2026-10: 15
+  2026-11: 42
+  2026-12: 24
+icon_url: https://raw.githubusercontent.com/shingrus/1time.io/master/frontend/public/logo-512.png

@@ -8,7 +8,8 @@ platforms:
 tags:
   - 物联网（IoT）
 source_code_url: https://github.com/ioBroker/ioBroker
-stargazers_count: 1395
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/iobroker.webp
+stargazers_count: 1394
 updated_at: '2026-12-06'
 archived: false
 current_release:

@@ -1,10 +1,14 @@
-name: "Cannery"
-website_url: "https://cannery.app"
-source_code_url: "https://codeberg.org/shibao/cannery"
-description: "枪支和弹药追踪应用。"
+name: Cannery
+website_url: https://cannery.app
+source_code_url: https://gitlab.com/shibaobun/cannery
+description: 枪支和弹药追踪应用。
 licenses:
   - AGPL-3.0
 platforms:
   - Docker
 tags:
   - 库存管理
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/cannery.webp
+stargazers_count: 2
+updated_at: '2026-12-10'
+archived: false

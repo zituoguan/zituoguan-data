@@ -9,14 +9,20 @@ platforms:
   - Node.js
 tags:
   - 文件传输 - 单击和拖放上传
-stargazers_count: 281
-updated_at: '2026-07-18'
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/pingvin-share-x.webp
+stargazers_count: 621
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v1.21.1
-  published_at: '2026-07-17'
+  tag: v2.2.1
+  published_at: '2026-12-06'
 commit_history:
   2026-04: 30
   2026-05: 24
   2026-06: 25
-  2026-07: 18
+  2026-07: 27
+  2026-08: 45
+  2026-09: 17
+  2026-10: 45
+  2026-11: 17
+  2026-12: 8

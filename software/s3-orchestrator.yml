@@ -1,0 +1,24 @@
+name: s3-orchestrator
+website_url: https://s3-orchestrator.munchbox.cc
+source_code_url: https://github.com/afreidah/s3-orchestrator
+description: 存储编排层，将多个云服务商呈现为单个 S3 端点，在其中保留 N 份副本并支持读取故障转移，可选按后端限制字节数、请求数、入站和出站流量，支持 zstd 压缩和信封加密。
+licenses:
+  - MIT
+platforms:
+  - Go
+  - Docker
+  - deb
+  - K8S
+tags:
+  - 文件传输 - 对象存储和文件服务器
+stargazers_count: 89
+updated_at: '2026-12-11'
+archived: false
+current_release:
+  tag: v0.191.0
+  published_at: '2026-11-28'
+commit_history:
+  2026-09: 112
+  2026-10: 144
+  2026-11: 75
+  2026-12: 6

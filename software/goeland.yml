@@ -1,0 +1,26 @@
+name: Goeland
+website_url: https://github.com/slurdge/goeland
+source_code_url: https://github.com/slurdge/goeland
+description: 将任意 RSS/Atom 订阅源转换为精美的电子邮件摘要。
+licenses:
+  - MIT
+platforms:
+  - Go
+  - Docker
+tags:
+  - RSS 阅读器
+stargazers_count: 211
+updated_at: '2026-12-08'
+archived: false
+current_release:
+  tag: v0.30.1
+  published_at: '2026-12-07'
+commit_history:
+  2026-05: 5
+  2026-06: 9
+  2026-07: 13
+  2026-08: 39
+  2026-09: 14
+  2026-10: 6
+  2026-11: 1
+  2026-12: 28

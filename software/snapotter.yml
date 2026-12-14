@@ -1,20 +1,26 @@
 name: SnapOtter
 website_url: https://snapotter.com
 source_code_url: https://github.com/snapotter-hq/SnapOtter
-description: 照片管理和相册展示平台。
+description: 200 多种用于转换和编辑图片、视频、音频和 PDF 的 Web 工具套件，包含基于图层的图像编辑器、OCR、转录、背景移除和批处理管道（SmallPDF、iLovePDF、CloudConvert 的替代品）。
 licenses:
-  - GPL-3.0
+  - AGPL-3.0
 platforms:
   - Docker
 tags:
   - 相册
-stargazers_count: 2062
-updated_at: '2026-07-20'
+  - 文档管理
+demo_url: https://demo.snapotter.com
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/snapotter.webp
+stargazers_count: 3087
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: v2.1.0
-  published_at: '2026-07-10'
+  tag: v2.4.0
+  published_at: '2026-12-03'
 commit_history:
-  2026-05: 448
-  2026-06: 517
-  2026-07: 167
+  2026-07: 250
+  2026-08: 91
+  2026-09: 252
+  2026-10: 1283
+  2026-11: 556
+  2026-12: 348

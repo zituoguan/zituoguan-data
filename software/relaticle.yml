@@ -1,20 +1,26 @@
 name: Relaticle
 website_url: https://relaticle.com
 source_code_url: https://github.com/relaticle/relaticle
-description: 应用发布和更新通知平台。
+description: 带 MCP 服务器、需人工确认更改的 AI 助手、REST API、自定义字段和看板的 CRM。
 licenses:
-  - GPL-3.0
+  - AGPL-3.0
 platforms:
+  - PHP
   - Docker
 tags:
   - 部署自动化
-stargazers_count: 1458
-updated_at: '2026-07-19'
+  - 客户关系管理（CRM）
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/relaticle.webp
+stargazers_count: 1971
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v3.3.16
-  published_at: '2026-07-19'
+  tag: v3.17.0
+  published_at: '2026-12-10'
 commit_history:
-  2026-05: 16
-  2026-06: 30
-  2026-07: 12
+  2026-07: 18
+  2026-08: 349
+  2026-09: 832
+  2026-10: 1706
+  2026-11: 1833
+  2026-12: 394

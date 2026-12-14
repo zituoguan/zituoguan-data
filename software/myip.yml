@@ -11,7 +11,8 @@ tags:
   - 网络工具
 depends_3rdparty: true
 demo_url: https://ipcheck.ing
-stargazers_count: 12546
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/myip.webp
+stargazers_count: 12526
 updated_at: '2026-12-07'
 archived: false
 current_release:
@@ -20,7 +21,7 @@ current_release:
 commit_history:
   2026-01: 15
   2026-02: 6
-  2026-03: 5
+  2026-03: 7
   2026-04: 251
   2026-05: 111
   2026-06: 64

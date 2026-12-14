@@ -1,5 +1,5 @@
 name: ChronoFrame
-website_url: https://github.com/HoshinoSuzumi/chronoframe
+website_url: https://chronoframe.bh8.ga/
 source_code_url: https://github.com/HoshinoSuzumi/chronoframe
 description: 个人图库应用程序，具有在线照片管理功能，支持动态/实时照片和探索地图。
 licenses:
@@ -10,8 +10,9 @@ platforms:
 tags:
   - 相册
 demo_url: https://lens.bh8.ga/
-stargazers_count: 2002
-updated_at: '2026-12-12'
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/chronoframe.webp
+stargazers_count: 1999
+updated_at: '2026-11-23'
 archived: false
 current_release:
   tag: v1.3.1
@@ -27,5 +28,5 @@ commit_history:
   2026-08: 12
   2026-09: 34
   2026-10: 615
-  2026-11: 263
-  2026-12: 2
+  2026-11: 262
+  2026-12: 0

@@ -1,7 +1,7 @@
 name: IronCalc
 website_url: https://www.ironcalc.com
 source_code_url: https://github.com/ironcalc/IronCalc
-description: Main engine of the IronCalc ecosystem。
+description: IronCalc 生态的核心引擎。
 licenses:
   - GPL-3.0
 platforms:

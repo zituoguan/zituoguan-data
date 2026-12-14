@@ -1,6 +1,6 @@
 name: EasyWI
 website_url: https://easy-wi.com
-description: Easy-Wi 是一个 Web 界面，允许您管理服务器守护程序，如游戏服务器。此外，它为您提供了一个包括全自动游戏和语音服务器租赁服务的 CMS。
+description: 可管理游戏服务器等服务器守护进程的 Web 界面。此外还提供包含全自动游戏和语音服务器租赁服务的 CMS。
 licenses:
   - GPL-3.0
 platforms:
@@ -13,8 +13,8 @@ stargazers_count: 246
 updated_at: '2026-03-01'
 archived: false
 current_release:
-  tag: 6.2.5
-  published_at: '2023-10-04'
+  tag: 6.2.2
+  published_at: '2023-01-10'
 commit_history:
   2026-01: 0
   2026-02: 0

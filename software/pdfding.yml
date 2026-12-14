@@ -1,6 +1,6 @@
 name: PdfDing
 website_url: https://www.pdfding.com
-source_code_url: https://github.com/mrmn2/PdfDing
+source_code_url: https://codeberg.org/mrmn/PdfDing
 demo_url: https://demo.pdfding.com
 description: PDF 管理器、查看器和编辑器，在多设备上提供流畅的用户体验。设计极简、快速，使用 Docker 即可轻松部署。
 licenses:
@@ -10,22 +10,4 @@ platforms:
   - K8S
 tags:
   - 文档管理
-stargazers_count: 1762
-updated_at: '2026-07-14'
-archived: false
-current_release:
-  tag: v1.10.0
-  published_at: '2026-07-09'
-commit_history:
-  2025-08: 0
-  2025-09: 7
-  2025-10: 16
-  2025-11: 57
-  2025-12: 20
-  2026-01: 19
-  2026-02: 21
-  2026-03: 43
-  2026-04: 7
-  2026-05: 0
-  2026-06: 30
-  2026-07: 10
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/pdfding.webp

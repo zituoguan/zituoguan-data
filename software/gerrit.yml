@@ -9,13 +9,14 @@ platforms:
 tags:
   - 软件开发 - 项目管理
 source_code_url: https://github.com/GerritCodeReview/gerrit
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/gerrit.webp
 stargazers_count: 1247
-updated_at: '2026-12-11'
+updated_at: '2026-12-10'
 archived: false
 commit_history:
   2026-01: 177
   2026-02: 232
-  2026-03: 192
+  2026-03: 197
   2026-04: 253
   2026-05: 183
   2026-06: 154
@@ -24,4 +25,4 @@ commit_history:
   2026-09: 292
   2026-10: 677
   2026-11: 202
-  2026-12: 40
+  2026-12: 37

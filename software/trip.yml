@@ -1,30 +1,32 @@
 name: TRIP
 website_url: https://itskovacs-trip.netlify.app/
 source_code_url: https://github.com/itskovacs/trip
-description: 极简 POI 地图追踪与行程规划工具。
+description: 极简的兴趣点（POI）地图追踪与行程规划工具。
 licenses:
   - MIT
 platforms:
   - Docker
 tags:
   - 地图和全球定位系统（GPS）
+  - 旅行规划与管理
 demo_url: https://itskovacs-trip.netlify.app/home
-stargazers_count: 1698
-updated_at: '2026-07-14'
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/trip.webp
+stargazers_count: 1977
+updated_at: '2026-10-02'
 archived: false
 current_release:
-  tag: 1.45.2
-  published_at: '2026-05-30'
+  tag: 1.50.1
+  published_at: '2026-10-02'
 commit_history:
-  2025-08: 100
-  2025-09: 12
-  2025-10: 101
-  2025-11: 146
-  2025-12: 1
   2026-01: 78
   2026-02: 43
   2026-03: 73
   2026-04: 0
   2026-05: 18
   2026-06: 1
-  2026-07: 3
+  2026-07: 30
+  2026-08: 29
+  2026-09: 12
+  2026-10: 4
+  2026-11: 0
+  2026-12: 0

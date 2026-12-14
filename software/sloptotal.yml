@@ -1,0 +1,22 @@
+name: SlopTotal
+website_url: https://sloptotal.com
+description: 在自己硬件上运行 23 个开源检测器来识别 AI 生成的文本，并显示每个引擎的评分。
+licenses:
+  - MIT
+platforms:
+  - Python
+  - Docker
+tags:
+  - 生成式人工智能（GenAI）
+source_code_url: https://github.com/pablocaeg/sloptotal
+demo_url: https://sloptotal.com
+stargazers_count: 215
+updated_at: '2026-12-08'
+archived: false
+current_release:
+  tag: v1.4.0
+  published_at: '2026-12-08'
+commit_history:
+  2026-10: 76
+  2026-11: 24
+  2026-12: 4

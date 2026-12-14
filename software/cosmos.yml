@@ -1,21 +1,26 @@
 name: Cosmos
-website_url: https://cosmos-cloud.io
-source_code_url: https://github.com/azukaar/Cosmos-Server
+website_url: https://cosmos-cloud.io/
 description: 自托管平台，集成反向代理、SSL 证书管理、SSO 认证、防火墙和 Docker 管理。
 licenses:
-  - AGPL-3.0
+  - Apache-2.0
+  - Commons-Clause
 platforms:
-  - JavaScript
   - Docker
+  - Go
 tags:
   - 控制面板
-stargazers_count: 6211
-updated_at: '2026-12-12'
+source_code_url: https://github.com/azukaar/cosmos-Server
+stargazers_count: 6210
+updated_at: '2026-11-29'
 archived: false
 current_release:
   tag: v0.24.1
   published_at: '2026-11-29'
 commit_history:
+  2026-01: 16
+  2026-02: 44
+  2026-03: 30
+  2026-04: 7
   2026-05: 10
   2026-06: 5
   2026-07: 8
@@ -23,4 +28,4 @@ commit_history:
   2026-09: 4
   2026-10: 7
   2026-11: 4
-  2026-12: 2
+  2026-12: 0

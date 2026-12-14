@@ -1,7 +1,7 @@
 name: LLMKube
 website_url: https://llmkube.com
 source_code_url: https://github.com/defilantech/LLMKube
-description: 面向 llama.cpp 原生 LLM 推理的 Kubernetes Operator，支持 GPU 调度、Apple Silicon Metal 加速及兼容 OpenAI 的 API。
+description: 用于 LLM 推理的 Kubernetes operator，支持可插拔运行时（llama.cpp、vLLM、TGI、Ollama、vllm-swift）、多 GPU 分片、NVIDIA CUDA 与 Apple Silicon Metal，以及兼容 OpenAI 的 API。
 licenses:
   - Apache-2.0
 platforms:
@@ -10,12 +10,12 @@ platforms:
   - K8S
 tags:
   - 生成式人工智能（GenAI）
-stargazers_count: 282
-updated_at: '2026-12-12'
+stargazers_count: 283
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: v0.11.2
-  published_at: '2026-12-12'
+  tag: v0.11.1
+  published_at: '2026-12-07'
 commit_history:
   2026-02: 40
   2026-03: 42
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 128
   2026-10: 200
   2026-11: 157
-  2026-12: 38
+  2026-12: 29

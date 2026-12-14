@@ -1,6 +1,6 @@
 name: Strapi
 website_url: https://strapi.io/
-description: 最先进的开源内容管理框架（无头CMS），可以轻松构建强大的API。
+description: 无头 CMS，让开发者快速构建内容 API，同时为内容创作者提供友好的编辑界面。
 licenses:
   - MIT
 platforms:
@@ -8,22 +8,23 @@ platforms:
 tags:
   - 内容管理系统（CMS）
 source_code_url: https://github.com/strapi/strapi
-stargazers_count: 72691
-updated_at: '2026-07-20'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/strapi.webp
+stargazers_count: 73697
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: v5.50.2
-  published_at: '2026-07-15'
+  tag: v5.66.0
+  published_at: '2026-12-09'
 commit_history:
-  2025-08: 51
-  2025-09: 51
-  2025-10: 122
-  2025-11: 84
-  2025-12: 72
   2026-01: 72
-  2026-02: 91
-  2026-03: 98
+  2026-02: 93
+  2026-03: 102
   2026-04: 162
   2026-05: 144
   2026-06: 228
-  2026-07: 122
+  2026-07: 197
+  2026-08: 127
+  2026-09: 195
+  2026-10: 257
+  2026-11: 509
+  2026-12: 174

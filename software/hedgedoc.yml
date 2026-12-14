@@ -10,7 +10,8 @@ tags:
   - 笔记工具
 source_code_url: https://github.com/hedgedoc/hedgedoc
 demo_url: https://demo.hedgedoc.org/
-stargazers_count: 7617
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/hedgedoc.webp
+stargazers_count: 7612
 updated_at: '2026-12-04'
 archived: false
 current_release:

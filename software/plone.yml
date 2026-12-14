@@ -1,6 +1,6 @@
 name: Plone
 website_url: https://plone.org/
-description: 强大的开源内容管理系统（CMS）。
+description: 用于创建、编辑和管理网站、内网和定制解决方案等数字内容的内容管理系统。
 licenses:
   - ZPL-2.0
 platforms:

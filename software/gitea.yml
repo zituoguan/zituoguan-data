@@ -10,9 +10,10 @@ platforms:
 tags:
   - 软件开发 - 项目管理
 source_code_url: https://github.com/go-gitea/gitea
-demo_url: https://demo.gitea.com
-stargazers_count: 59608
-updated_at: '2026-12-13'
+demo_url: https://gitea.com/explore/repos
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/gitea.webp
+stargazers_count: 59589
+updated_at: '2026-12-11'
 archived: false
 current_release:
   tag: v28.4.0
@@ -29,4 +30,4 @@ commit_history:
   2026-09: 151
   2026-10: 266
   2026-11: 242
-  2026-12: 76
+  2026-12: 67

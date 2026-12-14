@@ -1,6 +1,6 @@
 name: SeaweedFS
 website_url: https://github.com/seaweedfs/seaweedfs
-description: SeaweedFS 是一个开源的分布式文件系统，支持 WebDAV、S3 API、FUSE 挂载、HDFS 等，针对大量小文件进行优化，易于扩展容量。
+description: 支持 WebDAV、S3 API、FUSE 挂载、HDFS 等的分布式文件系统，针对大量小文件优化，易于扩展容量。
 licenses:
   - Apache-2.0
 platforms:
@@ -8,22 +8,23 @@ platforms:
 tags:
   - 文件传输 - 对象存储和文件服务器
 source_code_url: https://github.com/seaweedfs/seaweedfs
-stargazers_count: 33607
-updated_at: '2026-07-20'
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/seaweedfs.webp
+stargazers_count: 36520
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: '4.40'
-  published_at: '2026-07-20'
+  tag: '4.57'
+  published_at: '2026-12-07'
 commit_history:
-  2025-08: 102
-  2025-09: 47
-  2025-10: 110
-  2025-11: 134
-  2025-12: 279
   2026-01: 347
   2026-02: 238
   2026-03: 303
   2026-04: 360
   2026-05: 364
   2026-06: 316
-  2026-07: 143
+  2026-07: 245
+  2026-08: 379
+  2026-09: 358
+  2026-10: 620
+  2026-11: 4260
+  2026-12: 1018

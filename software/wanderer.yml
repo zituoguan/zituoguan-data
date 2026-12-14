@@ -1,21 +1,33 @@
-name: Wanderer
-website_url: https://wanderer.to
+name: wanderer
+website_url: https://github.com/open-wanderer/wanderer
 source_code_url: https://github.com/open-wanderer/wanderer
 description: 自托管的户外徒步路线数据库。上传 GPX、规划路线、分享轨迹，支持 ActivityPub 联邦。
 licenses:
   - AGPL-3.0
 platforms:
-  - Go
   - Docker
+  - Go
+  - Node.js
 tags:
   - 通信 - 社交网络和论坛
-stargazers_count: 3756
-updated_at: '2026-07-07'
+demo_url: https://demo.wanderer.to
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/wanderer.webp
+stargazers_count: 4109
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v0.20.0
-  published_at: '2026-07-07'
+  tag: v0.21.2
+  published_at: '2026-10-24'
 commit_history:
+  2026-01: 23
+  2026-02: 67
+  2026-03: 29
+  2026-04: 27
   2026-05: 34
   2026-06: 24
   2026-07: 20
+  2026-08: 11
+  2026-09: 265
+  2026-10: 285
+  2026-11: 157
+  2026-12: 28

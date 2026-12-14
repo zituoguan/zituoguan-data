@@ -9,8 +9,9 @@ platforms:
   - Docker
 tags:
   - 生成式人工智能（GenAI）
-stargazers_count: 69168
-updated_at: '2026-12-11'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/anything-llm.webp
+stargazers_count: 69096
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: v1.21.0
@@ -27,4 +28,4 @@ commit_history:
   2026-09: 126
   2026-10: 148
   2026-11: 159
-  2026-12: 102
+  2026-12: 90

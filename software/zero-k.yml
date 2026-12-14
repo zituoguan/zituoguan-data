@@ -1,6 +1,6 @@
 name: Zero-K
 website_url: https://zero-k.info/
-description: 在Springrts引擎上的开源项目。Zero-K是一款传统的实时战略游戏，侧重于通过地形操作、物理和大量独特单位的玩家创造力，同时保持平衡以支持竞技游戏。
+description: 基于 Springrts 引擎的传统即时战略游戏，通过地形改造、物理和大量独特单位强调玩家创造力，同时保持平衡以支持竞技对战。
 licenses:
   - GPL-2.0
 platforms:
@@ -8,19 +8,19 @@ platforms:
 tags:
   - 游戏
 source_code_url: https://github.com/ZeroK-RTS/Zero-K
-stargazers_count: 818
-updated_at: '2026-07-19'
+stargazers_count: 893
+updated_at: '2026-12-11'
 archived: false
 commit_history:
-  2025-08: 9
-  2025-09: 61
-  2025-10: 38
-  2025-11: 43
-  2025-12: 142
   2026-01: 43
   2026-02: 18
-  2026-03: 3
+  2026-03: 4
   2026-04: 84
   2026-05: 124
   2026-06: 30
-  2026-07: 38
+  2026-07: 60
+  2026-08: 25
+  2026-09: 125
+  2026-10: 149
+  2026-11: 82
+  2026-12: 23

@@ -1,2 +1,4 @@
 name: 物联网（IoT）
 description: '[物联网](https://en.wikipedia.org/wiki/Internet_of_things)描述具有传感器、处理能力、软件和其他技术的物理对象，通过互联网与其他设备连接并交换数据。'
+related_tags:
+  - 自动化

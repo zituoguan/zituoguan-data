@@ -10,12 +10,13 @@ platforms:
   - Node.js
 tags:
   - 投票和活动
-stargazers_count: 1761
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/bracket.webp
+stargazers_count: 1760
 updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: v3.0.0-rc1
-  published_at: '2025-12-29'
+  tag: v2.2.5
+  published_at: '2025-08-08'
 commit_history:
   2026-01: 24
   2026-02: 39

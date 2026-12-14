@@ -8,7 +8,8 @@ platforms:
   - Docker
 tags:
   - 生成式人工智能（GenAI）
-stargazers_count: 4991
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/agentaia.webp
+stargazers_count: 4987
 updated_at: '2026-12-07'
 archived: false
 current_release:
@@ -17,7 +18,7 @@ current_release:
 commit_history:
   2026-01: 1313
   2026-02: 1527
-  2026-03: 1011
+  2026-03: 1427
   2026-04: 735
   2026-05: 1385
   2026-06: 1533

@@ -1,0 +1,23 @@
+name: Tome
+website_url: https://tome.bndct.sh
+source_code_url: https://github.com/bndct-devops/tome
+description: 电子书和漫画库服务器，带 Web 阅读器、OPDS 和元数据抓取。KOReader 插件会记录每次阅读会话并双向同步阅读位置，提供连续阅读、阅读速度、热力图和单书统计。
+licenses:
+  - AGPL-3.0
+platforms:
+  - Docker
+tags:
+  - 文档管理 - 电子书
+related_software_url: https://github.com/bndct-devops/tome/blob/main/docs/koreader-plugin.md
+icon_url: https://raw.githubusercontent.com/bndct-devops/tome/main/frontend/public/pwa-512x512.png
+stargazers_count: 143
+updated_at: '2026-12-10'
+archived: false
+current_release:
+  tag: v3.4.0
+  published_at: '2026-12-01'
+commit_history:
+  2026-09: 25
+  2026-10: 45
+  2026-11: 52
+  2026-12: 8

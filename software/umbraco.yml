@@ -1,6 +1,6 @@
 name: Umbraco
 website_url: https://umbraco.com/
-description: 友好的CMS。免费、开源，并拥有令人惊叹的社区。
+description: 友好的 CMS，拥有出色的社区。
 licenses:
   - MIT
 platforms:
@@ -8,22 +8,22 @@ platforms:
 tags:
   - 内容管理系统（CMS）
 source_code_url: https://github.com/umbraco/Umbraco-CMS
-stargazers_count: 5213
-updated_at: '2026-07-20'
+stargazers_count: 5314
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: release-13.16.0-rc
-  published_at: '2026-07-09'
+  tag: release-19.0.0
+  published_at: '2026-12-10'
 commit_history:
-  2025-08: 144
-  2025-09: 176
-  2025-10: 326
-  2025-11: 173
-  2025-12: 173
   2026-01: 181
   2026-02: 147
-  2026-03: 211
+  2026-03: 276
   2026-04: 404
   2026-05: 415
   2026-06: 208
-  2026-07: 202
+  2026-07: 296
+  2026-08: 187
+  2026-09: 169
+  2026-10: 375
+  2026-11: 412
+  2026-12: 173

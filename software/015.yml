@@ -18,7 +18,7 @@ current_release:
 commit_history:
   2026-01: 3
   2026-02: 32
-  2026-03: 15
+  2026-03: 19
   2026-04: 30
   2026-05: 103
   2026-06: 10
@@ -28,3 +28,4 @@ commit_history:
   2026-10: 48
   2026-11: 105
   2026-12: 2
+icon_url: https://send.keven.fyi/logo.webp

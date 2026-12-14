@@ -1,0 +1,26 @@
+name: Tiramisu
+website_url: https://github.com/MrRobotoGit/tiramisu
+source_code_url: https://github.com/MrRobotoGit/tiramisu
+description: 带 FUSE 虚拟文件系统的 BitTorrent 引擎，可将种子内容直接流式传输到 Plex/Jellyfin 而无需下载（Real-Debrid 的替代品）。
+licenses:
+  - GPL-2.0
+platforms:
+  - Go
+  - Docker
+tags:
+  - 流媒体 - 视频流媒体
+stargazers_count: 168
+updated_at: '2026-12-10'
+archived: false
+current_release:
+  tag: v1.14.6
+  published_at: '2026-12-08'
+commit_history:
+  2026-05: 0
+  2026-06: 15
+  2026-07: 69
+  2026-08: 60
+  2026-09: 175
+  2026-10: 31
+  2026-11: 192
+  2026-12: 31

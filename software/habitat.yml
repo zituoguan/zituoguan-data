@@ -1,20 +1,26 @@
 name: Habitat
-website_url: https://gethabitat.org
+website_url: https://gethabitat.org/
 source_code_url: https://github.com/carlnewton/habitat
-description: Habitat 是一个自托管的  应用。
+description: 面向本地社区的平台。
 licenses:
-  - GPL-3.0
+  - AGPL-3.0
 platforms:
   - Docker
 tags:
   - 自动化
-stargazers_count: 144
-updated_at: '2026-07-20'
+  - 通信 - 社交网络和论坛
+stargazers_count: 163
+updated_at: '2026-11-22'
 archived: false
 current_release:
-  tag: 1.6.0
-  published_at: '2026-07-20'
+  tag: 1.8.0
+  published_at: '2026-11-22'
 commit_history:
   2026-05: 21
   2026-06: 16
-  2026-07: 4
+  2026-07: 12
+  2026-08: 17
+  2026-09: 9
+  2026-10: 4
+  2026-11: 16
+  2026-12: 0

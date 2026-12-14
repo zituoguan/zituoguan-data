@@ -1,6 +1,6 @@
 name: Unison
 website_url: https://www.cis.upenn.edu/~bcpierce/unison/
-description: Unison是一款用于OSX、Unix和Windows的文件同步工具。
+description: 面向 OSX、Unix 和 Windows 的文件同步工具。
 licenses:
   - GPL-3.0
 platforms:
@@ -9,22 +9,22 @@ platforms:
 tags:
   - 文件传输和同步
 source_code_url: https://github.com/bcpierce00/unison
-stargazers_count: 5410
-updated_at: '2026-06-24'
+stargazers_count: 5623
+updated_at: '2026-12-07'
 archived: false
 current_release:
   tag: v2.54.0
   published_at: '2026-05-01'
 commit_history:
-  2025-08: 0
-  2025-09: 3
-  2025-10: 36
-  2025-11: 23
-  2025-12: 1
   2026-01: 0
   2026-02: 0
   2026-03: 28
   2026-04: 15
   2026-05: 11
   2026-06: 7
-  2026-07: 0
+  2026-07: 3
+  2026-08: 8
+  2026-09: 2
+  2026-10: 0
+  2026-11: 0
+  2026-12: 3

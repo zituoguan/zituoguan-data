@@ -1,0 +1,25 @@
+name: Houndarr
+website_url: https://av1155.github.io/houndarr/
+source_code_url: https://github.com/av1155/houndarr
+description: 为 Radarr、Sonarr、Lidarr、Readarr 和 Whisparr 定期搜索积压内容。以小批量、限速的方式处理缺失和未达截断值的项目，并为每个项目设置冷却时间和每小时上限，避免压垮索引器。
+licenses:
+  - AGPL-3.0
+platforms:
+  - Python
+  - Docker
+tags:
+  - 媒体管理
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/houndarr.webp
+stargazers_count: 317
+updated_at: '2026-12-08'
+archived: false
+current_release:
+  tag: v1.14.0
+  published_at: '2026-12-08'
+commit_history:
+  2026-07: 16
+  2026-08: 31
+  2026-09: 31
+  2026-10: 0
+  2026-11: 58
+  2026-12: 31

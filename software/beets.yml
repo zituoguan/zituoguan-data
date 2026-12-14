@@ -9,8 +9,9 @@ platforms:
 tags:
   - 流媒体 - 音频流媒体
 source_code_url: https://github.com/beetbox/beets
-stargazers_count: 16076
-updated_at: '2026-12-11'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/beets.webp
+stargazers_count: 16073
+updated_at: '2026-12-07'
 archived: false
 current_release:
   tag: v2.15.0
@@ -18,13 +19,13 @@ current_release:
 commit_history:
   2026-01: 134
   2026-02: 99
-  2026-03: 287
+  2026-03: 299
   2026-04: 411
   2026-05: 184
   2026-06: 355
-  2026-07: 247
+  2026-07: 246
   2026-08: 146
   2026-09: 184
   2026-10: 149
-  2026-11: 168
-  2026-12: 23
+  2026-11: 165
+  2026-12: 14

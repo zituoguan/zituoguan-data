@@ -9,7 +9,7 @@ tags:
   - 客户关系管理（CRM）
 source_code_url: https://github.com/krayin/laravel-crm
 demo_url: https://demo.krayincrm.com/
-stargazers_count: 24341
+stargazers_count: 24329
 updated_at: '2026-11-27'
 archived: false
 current_release:
@@ -18,7 +18,7 @@ current_release:
 commit_history:
   2026-01: 14
   2026-02: 11
-  2026-03: 66
+  2026-03: 73
   2026-04: 49
   2026-05: 45
   2026-06: 30

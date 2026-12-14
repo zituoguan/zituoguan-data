@@ -1,0 +1,27 @@
+name: whois
+website_url: https://github.com/KincaidYang/whois
+source_code_url: https://github.com/KincaidYang/whois
+description: 用于域名、IP 地址、CIDR 前缀和 ASN 的 WHOIS/RDAP 查询 API，提供统一的 JSON 输出、缓存、API 密钥认证、批量查询和面向 AI 助手的 MCP 支持。
+licenses:
+  - MIT
+platforms:
+  - Go
+  - Docker
+tags:
+  - 网络工具
+demo_url: https://whois.ddnsip.cn/example.com
+stargazers_count: 67
+updated_at: '2026-11-20'
+archived: false
+current_release:
+  tag: v1.6.0
+  published_at: '2026-11-10'
+commit_history:
+  2026-05: 218
+  2026-06: 37
+  2026-07: 29
+  2026-08: 7
+  2026-09: 16
+  2026-10: 6
+  2026-11: 7
+  2026-12: 0

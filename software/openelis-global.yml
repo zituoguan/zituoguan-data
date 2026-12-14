@@ -1,0 +1,26 @@
+name: OpenELIS Global
+website_url: https://openelis-global.org
+source_code_url: https://github.com/DIGI-UW/OpenELIS-Global-2
+description: 面向临床、公共卫生、环境和病媒监测实验室的实验室信息系统（LIS/LIMS）。原生支持 FHIR，可集成分析仪（ASTM/HL7），具备质量控制和全国规模报告能力。
+licenses:
+  - MPL-2.0
+platforms:
+  - Java
+  - Docker
+tags:
+  - 健康和健身
+demo_url: https://openelis-global.org/getting-started/demo/
+stargazers_count: 307
+updated_at: '2026-12-10'
+archived: false
+current_release:
+  tag: 3.3.0
+  published_at: '2026-10-20'
+commit_history:
+  2026-06: 38
+  2026-07: 85
+  2026-08: 51
+  2026-09: 177
+  2026-10: 426
+  2026-11: 374
+  2026-12: 148

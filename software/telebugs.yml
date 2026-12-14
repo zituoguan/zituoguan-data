@@ -8,3 +8,4 @@ platforms:
   - Docker
 tags:
   - 工单
+icon_url: "https://cdn.jsdelivr.net/gh/selfhst/icons/webp/telebugs.webp"

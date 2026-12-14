@@ -1,6 +1,6 @@
 name: Espial
 website_url: https://github.com/jonschoning/espial
-description: 一个开源的、基于Web的书签服务器。
+description: 支持多用户账户的基于 Web 的书签服务器。
 licenses:
   - AGPL-3.0
 platforms:

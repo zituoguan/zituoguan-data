@@ -1,6 +1,6 @@
 name: Koillection
 website_url: https://koillection.github.io/
-description: Koillection 是一项服务，允许用户管理任何类型的收藏品。
+description: 允许用户管理各类收藏品的服务。
 licenses:
   - MIT
 platforms:
@@ -9,6 +9,7 @@ platforms:
 tags:
   - 版本控制
 source_code_url: https://github.com/benjaminjonard/koillection
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/koillection.webp
 stargazers_count: 1367
 updated_at: '2026-12-04'
 archived: false

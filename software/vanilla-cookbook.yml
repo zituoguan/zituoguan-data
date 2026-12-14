@@ -9,22 +9,23 @@ platforms:
   - Node.js
 tags:
   - 食谱管理
-stargazers_count: 153
-updated_at: '2026-05-25'
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/vanilla-cookbook.webp
+stargazers_count: 159
+updated_at: '2026-12-01'
 archived: false
 current_release:
-  tag: v1.5.14
-  published_at: '2026-05-25'
+  tag: v1.10.0
+  published_at: '2026-12-01'
 commit_history:
-  2025-08: 18
-  2025-09: 1
-  2025-10: 0
-  2025-11: 0
-  2025-12: 83
   2026-01: 76
   2026-02: 100
   2026-03: 43
   2026-04: 13
   2026-05: 6
   2026-06: 0
-  2026-07: 0
+  2026-07: 2
+  2026-08: 0
+  2026-09: 3
+  2026-10: 67
+  2026-11: 112
+  2026-12: 4

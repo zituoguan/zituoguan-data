@@ -1,6 +1,6 @@
 name: Tuleap
 website_url: https://www.tuleap.org/
-description: Tuleap是一个自由套件，用于计划、跟踪、编码和在软件项目上进行协作。
+description: 用于软件项目的规划、跟踪、编码和协作的自由套件。
 licenses:
   - GPL-2.0
 platforms:

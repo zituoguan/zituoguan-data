@@ -1,6 +1,6 @@
 name: Flarum
 website_url: https://flarum.org
-description: 愉悦简单的论坛。Flarum 是下一代论坛软件，让在线讨论再次变得有趣。
+description: 愉悦简单的论坛。让在线讨论再次变得有趣的下一代论坛软件。
 licenses:
   - MIT
 platforms:
@@ -8,12 +8,13 @@ platforms:
 tags:
   - 通信 - 社交网络和论坛
 source_code_url: https://github.com/flarum/flarum
-stargazers_count: 16453
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/flarum.webp
+stargazers_count: 16452
 updated_at: '2026-11-21'
 archived: false
 current_release:
-  tag: v1.8.23
-  published_at: '2026-12-10'
+  tag: v2.0.0
+  published_at: '2026-10-09'
 commit_history:
   2026-01: 0
   2026-02: 2

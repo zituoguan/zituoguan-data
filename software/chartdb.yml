@@ -10,7 +10,8 @@ tags:
   - 数据库管理
 source_code_url: https://github.com/chartdb/chartdb
 demo_url: https://app.chartdb.io
-stargazers_count: 23233
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/chart-db.webp
+stargazers_count: 23226
 updated_at: '2026-11-01'
 archived: false
 current_release:

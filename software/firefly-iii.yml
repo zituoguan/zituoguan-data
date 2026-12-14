@@ -1,6 +1,6 @@
 name: Firefly III
 website_url: https://firefly-iii.org/
-description: Firefly III 是一款现代财务管理软件。它帮助您追踪您的资金并进行预算预测。支持信用卡，具有先进的规则引擎，并可从许多银行导入数据。
+description: 现代财务管理软件。帮助追踪资金并进行预算预测，支持信用卡，具备先进的规则引擎，并可从多家银行导入数据。
 licenses:
   - AGPL-3.0
 platforms:
@@ -10,16 +10,17 @@ tags:
   - 财务与预算管理
 source_code_url: https://github.com/firefly-iii/firefly-iii
 demo_url: https://demo.firefly-iii.org/
-stargazers_count: 25473
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/firefly-iii.webp
+stargazers_count: 25463
 updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: develop-20261213.2
-  published_at: '2026-12-13'
+  tag: v6.7.17
+  published_at: '2026-12-11'
 commit_history:
   2026-01: 291
   2026-02: 320
-  2026-03: 281
+  2026-03: 312
   2026-04: 165
   2026-05: 119
   2026-06: 102

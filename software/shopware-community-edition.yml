@@ -1,6 +1,6 @@
 name: Shopware Community Edition
 website_url: https://www.shopware.com/en/community/community-edition/
-description: 基于 PHP 的德国制造的开源电子商务软件。
+description: 包含店面、商品目录、结账和管理后台的电子商务平台，可通过插件、应用、主题和 API 扩展。
 licenses:
   - MIT
 platforms:
@@ -9,22 +9,22 @@ tags:
   - 电子商务
 source_code_url: https://github.com/shopware/shopware
 demo_url: https://www.shopware.com/en/test-demo/
-stargazers_count: 3386
-updated_at: '2026-07-20'
+stargazers_count: 3488
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: v6.7.12.1
-  published_at: '2026-07-07'
+  tag: v6.7.17.0
+  published_at: '2026-12-07'
 commit_history:
-  2025-08: 216
-  2025-09: 190
-  2025-10: 181
-  2025-11: 152
-  2025-12: 148
   2026-01: 142
   2026-02: 223
   2026-03: 227
   2026-04: 246
   2026-05: 242
   2026-06: 316
-  2026-07: 221
+  2026-07: 444
+  2026-08: 424
+  2026-09: 362
+  2026-10: 490
+  2026-11: 462
+  2026-12: 256

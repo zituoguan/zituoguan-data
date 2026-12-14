@@ -1,6 +1,6 @@
 name: Samba
 website_url: https://www.samba.org/
-description: Samba 是用于 Linux 和 Unix 的标准 Windows 互操作性程序套件。它为所有使用 SMB/CIFS 协议的客户端提供安全、稳定和快速的文件和打印服务。
+description: 用于 Linux 和 Unix 的标准 Windows 互操作性程序套件。为所有使用 SMB/CIFS 协议的客户端提供安全、稳定、快速的文件和打印服务。
 licenses:
   - GPL-3.0
 platforms:

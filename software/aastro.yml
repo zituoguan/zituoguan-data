@@ -1,6 +1,6 @@
 name: Aastro
-website_url: https://starwalkn.github.io/aastro-docs
-source_code_url: https://github.com/starwalkn/aastro
+website_url: https://capricont.github.io/aastro-docs/
+source_code_url: https://github.com/capricont/aastro
 description: 用 Go 编写的可扩展 API 网关。
 licenses:
   - Apache-2.0
@@ -9,17 +9,20 @@ platforms:
   - Docker
 tags:
   - 软件开发 - API 管理
-stargazers_count: 23
-updated_at: '2026-09-28'
+stargazers_count: 26
+updated_at: '2026-12-05'
 archived: false
 current_release:
-  tag: v0.10.0
-  published_at: '2026-08-27'
+  tag: v0.12.0
+  published_at: '2026-11-29'
 commit_history:
+  2026-03: 15
   2026-04: 40
   2026-05: 65
   2026-06: 16
   2026-07: 26
   2026-08: 30
   2026-09: 11
-  2026-10: 0
+  2026-10: 10
+  2026-11: 9
+  2026-12: 1

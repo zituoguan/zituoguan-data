@@ -1,0 +1,23 @@
+name: Rustrak
+website_url: https://rustrak.github.io/rustrak/
+source_code_url: https://github.com/rustrak/rustrak
+description: 兼容 Sentry SDK 的错误跟踪服务器，空闲时仅占用 32 MB 内存并使用 SQLite 存储。
+licenses:
+  - GPL-3.0
+platforms:
+  - Rust
+  - Docker
+tags:
+  - 工单
+stargazers_count: 2160
+updated_at: '2026-12-11'
+archived: false
+current_release:
+  tag: v0.38.2
+  published_at: '2026-12-09'
+commit_history:
+  2026-08: 196
+  2026-09: 197
+  2026-10: 469
+  2026-11: 543
+  2026-12: 153

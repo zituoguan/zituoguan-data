@@ -9,8 +9,9 @@ tags:
   - 电子商务
 source_code_url: https://github.com/bagisto/bagisto
 demo_url: https://demo.bagisto.com/
-stargazers_count: 28535
-updated_at: '2026-12-12'
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/bagisto.webp
+stargazers_count: 28526
+updated_at: '2026-12-11'
 archived: false
 current_release:
   tag: v2.5.2
@@ -18,7 +19,7 @@ current_release:
 commit_history:
   2026-01: 206
   2026-02: 198
-  2026-03: 157
+  2026-03: 159
   2026-04: 158
   2026-05: 124
   2026-06: 60
@@ -27,4 +28,4 @@ commit_history:
   2026-09: 195
   2026-10: 198
   2026-11: 178
-  2026-12: 150
+  2026-12: 136

@@ -9,6 +9,7 @@ platforms:
   - K8S
 tags:
   - 财务与预算管理
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/monetr.webp
 stargazers_count: 691
 updated_at: '2026-12-10'
 archived: false

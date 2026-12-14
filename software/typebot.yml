@@ -8,22 +8,23 @@ platforms:
 tags:
   - 通信 - 定制通信系统
 source_code_url: https://github.com/baptisteArno/typebot.io
-stargazers_count: 10172
-updated_at: '2026-07-15'
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/typebot.webp
+stargazers_count: 10713
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v3.17.2
-  published_at: '2026-06-17'
+  tag: v3.19.1
+  published_at: '2026-10-20'
 commit_history:
-  2025-08: 63
-  2025-09: 55
-  2025-10: 83
-  2025-11: 61
-  2025-12: 35
   2026-01: 90
   2026-02: 38
   2026-03: 81
   2026-04: 34
   2026-05: 36
   2026-06: 21
-  2026-07: 7
+  2026-07: 8
+  2026-08: 39
+  2026-09: 19
+  2026-10: 18
+  2026-11: 1
+  2026-12: 2

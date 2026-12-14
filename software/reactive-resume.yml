@@ -1,6 +1,6 @@
 name: Reactive Resume
 website_url: https://rxresu.me/
-description: 独特的简历生成器，注重隐私保护。完全安全、可定制、可移植、开源且永久免费。
+description: 注重隐私的独特简历生成器。安全、可定制且便于携带。
 licenses:
   - MIT
 platforms:
@@ -8,24 +8,25 @@ platforms:
   - Node.js
 tags:
   - 生成式人工智能（GenAI）
-source_code_url: https://github.com/AmruthPillai/Reactive-Resume
+source_code_url: https://github.com/reactive-resume/reactive-resume
 demo_url: https://rxresu.me/
-stargazers_count: 39710
-updated_at: '2026-07-09'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/reactive-resume.webp
+stargazers_count: 46549
+updated_at: '2026-12-03'
 archived: false
 current_release:
-  tag: v5.2.3
-  published_at: '2026-07-08'
+  tag: v6.1.2
+  published_at: '2026-11-30'
 commit_history:
-  2025-08: 1
-  2025-09: 4
-  2025-10: 51
-  2025-11: 25
-  2025-12: 10
   2026-01: 240
   2026-02: 59
   2026-03: 60
   2026-04: 91
   2026-05: 140
   2026-06: 33
-  2026-07: 118
+  2026-07: 173
+  2026-08: 88
+  2026-09: 330
+  2026-10: 292
+  2026-11: 975
+  2026-12: 3

@@ -1,0 +1,12 @@
+name: "MyGround"
+website_url: "https://myground.online"
+source_code_url: "https://github.com/backmeupplz/myground"
+description: 自托管平台，用一条命令在自己的硬件上安装和管理应用，处理 Docker 编排、Tailscale/Cloudflare 网络、加密备份和 GPU 直通。
+licenses:
+  - MIT
+platforms:
+  - Rust
+  - deb
+tags:
+  - 自托管解决方案
+icon_url: "https://myground.online/logo-512.png"

@@ -9,22 +9,23 @@ tags:
   - 内容管理系统（CMS）
 source_code_url: https://github.com/Squidex/squidex
 demo_url: https://cloud.squidex.io
-stargazers_count: 2504
-updated_at: '2026-06-16'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/squidex.webp
+stargazers_count: 2517
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: 7.23.0
-  published_at: '2026-04-16'
+  tag: 7.24.0
+  published_at: '2026-09-28'
 commit_history:
-  2025-08: 6
-  2025-09: 4
-  2025-10: 8
-  2025-11: 3
-  2025-12: 2
   2026-01: 4
   2026-02: 10
   2026-03: 6
   2026-04: 10
   2026-05: 5
   2026-06: 1
-  2026-07: 0
+  2026-07: 3
+  2026-08: 3
+  2026-09: 11
+  2026-10: 16
+  2026-11: 33
+  2026-12: 15

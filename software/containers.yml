@@ -1,7 +1,7 @@
 name: Containers
 website_url: https://github.com/bitnami/containers
 source_code_url: https://github.com/bitnami/containers
-description: Bitnami container images。
+description: Bitnami 容器镜像。
 licenses:
   - MIT
 platforms:

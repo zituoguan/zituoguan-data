@@ -1,21 +1,22 @@
 name: Lingarr
-website_url: https://github.com/lingarr-translate/lingarr
-source_code_url: https://github.com/lingarr-translate/lingarr
-description: Lingarr is an application that supports both local and SaaS translation services to translate subtitle 文件 into a specified target language. With automated translation 选项, Lingarr simplifies translating subtitles.
+website_url: https://lingarr.com
+description: 自动翻译 Radarr 和 Sonarr 媒体库中的字幕文件，可使用 LibreTranslate、本地 AI 模型或 SaaS 翻译服务。
 licenses:
-  - GPL-3.0
+  - AGPL-3.0
 platforms:
-  - C#
+  - Docker
 tags:
   - 文件传输 - 对象存储和文件服务器
-stargazers_count: 932
+  - 媒体管理
+source_code_url: https://github.com/lingarr-translate/lingarr
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/lingarr.webp
+stargazers_count: 929
 updated_at: '2026-12-05'
 archived: false
 current_release:
   tag: 1.5.0
   published_at: '2026-11-20'
 commit_history:
-  2026-05: 35
   2026-06: 0
   2026-07: 14
   2026-08: 29

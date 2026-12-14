@@ -1,7 +1,7 @@
 name: "Digitools"
 website_url: "https://ladigitale.dev/digitools"
 source_code_url: "https://codeberg.org/ladigitale/digitools"
-description: "一套简单的工具，用于支持远程或面对面课程的动画教学（法语文档）."
+description: 一套简单的工具，用于支持远程或面对面课程的动画教学（法语文档）.
 licenses:
   - AGPL-3.0
 platforms:

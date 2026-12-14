@@ -1,6 +1,6 @@
 name: Budibase
 website_url: https://www.budibase.com
-description: 在几分钟内构建和自动化内部工具、管理面板、仪表板、CRUD 应用等（与 Outsystems、Retool、Mendix、Appian 等类似）。
+description: 在几分钟内构建并自动化内部工具、管理面板、仪表板、CRUD 应用等（Outsystems、Retool、Mendix 的替代品）。
 licenses:
   - ⊘ Proprietary
 platforms:
@@ -10,7 +10,8 @@ platforms:
 tags:
   - 软件开发 - 低代码
 source_code_url: https://github.com/Budibase/budibase
-stargazers_count: 28472
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/budibase.webp
+stargazers_count: 28471
 updated_at: '2026-12-10'
 archived: false
 current_release:
@@ -19,8 +20,8 @@ current_release:
 commit_history:
   2026-01: 1343
   2026-02: 1668
-  2026-03: 1675
-  2026-04: 1115
+  2026-03: 1706
+  2026-04: 1109
   2026-05: 1126
   2026-06: 1495
   2026-07: 985

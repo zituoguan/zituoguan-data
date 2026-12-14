@@ -10,16 +10,17 @@ platforms:
   - Node.js
 tags:
   - 人力资源管理（HRM）
-stargazers_count: 9253
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/frappe-hr.webp
+stargazers_count: 9236
 updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: v16.60.3
+  tag: v15.64.12
   published_at: '2026-12-08'
 commit_history:
   2026-01: 179
-  2026-02: 251
-  2026-03: 281
+  2026-02: 254
+  2026-03: 336
   2026-04: 315
   2026-05: 205
   2026-06: 354

@@ -1,6 +1,6 @@
 name: WebThings Gateway
 website_url: https://webthings.io/gateway/
-description: WebThings是Web of Things的开源实现，包括WebThings Gateway和WebThings Framework。
+description: Web of Things 的实现，包括 WebThings Gateway 和 WebThings Framework。
 licenses:
   - MPL-2.0
 platforms:
@@ -9,17 +9,12 @@ tags:
   - 物联网（IoT）
 source_code_url: https://github.com/WebThingsIO/gateway
 stargazers_count: 2644
-updated_at: '2026-04-21'
+updated_at: '2026-11-17'
 archived: false
 current_release:
-  tag: 2.1.0-beta.2
-  published_at: '2026-04-01'
+  tag: 2.1.0
+  published_at: '2026-11-17'
 commit_history:
-  2025-08: 2
-  2025-09: 1
-  2025-10: 3
-  2025-11: 0
-  2025-12: 10
   2026-01: 0
   2026-02: 4
   2026-03: 1
@@ -27,3 +22,8 @@ commit_history:
   2026-05: 0
   2026-06: 0
   2026-07: 0
+  2026-08: 0
+  2026-09: 1
+  2026-10: 0
+  2026-11: 12
+  2026-12: 0

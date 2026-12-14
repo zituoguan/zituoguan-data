@@ -8,19 +8,19 @@ platforms:
 tags:
   - 企业资源规划（ERP）
 source_code_url: https://github.com/apache/ofbiz-framework
-stargazers_count: 1090
-updated_at: '2026-07-20'
+stargazers_count: 1180
+updated_at: '2026-12-11'
 archived: false
 commit_history:
-  2025-08: 4
-  2025-09: 12
-  2025-10: 18
-  2025-11: 17
-  2025-12: 16
   2026-01: 24
   2026-02: 18
   2026-03: 62
   2026-04: 100
   2026-05: 130
   2026-06: 140
-  2026-07: 44
+  2026-07: 95
+  2026-08: 190
+  2026-09: 184
+  2026-10: 239
+  2026-11: 213
+  2026-12: 27

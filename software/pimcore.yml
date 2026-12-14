@@ -9,22 +9,22 @@ platforms:
 tags:
   - 内容管理系统（CMS）
 source_code_url: https://github.com/pimcore/pimcore
-stargazers_count: 3807
-updated_at: '2026-07-20'
+stargazers_count: 3896
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v2026.2.3
-  published_at: '2026-07-07'
+  tag: v2026.3.9
+  published_at: '2026-12-10'
 commit_history:
-  2025-08: 84
-  2025-09: 40
-  2025-10: 32
-  2025-11: 52
-  2025-12: 56
   2026-01: 28
   2026-02: 14
   2026-03: 31
   2026-04: 44
   2026-05: 53
   2026-06: 115
-  2026-07: 85
+  2026-07: 168
+  2026-08: 114
+  2026-09: 91
+  2026-10: 175
+  2026-11: 200
+  2026-12: 49

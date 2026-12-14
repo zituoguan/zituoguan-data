@@ -1,6 +1,6 @@
 name: Neos
 website_url: https://www.neos.io
-description: Neos 或 TYPO3 Neos（版本 1）是一款现代的开源 CMS。
+description: 现代 CMS。Neos 或 TYPO3 Neos（适用于版本 1）。
 licenses:
   - GPL-3.0
 platforms:

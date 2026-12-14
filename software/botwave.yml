@@ -15,6 +15,7 @@ current_release:
   tag: v1.2.14-olax-rev-1
   published_at: '2026-12-05'
 commit_history:
+  2026-03: 128
   2026-04: 68
   2026-05: 3
   2026-06: 76

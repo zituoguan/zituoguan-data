@@ -1,6 +1,6 @@
 name: Helium
 website_url: https://www.heliumedu.com
-source_code_url: https://github.com/HeliumEdu/platform
+source_code_url: https://github.com/inertlabs/platform
 description: 学生课程规划工具，支持彩色编码的作业、成绩和笔记管理，带智能通知和多设备同步。
 licenses:
   - MIT
@@ -11,14 +11,16 @@ tags:
   - 在线学习与课程
 demo_url: https://app.heliumedu.com
 stargazers_count: 12
-updated_at: '2026-11-28'
+updated_at: '2026-12-10'
 archived: false
 commit_history:
+  2026-03: 112
   2026-04: 76
   2026-05: 97
   2026-06: 51
   2026-07: 12
   2026-08: 49
   2026-09: 38
-  2026-10: 38
-  2026-11: 160
+  2026-10: 1
+  2026-11: 5
+  2026-12: 100

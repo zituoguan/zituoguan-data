@@ -1,6 +1,6 @@
 name: AppFlowy
 website_url: https://appflowy.io/
-description: 为不同项目构建详细的待办事项列表，并跟踪每个任务的状态。开源的 Notion 替代品。
+description: 为不同项目构建详细的待办事项列表，并跟踪每项状态（Notion 的替代品）。
 licenses:
   - AGPL-3.0
 platforms:
@@ -10,7 +10,8 @@ platforms:
 tags:
   - 任务管理和待办清单
 source_code_url: https://github.com/AppFlowy-IO/appflowy
-stargazers_count: 80347
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/appflowy.webp
+stargazers_count: 80258
 updated_at: '2026-10-28'
 archived: false
 current_release:

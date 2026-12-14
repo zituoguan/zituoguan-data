@@ -1,6 +1,6 @@
 name: Yarr
 website_url: https://github.com/nkanaev/yarr
-description: Yarr（yet another rss reader）是一个基于Web的Feed聚合器，可以用作桌面应用程序和个人自托管服务器。
+description: Yarr（yet another rss reader）是一个基于 Web 的订阅聚合器，既可作为桌面应用，也可作为个人服务器使用。
 licenses:
   - MIT
 platforms:
@@ -8,22 +8,23 @@ platforms:
 tags:
   - RSS 阅读器
 source_code_url: https://github.com/nkanaev/yarr
-stargazers_count: 3894
-updated_at: '2026-07-20'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/yarr.webp
+stargazers_count: 4126
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v2.8
-  published_at: '2026-07-16'
+  tag: v2.9
+  published_at: '2026-09-07'
 commit_history:
-  2025-08: 1
-  2025-09: 8
-  2025-10: 8
-  2025-11: 3
-  2025-12: 3
   2026-01: 2
   2026-02: 0
   2026-03: 4
   2026-04: 10
   2026-05: 16
   2026-06: 78
-  2026-07: 79
+  2026-07: 141
+  2026-08: 29
+  2026-09: 48
+  2026-10: 62
+  2026-11: 55
+  2026-12: 31

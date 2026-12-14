@@ -1,7 +1,7 @@
 name: Bark Server
 website_url: https://github.com/Finb/bark-server
 source_code_url: https://github.com/Finb/bark-server
-description: Backend of Bark。
+description: Bark 的后端。
 licenses:
   - MIT
 platforms:

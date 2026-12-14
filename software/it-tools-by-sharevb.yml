@@ -1,7 +1,7 @@
 name: IT-Tools by sharevb
 website_url: https://github.com/sharevb/it-tools
 source_code_url: https://github.com/sharevb/it-tools
-description: 开发者的实用在线工具集合（[it-tools](https://github.com/CorentinTh/it-tools) 的分支）。
+description: "开发者的实用在线工具集合（[it-tools](https://github.com/CorentinTh/it-tools) 的分支）。"
 licenses:
   - GPL-3.0
 platforms:
@@ -9,8 +9,8 @@ platforms:
 tags:
   - 版本控制
 demo_url: https://sharevb-it-tools.vercel.app/
-stargazers_count: 1874
-updated_at: '2026-12-12'
+stargazers_count: 1870
+updated_at: '2026-12-05'
 archived: false
 current_release:
   tag: v2026.11.22
@@ -18,7 +18,7 @@ current_release:
 commit_history:
   2026-01: 62
   2026-02: 27
-  2026-03: 29
+  2026-03: 18
   2026-04: 26
   2026-05: 26
   2026-06: 11
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 16
   2026-10: 35
   2026-11: 30
-  2026-12: 5
+  2026-12: 3

@@ -1,6 +1,6 @@
 name: Pomerium
 website_url: https://www.pomerium.io
-description: 具备身份感知能力的反向代理，是现已过时的 oauth_proxy 的后继者。它会在将请求代理到后端之前插入 OAuth 步骤，从而让你能更安全地将自托管网站暴露到公网。
+description: 具备身份感知能力的反向代理，是现已过时的 oauth_proxy 的后继者。它会在将请求代理到后端之前插入 OAuth 步骤，从而可以安全地将自己的网站暴露到公网。
 licenses:
   - Apache-2.0
 platforms:
@@ -10,22 +10,23 @@ tags:
   - Web 服务器
   - 身份管理 - 工具和 Web 界面
 source_code_url: https://github.com/pomerium/pomerium
-stargazers_count: 4916
-updated_at: '2026-07-20'
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/pomerium.webp
+stargazers_count: 5140
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v0.33.0
-  published_at: '2026-07-16'
+  tag: v0.34.3
+  published_at: '2026-12-10'
 commit_history:
-  2025-08: 37
-  2025-09: 47
-  2025-10: 34
-  2025-11: 35
-  2025-12: 48
   2026-01: 50
   2026-02: 64
   2026-03: 55
   2026-04: 56
   2026-05: 63
   2026-06: 49
-  2026-07: 25
+  2026-07: 58
+  2026-08: 38
+  2026-09: 68
+  2026-10: 80
+  2026-11: 89
+  2026-12: 49

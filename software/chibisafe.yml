@@ -9,7 +9,8 @@ platforms:
   - Node.js
 tags:
   - 文件传输 - 单击和拖放上传
-stargazers_count: 2825
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/chibisafe.webp
+stargazers_count: 2824
 updated_at: '2026-12-11'
 archived: false
 current_release:

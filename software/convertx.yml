@@ -8,8 +8,9 @@ platforms:
   - Docker
 tags:
   - 工单
-stargazers_count: 19861
-updated_at: '2026-12-12'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/convertx.webp
+stargazers_count: 19849
+updated_at: '2026-12-08'
 archived: false
 current_release:
   tag: v0.20.0
@@ -26,4 +27,4 @@ commit_history:
   2026-09: 27
   2026-10: 48
   2026-11: 31
-  2026-12: 2
+  2026-12: 1

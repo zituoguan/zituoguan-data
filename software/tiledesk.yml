@@ -1,6 +1,6 @@
 name: Tiledesk
 website_url: https://tiledesk.com
-description: 从潜在客户生成到售后的一体化客户参与平台，从 WhatsApp 到您的网站。具有全渠道实时客服和由 AI 驱动的聊天机器人（可替代 Intercom、Zendesk、Tawk.to 和 Tidio）。
+description: 从潜在客户获取到售后、从 WhatsApp 到网站的一体化客户互动平台。具备全渠道实时客服和 AI 聊天机器人（Intercom、Zendesk、Tawk.to 的替代品）。
 licenses:
   - MIT
 platforms:
@@ -9,18 +9,13 @@ platforms:
 tags:
   - 通信 - 定制通信系统
 source_code_url: https://github.com/Tiledesk/tiledesk
-stargazers_count: 311
-updated_at: '2026-07-06'
+stargazers_count: 333
+updated_at: '2026-12-04'
 archived: false
 current_release:
-  tag: '1.2'
-  published_at: '2021-11-29'
+  tag: 1.2.1
+  published_at: '2026-10-06'
 commit_history:
-  2025-08: 3
-  2025-09: 1
-  2025-10: 6
-  2025-11: 8
-  2025-12: 1
   2026-01: 14
   2026-02: 11
   2026-03: 7
@@ -28,3 +23,8 @@ commit_history:
   2026-05: 2
   2026-06: 1
   2026-07: 5
+  2026-08: 0
+  2026-09: 8
+  2026-10: 5
+  2026-11: 2
+  2026-12: 4

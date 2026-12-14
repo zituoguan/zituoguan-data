@@ -9,6 +9,7 @@ tags:
   - 自动化
 source_code_url: https://gitlab.com/LazyLibrarian/LazyLibrarian
 depends_3rdparty: true
-stargazers_count: 369
-updated_at: '2026-03-31'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/lazylibrarian.webp
+stargazers_count: 401
+updated_at: '2026-12-10'
 archived: false

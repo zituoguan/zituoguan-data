@@ -1,0 +1,25 @@
+name: Neverkin
+website_url: https://neverkin.com/
+source_code_url: https://github.com/Tenebrie/neverkin/
+description: 协作写作、世界观构建和 D&D 战役规划应用，提供整理笔记和故事的工具。
+licenses:
+  - GPL-3.0
+platforms:
+  - Node.js
+  - Docker
+tags:
+  - 笔记工具
+demo_url: https://app.neverkin.com/guest-login
+stargazers_count: 28
+updated_at: '2026-12-07'
+archived: false
+current_release:
+  tag: v2.75.1
+  published_at: '2026-12-04'
+commit_history:
+  2026-07: 0
+  2026-08: 233
+  2026-09: 260
+  2026-10: 219
+  2026-11: 104
+  2026-12: 25

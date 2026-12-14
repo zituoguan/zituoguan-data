@@ -1,6 +1,6 @@
 name: Claper
 website_url: https://claper.co/
-description: 与观众互动的终极工具（替代Slido、AhaSlides和Mentimeter）。
+description: 为幻灯片添加问答、投票、测验、表单、实时字幕和互动反应（Slido、AhaSlides 和 Mentimeter 的替代品）。
 licenses:
   - GPL-3.0
 platforms:

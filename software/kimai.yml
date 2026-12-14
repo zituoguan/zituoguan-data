@@ -9,7 +9,8 @@ tags:
   - 工时记录
 source_code_url: https://github.com/kimai/kimai
 demo_url: https://www.kimai.org/demo/
-stargazers_count: 5213
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/kimai.webp
+stargazers_count: 5210
 updated_at: '2026-11-28'
 archived: false
 current_release:

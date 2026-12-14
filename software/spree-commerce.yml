@@ -1,6 +1,6 @@
 name: Spree Commerce
 website_url: https://spreecommerce.org
-description: Spree是一个完整的、模块化的、基于API的Ruby on Rails开源电子商务解决方案。
+description: 面向 Ruby on Rails 的完整、模块化且 API 驱动的电子商务解决方案。
 licenses:
   - BSD-3-Clause
 platforms:
@@ -9,22 +9,22 @@ tags:
   - 电子商务
 source_code_url: https://github.com/spree/spree
 demo_url: https://demo.spreecommerce.org/
-stargazers_count: 15566
-updated_at: '2026-07-20'
+stargazers_count: 15884
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: v5.5.4
-  published_at: '2026-07-20'
+  tag: v6.0.7
+  published_at: '2026-11-27'
 commit_history:
-  2025-08: 70
-  2025-09: 87
-  2025-10: 96
-  2025-11: 116
-  2025-12: 139
   2026-01: 206
   2026-02: 354
   2026-03: 252
   2026-04: 205
   2026-05: 221
   2026-06: 214
-  2026-07: 176
+  2026-07: 386
+  2026-08: 869
+  2026-09: 562
+  2026-10: 532
+  2026-11: 544
+  2026-12: 432

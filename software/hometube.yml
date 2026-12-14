@@ -1,25 +1,27 @@
 name: HomeTube
-website_url: https://github.com/EgalitarianMonkey/hometube
+website_url: https://hometube.latentnoise.dev
 source_code_url: https://github.com/EgalitarianMonkey/hometube
-description: HomeTube 是一个自托管的  应用。
+description: 可将 1700 多个网站的视频和播放列表下载到 Plex 或 Jellyfin 媒体库的 Web 界面，支持质量选择、SponsorBlock 跳过赞助、字幕、片段裁剪和稳健的播放列表同步。
 licenses:
-  - GPL-3.0
+  - AGPL-3.0
 platforms:
+  - Python
   - Docker
 tags:
   - 流媒体 - 视频流媒体
-stargazers_count: 1581
-updated_at: '2026-12-13'
+  - 媒体管理
+depends_3rdparty: true
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/hometube.webp
+stargazers_count: 1582
+updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: v2.14.1
-  published_at: '2026-12-13'
+  tag: v2.14.0
+  published_at: '2026-12-04'
 commit_history:
-  2026-05: 0
-  2026-06: 1
   2026-07: 0
   2026-08: 42
   2026-09: 17
   2026-10: 22
   2026-11: 13
-  2026-12: 8
+  2026-12: 6

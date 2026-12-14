@@ -1,0 +1,29 @@
+name: bloglite
+website_url: https://github.com/rikhuijzer/bloglite
+description: 微博工具，提供内置语法高亮、移动发布等功能（Twitter、Bluesky 的替代方案）。
+licenses:
+  - MIT
+platforms:
+  - Docker
+tags:
+  - 博客平台
+source_code_url: https://github.com/rikhuijzer/bloglite
+stargazers_count: 343
+updated_at: '2026-10-31'
+archived: false
+current_release:
+  tag: v3.1.0
+  published_at: '2026-10-24'
+commit_history:
+  2026-01: 0
+  2026-02: 32
+  2026-03: 4
+  2026-04: 12
+  2026-05: 10
+  2026-06: 0
+  2026-07: 3
+  2026-08: 3
+  2026-09: 5
+  2026-10: 39
+  2026-11: 0
+  2026-12: 0

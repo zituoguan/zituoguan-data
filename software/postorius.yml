@@ -8,8 +8,8 @@ platforms:
 tags:
   - 通信 - 电子邮件 - 邮件列表和通讯
 source_code_url: https://gitlab.com/mailman/postorius/
-stargazers_count: 86
-updated_at: '2026-03-28'
+stargazers_count: 96
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: v1.3.13

@@ -8,7 +8,8 @@ platforms:
   - Docker
 tags:
   - 网络工具
-stargazers_count: 7515
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/netalertx.webp
+stargazers_count: 7509
 updated_at: '2026-12-10'
 archived: false
 current_release:

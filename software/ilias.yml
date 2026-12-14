@@ -9,7 +9,7 @@ tags:
   - 在线学习与课程
 source_code_url: https://github.com/ILIAS-eLearning/ILIAS
 demo_url: https://demo.ilias.de
-stargazers_count: 517
+stargazers_count: 516
 updated_at: '2026-12-11'
 archived: false
 current_release:
@@ -17,8 +17,8 @@ current_release:
   published_at: '2026-11-17'
 commit_history:
   2026-01: 178
-  2026-02: 180
-  2026-03: 97
+  2026-02: 184
+  2026-03: 167
   2026-04: 165
   2026-05: 147
   2026-06: 88
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 227
   2026-10: 185
   2026-11: 105
-  2026-12: 34
+  2026-12: 26

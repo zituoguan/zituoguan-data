@@ -9,22 +9,23 @@ platforms:
 tags:
   - 通信 - 定制通信系统
 source_code_url: https://github.com/novuhq/novu/
-stargazers_count: 39339
-updated_at: '2026-07-20'
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/novu.webp
+stargazers_count: 40495
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: '@novu/framework@v2.13.0'
-  published_at: '2026-07-16'
+  tag: '@novu/framework@v2.15.1'
+  published_at: '2026-12-07'
 commit_history:
-  2025-08: 138
-  2025-09: 190
-  2025-10: 115
-  2025-11: 87
-  2025-12: 105
   2026-01: 114
   2026-02: 104
   2026-03: 281
   2026-04: 239
   2026-05: 355
   2026-06: 288
-  2026-07: 191
+  2026-07: 293
+  2026-08: 216
+  2026-09: 144
+  2026-10: 265
+  2026-11: 296
+  2026-12: 142
