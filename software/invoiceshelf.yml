@@ -10,11 +10,11 @@ platforms:
 tags:
   - 财务与预算管理
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/invoiceshelf.webp
-stargazers_count: 2126
+stargazers_count: 2133
 updated_at: '2026-12-06'
 archived: false
 current_release:
-  tag: 2.4.9
+  tag: 3.0.0-alpha.18
   published_at: '2026-12-05'
 commit_history:
   2026-01: 2

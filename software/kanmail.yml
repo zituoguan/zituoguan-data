@@ -1,14 +1,14 @@
 name: Kanmail
 website_url: https://github.com/Oxygem/Kanmail
 source_code_url: https://github.com/Oxygem/Kanmail
-description: "📥 将收件箱变成看板。"
+description: 📥 将收件箱变成看板。
 licenses:
   - MIT
 platforms:
   - TypeScript
 tags:
   - 生成式人工智能（GenAI）
-stargazers_count: 1395
+stargazers_count: 1397
 updated_at: '2026-12-08'
 archived: false
 current_release:

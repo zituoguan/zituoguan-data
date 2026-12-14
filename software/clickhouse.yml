@@ -9,18 +9,18 @@ platforms:
   - Docker
 tags:
   - 数据库管理
-stargazers_count: 51540
-updated_at: '2026-12-13'
+stargazers_count: 51570
+updated_at: '2026-12-14'
 archived: false
 current_release:
-  tag: v26.11.18.10-stable
-  published_at: '2026-12-12'
+  tag: v26.11.19.9-stable
+  published_at: '2026-12-13'
 commit_history:
   2026-05: 7948
   2026-06: 10754
   2026-07: 14002
   2026-08: 17094
   2026-09: 17931
-  2026-10: 16416
-  2026-11: 17857
-  2026-12: 7317
+  2026-10: 16468
+  2026-11: 17947
+  2026-12: 7807

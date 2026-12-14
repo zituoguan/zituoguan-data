@@ -10,12 +10,12 @@ platforms:
 tags:
   - 视频监控
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/motioneye.webp
-stargazers_count: 4741
-updated_at: '2026-12-09'
+stargazers_count: 4740
+updated_at: '2026-12-12'
 archived: false
 current_release:
-  tag: 0.44.0
-  published_at: '2026-06-20'
+  tag: 0.45.0b1
+  published_at: '2026-11-02'
 commit_history:
   2026-01: 0
   2026-02: 0
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 6
   2026-10: 89
   2026-11: 71
-  2026-12: 8
+  2026-12: 11

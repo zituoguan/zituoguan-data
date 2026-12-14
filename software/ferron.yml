@@ -11,12 +11,12 @@ platforms:
 tags:
   - Web 服务器
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/ferron.webp
-stargazers_count: 2256
-updated_at: '2026-11-29'
+stargazers_count: 2260
+updated_at: '2026-12-14'
 archived: false
 current_release:
-  tag: 2.8.1
-  published_at: '2026-06-17'
+  tag: 3.0.0-rc.11
+  published_at: '2026-11-08'
 commit_history:
   2026-04: 28
   2026-05: 57
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 217
   2026-10: 175
   2026-11: 93
-  2026-12: 0
+  2026-12: 5

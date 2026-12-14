@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - 版本控制
-stargazers_count: 29801
-updated_at: '2026-12-13'
+stargazers_count: 29894
+updated_at: '2026-12-14'
 archived: false
 current_release:
   tag: v2.0.0
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 59
   2026-10: 26
   2026-11: 37
-  2026-12: 50
+  2026-12: 52

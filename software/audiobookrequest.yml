@@ -8,13 +8,16 @@ platforms:
   - Python
 tags:
   - 流媒体 - 音频流媒体
-stargazers_count: 682
-updated_at: '2026-05-28'
+stargazers_count: 736
+updated_at: '2026-11-27'
 archived: false
 current_release:
-  tag: v1.10.5
-  published_at: '2026-05-28'
+  tag: v2.0.3
+  published_at: '2026-11-27'
 commit_history:
   2026-05: 7
   2026-06: 0
   2026-07: 0
+  2026-10: 29
+  2026-11: 17
+  2026-12: 0

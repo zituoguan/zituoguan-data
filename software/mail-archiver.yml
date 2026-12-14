@@ -9,11 +9,11 @@ licenses:
 tags:
   - 档案和数字保存
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/mail-archiver.webp
-stargazers_count: 2333
+stargazers_count: 2347
 updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: '2611.3'
+  tag: 2611.3.1
   published_at: '2026-11-26'
 commit_history:
   2026-01: 22

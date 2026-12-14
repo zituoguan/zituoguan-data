@@ -8,18 +8,18 @@ platforms:
   - Docker
 tags:
   - 媒体管理
-stargazers_count: 4488
-updated_at: '2026-10-11'
+stargazers_count: 4490
+updated_at: '2026-12-13'
 archived: false
 current_release:
-  tag: v1.6.3-beta.54
-  published_at: '2026-12-12'
+  tag: v1.6.4-beta.0
+  published_at: '2026-12-14'
 commit_history:
   2026-05: 39
   2026-06: 43
   2026-07: 84
   2026-08: 84
   2026-09: 46
-  2026-10: 1
-  2026-11: 0
-  2026-12: 0
+  2026-10: 73
+  2026-11: 77
+  2026-12: 40

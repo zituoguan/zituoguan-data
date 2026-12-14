@@ -12,8 +12,8 @@ stargazers_count: 657
 updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: cyrus-imapd-3.12.5
-  published_at: '2026-11-17'
+  tag: cyrus-imapd-3.14.0-beta1
+  published_at: '2026-12-01'
 commit_history:
   2026-01: 168
   2026-02: 158

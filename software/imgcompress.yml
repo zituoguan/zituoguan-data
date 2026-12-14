@@ -9,12 +9,12 @@ platforms:
 tags:
   - 容器
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/imgcompress.webp
-stargazers_count: 390
-updated_at: '2026-12-10'
+stargazers_count: 393
+updated_at: '2026-12-14'
 archived: false
 current_release:
-  tag: release_1.0.0
-  published_at: '2026-11-10'
+  tag: release_1.1.0-rc.6
+  published_at: '2026-11-19'
 commit_history:
   2026-03: 70
   2026-04: 72
@@ -25,4 +25,4 @@ commit_history:
   2026-09: 36
   2026-10: 195
   2026-11: 102
-  2026-12: 2
+  2026-12: 26

@@ -9,18 +9,18 @@ platforms:
   - Docker
 tags:
   - AI 记忆与持久化
-stargazers_count: 33977
-updated_at: '2026-12-10'
+stargazers_count: 33996
+updated_at: '2026-12-13'
 archived: false
 current_release:
-  tag: v1.6.12
-  published_at: '2026-12-04'
+  tag: v1.6.13
+  published_at: '2026-12-13'
 commit_history:
   2026-05: 618
   2026-06: 683
   2026-07: 869
   2026-08: 682
   2026-09: 1009
-  2026-10: 1209
-  2026-11: 1012
-  2026-12: 87
+  2026-10: 1218
+  2026-11: 1033
+  2026-12: 324

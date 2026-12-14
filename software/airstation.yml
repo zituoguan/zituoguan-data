@@ -1,7 +1,7 @@
 name: Airstation
 website_url: https://github.com/cheatsnake/airstation
 source_code_url: https://github.com/cheatsnake/airstation
-description: "🎵 自己的在线广播电台。"
+description: 🎵 自己的在线广播电台。
 licenses:
   - MIT
 platforms:
