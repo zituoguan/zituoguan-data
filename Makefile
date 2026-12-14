@@ -47,7 +47,8 @@ export_html:
 	rm -rf zituoguan-html/ html/
 	git clone https://github.com/$(HTML_REPOSITORY)
 	mkdir html && source .venv/bin/activate && hecat --config .hecat/export-html.yml
-	source .venv/bin/activate && sphinx-build -b html -j auto -c .hecat/ html/md/ html/html/
+	# 串行构建：并行 worker 在 3000+ 页面上峰值内存超过 GitHub runner 上限，会被 OOM kill
+	source .venv/bin/activate && sphinx-build -b html -j 1 -c .hecat/ html/md/ html/html/
 	rm -rf html/html/.buildinfo html/html/objects.inv html/html/.doctrees zituoguan-html/*
 	printf "User-agent: *\nDisallow: /_static/\nDisallow: /_sphinx_design_static/\n\nSitemap: https://zituoguan.com/sitemap.xml\n" >| html/html/robots.txt
 	echo "google.com, pub-5479527225721408, DIRECT, f08c47fec0942fa0" >| html/html/ads.txt
