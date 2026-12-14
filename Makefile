@@ -1,15 +1,19 @@
-# 要求: git、bash、make、python3-pip、python3-venv
+# 要求: git、bash、make、curl（Python 由 uv 管理，固定 3.13）
 SHELL := /bin/bash
 MARKDOWN_REPOSITORY = zituoguan/zituoguan
 HTML_REPOSITORY = zituoguan/zituoguan-html
 
+# 固定 Python 版本：GitHub ubuntu-26.04 默认 Python 3.14.4 的增量 GC 会导致
+# sphinx 构建内存膨胀数倍并被 OOM kill（3.14.5 已回退，3.13 无此问题）
+PYTHON_VERSION ?= 3.13
+
 .PHONY: install # 安装构建工具到虚拟环境
 install:
-	python3 -m venv .venv
-	source .venv/bin/activate && \
-	pip3 install wheel && \
-	pip3 install --force git+https://github.com/zituoguan/hecat.git && \
-	pip3 install sphinx-sitemap
+	@if ! command -v uv >/dev/null 2>&1; then curl -LsSf https://astral.sh/uv/install.sh | sh; fi
+	@PATH=$$HOME/.local/bin:$$PATH uv venv --python $(PYTHON_VERSION) --clear .venv
+	@PATH=$$HOME/.local/bin:$$PATH uv pip install --python .venv/bin/python wheel
+	@PATH=$$HOME/.local/bin:$$PATH uv pip install --python .venv/bin/python --reinstall git+https://github.com/zituoguan/hecat.git
+	@PATH=$$HOME/.local/bin:$$PATH uv pip install --python .venv/bin/python sphinx-sitemap
 
 .PHONY: import # import data from original list at https://github.com/awesome-selfhosted/awesome-selfhosted
 import: clean install
@@ -47,8 +51,7 @@ export_html:
 	rm -rf zituoguan-html/ html/
 	git clone https://github.com/$(HTML_REPOSITORY)
 	mkdir html && source .venv/bin/activate && hecat --config .hecat/export-html.yml
-	# 串行构建：并行 worker 在 3000+ 页面上峰值内存超过 GitHub runner 上限，会被 OOM kill
-	source .venv/bin/activate && sphinx-build -b html -j 1 -c .hecat/ html/md/ html/html/
+	source .venv/bin/activate && sphinx-build -b html -j auto -c .hecat/ html/md/ html/html/
 	rm -rf html/html/.buildinfo html/html/objects.inv html/html/.doctrees zituoguan-html/*
 	printf "User-agent: *\nDisallow: /_static/\nDisallow: /_sphinx_design_static/\n\nSitemap: https://zituoguan.com/sitemap.xml\n" >| html/html/robots.txt
 	echo "google.com, pub-5479527225721408, DIRECT, f08c47fec0942fa0" >| html/html/ads.txt
