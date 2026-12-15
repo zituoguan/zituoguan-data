@@ -8,8 +8,8 @@ platforms:
   - Python
 tags:
   - 投票和活动
-stargazers_count: 798
-updated_at: '2026-12-14'
+stargazers_count: 800
+updated_at: '2026-12-15'
 archived: false
 current_release:
   tag: v1.0.87
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 443
   2026-10: 747
   2026-11: 630
-  2026-12: 375
+  2026-12: 480

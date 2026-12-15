@@ -9,11 +9,11 @@ platforms:
 tags:
   - 密码管理器
 stargazers_count: 88
-updated_at: '2026-12-13'
+updated_at: '2026-12-15'
 archived: false
 current_release:
-  tag: v1.17.0
-  published_at: '2026-12-08'
+  tag: v1.18.0
+  published_at: '2026-12-14'
 commit_history:
   2026-05: 75
   2026-06: 63
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 41
   2026-10: 58
   2026-11: 60
-  2026-12: 20
+  2026-12: 29

@@ -8,8 +8,8 @@ platforms:
   - Java
 tags:
   - 版本控制
-stargazers_count: 27593
-updated_at: '2026-12-13'
+stargazers_count: 27606
+updated_at: '2026-12-14'
 archived: false
 current_release:
   tag: v3.0.3
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 8
   2026-10: 10
   2026-11: 2
-  2026-12: 2
+  2026-12: 3

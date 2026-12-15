@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 日志管理
-stargazers_count: 15148
-updated_at: '2026-12-13'
+stargazers_count: 15159
+updated_at: '2026-12-15'
 archived: false
 current_release:
-  tag: v11.6.2
-  published_at: '2026-12-11'
+  tag: v11.6.3
+  published_at: '2026-12-14'
 commit_history:
   2026-05: 107
   2026-06: 30
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 266
   2026-10: 203
   2026-11: 162
-  2026-12: 48
+  2026-12: 53

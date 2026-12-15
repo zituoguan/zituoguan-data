@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - 文件传输和同步
-stargazers_count: 33032
-updated_at: '2026-12-12'
+stargazers_count: 32969
+updated_at: '2026-12-15'
 archived: false
 current_release:
   tag: v18.28.0
@@ -20,4 +20,4 @@ commit_history:
   2026-07: 92
   2026-10: 225
   2026-11: 197
-  2026-12: 149
+  2026-12: 155
