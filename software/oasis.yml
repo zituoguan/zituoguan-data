@@ -1,7 +1,7 @@
 name: Oasis
 website_url: https://github.com/machengim/oasis
 source_code_url: https://github.com/machengim/oasis
-description: Oasis 是一个自托管的  应用。
+description: 自托管文件服务器。
 licenses:
   - MIT
 platforms:

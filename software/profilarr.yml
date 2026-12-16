@@ -1,7 +1,7 @@
 name: Profilarr
 website_url: https://dictionarry.dev
 source_code_url: https://github.com/Dictionarry-Hub/profilarr
-description: Profilarr 是一个自托管的  应用。
+description: 针对 Radarr 与 Sonarr 的配置管理平台。
 licenses:
   - GPL-3.0
 platforms:

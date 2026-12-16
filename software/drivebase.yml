@@ -1,7 +1,7 @@
 name: Drivebase
 website_url: https://drivebase.io
 source_code_url: https://github.com/drivebase/drivebase
-description: Drivebase 是一个自托管的  应用。
+description: 云无关的多存储提供商文件管理平台，面向个人与团队。
 licenses:
   - GPL-3.0
 platforms:

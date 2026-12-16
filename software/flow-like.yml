@@ -1,7 +1,7 @@
 name: Flow-Like
 website_url: https://flow-like.com
 source_code_url: https://github.com/Rheosoph/flow-like
-description: Flow-Like 是一个自托管的  应用。
+description: 强类型的企业级工作流自动化平台，集成 AI 能力。
 licenses:
   - GPL-3.0
 platforms:

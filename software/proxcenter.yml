@@ -1,7 +1,7 @@
 name: ProxCenter
 website_url: https://www.proxcenter.io
 source_code_url: https://github.com/adminsyspro/proxcenter-ui
-description: ProxCenter 是一个自托管的  应用。
+description: Proxmox 环境下的 VMware vCenter 替代品，提供现代 Web 管理界面。
 licenses:
   - GPL-3.0
 platforms:

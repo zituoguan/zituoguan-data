@@ -1,7 +1,7 @@
 name: Plex Rewind
 website_url: https://github.com/RaunoT/plex-rewind
 source_code_url: https://github.com/RaunoT/plex-rewind
-description: Plex Rewind 是一个自托管的  应用。
+description: 以美观有条理的方式呈现 Plex/Jellyfin 用户统计与观影习惯。
 licenses:
   - GPL-3.0
 platforms:

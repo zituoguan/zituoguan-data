@@ -1,7 +1,7 @@
 name: Slidev
 website_url: https://github.com/slidevjs/slidev
 source_code_url: https://github.com/slidevjs/slidev
-description: Slidev 是一个自托管的  应用。
+description: 面向开发者的演示文稿制作工具。
 licenses:
   - MIT
 platforms:

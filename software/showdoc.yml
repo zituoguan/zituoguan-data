@@ -1,7 +1,7 @@
 name: Showdoc
 website_url: https://github.com/star7th/showdoc
 source_code_url: https://github.com/star7th/showdoc
-description: Showdoc 是一个自托管的  应用。
+description: 适合 IT 团队在线共享 API 文档与技术文档的工具。
 licenses:
   - MIT
 platforms:

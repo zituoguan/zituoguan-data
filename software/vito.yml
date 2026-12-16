@@ -1,7 +1,7 @@
 name: Vito
 website_url: https://vitodeploy.com
 source_code_url: https://github.com/vitodeploy/vito
-description: Vito 是一个自托管的  应用。
+description: 免费的自托管服务器管理部署工具。
 licenses:
   - GPL-3.0
 platforms:

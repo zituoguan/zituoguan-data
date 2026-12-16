@@ -1,7 +1,7 @@
 name: Parseable
 website_url: https://parseable.com
 source_code_url: https://github.com/parseablehq/parseable
-description: Parseable 是一个自托管的  应用。
+description: 基于数据湖架构、使用 Rust 编写的统一可观测性平台。
 licenses:
   - GPL-3.0
 platforms:

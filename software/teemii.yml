@@ -1,7 +1,7 @@
 name: Teemii
 website_url: https://github.com/dokkaner/teemii
 source_code_url: https://github.com/dokkaner/teemii
-description: Teemii 是一个自托管的  应用。
+description: 支持基于智能体的元数据抓取的自托管漫画阅读与管理器。
 licenses:
   - MIT
 platforms:

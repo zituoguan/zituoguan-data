@@ -1,7 +1,7 @@
 name: Jsoncrack.com
 website_url: https://github.com/AykutSarac/jsoncrack.com
 source_code_url: https://github.com/AykutSarac/jsoncrack.com
-description: ✨ Innovative and 开源 可视化 application that transforms various 数据 formats, such as JSON, YAML, XML and CSV into interactive 图表.
+description: 将 JSON、YAML、XML、CSV 等数据格式转换为交互式图形的可视化工具。
 licenses:
   - MIT
 platforms:

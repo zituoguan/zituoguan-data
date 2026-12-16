@@ -1,7 +1,7 @@
 name: Zen Notes
 website_url: https://www.sheshbabu.com/zen/
 source_code_url: https://github.com/sheshbabu/zen
-description: Zen Notes 是一个自托管的  应用。
+description: 单 Go 二进制的自托管笔记应用，笔记以 Markdown 存于 SQLite，支持全文搜索。
 licenses:
   - GPL-3.0
 platforms:

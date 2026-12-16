@@ -1,7 +1,7 @@
 name: Simpledash
 website_url: https://github.com/securemindorg/SimpleDash
 source_code_url: https://github.com/securemindorg/SimpleDash
-description: Simpledash 是一个自托管的  应用。
+description: 极简的个人仪表板。
 licenses:
   - MIT
 platforms:

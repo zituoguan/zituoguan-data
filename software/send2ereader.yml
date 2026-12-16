@@ -1,7 +1,7 @@
 name: Send2ereader
 website_url: https://github.com/daniel-j/send2ereader
 source_code_url: https://github.com/daniel-j/send2ereader
-description: Send2ereader 是一个自托管的  应用。
+description: 通过浏览器内置功能向 Kobo 或 Kindle 阅读器发送电子书。
 licenses:
   - MIT
 platforms:

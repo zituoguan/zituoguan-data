@@ -1,7 +1,7 @@
 name: Prompt Optimizer
 website_url: https://github.com/linshenkx/prompt-optimizer
 source_code_url: https://github.com/linshenkx/prompt-optimizer
-description: Prompt Optimizer 是一个自托管的  应用。
+description: AI 提示词优化工具，帮助编写更有效的提示词。
 licenses:
   - MIT
 platforms:

@@ -1,13 +1,13 @@
 name: Getsomecats
 website_url: https://github.com/getsomecat/GetSomeCats
 source_code_url: https://github.com/getsomecat/GetSomeCats
-description: Getsomecats 是一个自托管的  应用。
+description: 收集 Surge 配置、教程与脚本的资料仓库。
 licenses:
   - MIT
 platforms:
   - Docker
 tags:
-  - 游戏
+  - 代理
 stargazers_count: 2239
 updated_at: '2023-12-24'
 archived: false

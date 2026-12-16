@@ -1,7 +1,7 @@
 name: Cloud Commander
 website_url: https://cloudcmd.io
 source_code_url: https://github.com/coderaiser/cloudcmd
-description: ✨☁️📁✨ 云 Commander 文件 管理器 for the web with console and editor.
+description: 带有终端与编辑器的 Web 端文件管理器。
 licenses:
   - GPL-3.0
 platforms:

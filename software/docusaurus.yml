@@ -1,7 +1,7 @@
 name: Docusaurus
 website_url: https://docusaurus.io
 source_code_url: https://github.com/facebook/docusaurus
-description: Docusaurus 是一个自托管的  应用。
+description: 易于维护的开源文档网站构建工具。
 licenses:
   - GPL-3.0
 platforms:

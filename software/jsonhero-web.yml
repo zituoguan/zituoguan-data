@@ -1,7 +1,7 @@
 name: Jsonhero Web
 website_url: https://github.com/triggerdotdev/jsonhero-web
 source_code_url: https://github.com/triggerdotdev/jsonhero-web
-description: JSON Hero is an 开源, 美观 JSON explorer for the web that lets you browse, 搜索 and navigate your JSON 文件 at 速度. 🚀. Built with 💜 by the Trigger.开发 团队.
+description: 美观的开源 Web JSON 浏览器，可快速浏览、搜索与导航 JSON 文件。
 licenses:
   - MIT
 platforms:

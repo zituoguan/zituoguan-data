@@ -1,7 +1,7 @@
 name: Neko Master
 website_url: https://github.com/foru17/neko-master
 source_code_url: https://github.com/foru17/neko-master
-description: Neko Master 是一个自托管的  应用。
+description: 现代美观的网络流量可视化与分析仪表板。
 licenses:
   - MIT
 platforms:

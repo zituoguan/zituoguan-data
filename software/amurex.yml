@@ -1,7 +1,7 @@
 name: Amurex
 website_url: https://api.amurex.ai
 source_code_url: https://github.com/thepersonalaicompany/amurex-backend
-description: This is the backend for the entire Amurex 项目.
+description: Amurex 项目的后端服务。
 licenses:
   - MIT
 platforms:

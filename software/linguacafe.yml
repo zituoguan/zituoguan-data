@@ -1,7 +1,7 @@
 name: LinguaCafe
 website_url: https://simjanos-dev.github.io/LinguaCafeHome/
 source_code_url: https://github.com/simjanos-dev/LinguaCafe
-description: LinguaCafe is a 自托管 software that helps language learners read foreign languages.
+description: 帮助语言学习者阅读外语材料的自托管工具。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Perlite
 website_url: https://github.com/secure-77/Perlite
 source_code_url: https://github.com/secure-77/Perlite
-description: Perlite 是一个自托管的  应用。
+description: 为 Obsidian 优化的 Web 端 Markdown 查看器。
 licenses:
   - MIT
 platforms:

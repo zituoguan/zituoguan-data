@@ -1,7 +1,7 @@
 name: Trilium
 website_url: https://github.com/zadam/trilium
 source_code_url: https://github.com/zadam/trilium
-description: Trilium 是一个自托管的  应用。
+description: Trilium Notes 个人知识库应用。
 licenses:
   - MIT
 platforms:

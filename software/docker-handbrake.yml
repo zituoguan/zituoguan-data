@@ -1,7 +1,7 @@
 name: Docker Handbrake
 website_url: https://github.com/jlesage/docker-handbrake
 source_code_url: https://github.com/jlesage/docker-handbrake
-description: Docker Handbrake 是一个自托管的  应用。
+description: 封装 HandBrake 视频转码工具的 Docker 镜像。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Web Code Agent
 website_url: https://github.com/oldjs/web-code-agent
 source_code_url: https://github.com/oldjs/web-code-agent
-description: Web Code Agent 是一个自托管的  应用。
+description: 在浏览器本地运行的 AI 代码问答引擎，可与代码库对话。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: SuggestArr
 website_url: https://giuseppe99barchetta.github.io/SuggestArr/
 source_code_url: https://github.com/giuseppe99barchetta/SuggestArr
-description: SuggestArr 是一个自托管的  应用。
+description: 根据 Jellyfin、Plex 或 Emby 近期观看记录自动向 Overseerr 请求推荐媒体的工具。
 licenses:
   - GPL-3.0
 platforms:

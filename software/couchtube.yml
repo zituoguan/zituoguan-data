@@ -1,7 +1,7 @@
 name: CouchTube
 website_url: https://couchtube.fly.dev/
 source_code_url: https://github.com/ozencb/couchtube
-description: 📺 A 自托管, YouTube based application that recreates the feel of a 电视剧 channel. CouchTube schedules YouTube 视频 playback dynamically from 用户-defined channel lists. 自定义, 分享, and submit JSON-based playlists to make CouchTube your own!。
+description: 基于 YouTube 的自托管应用，模拟电视频道般的播放体验。
 licenses:
   - GPL-3.0
 platforms:

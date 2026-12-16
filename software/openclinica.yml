@@ -1,7 +1,7 @@
 name: Openclinica
 website_url: https://github.com/OpenClinica/OpenClinica
 source_code_url: https://github.com/OpenClinica/OpenClinica
-description: Openclinica 是一个自托管的  应用。
+description: 开源临床试验软件，支持电子数据采集（EDC）与临床数据管理。
 licenses:
   - MIT
 platforms:

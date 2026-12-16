@@ -1,7 +1,7 @@
 name: Edit Mind
 website_url: https://github.com/IliasHad/edit-mind
 source_code_url: https://github.com/IliasHad/edit-mind
-description: Edit Mind 是一个自托管的  应用。
+description: 支持多模态视频分析与语义搜索的本地视频知识库。
 licenses:
   - GPL-3.0
 platforms:

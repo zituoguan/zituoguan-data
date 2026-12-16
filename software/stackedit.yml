@@ -1,7 +1,7 @@
 name: Stackedit
 website_url: https://github.com/benweet/stackedit
 source_code_url: https://github.com/benweet/stackedit
-description: Stackedit 是一个自托管的  应用。
+description: 浏览器内运行的 Markdown 编辑器。
 licenses:
   - MIT
 platforms:

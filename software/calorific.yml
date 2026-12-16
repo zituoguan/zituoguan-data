@@ -1,7 +1,7 @@
 name: Calorific
 website_url: https://github.com/xdpirate/calorific
 source_code_url: https://github.com/xdpirate/calorific
-description: Dead 简单 自托管 calorie tracker。
+description: 极简的自托管卡路里追踪工具。
 licenses:
   - Apache-2.0
 platforms:

@@ -1,7 +1,7 @@
 name: Workout Tracker
 website_url: https://github.com/jovandeginste/workout-tracker
 source_code_url: https://github.com/jovandeginste/workout-tracker
-description: 网站统计和数据分析平台。 健康和健身追踪管理工具。
+description: 面向跑步与 GPX 运动数据的个人健身记录 Web 应用。
 licenses:
   - GPL-3.0
 platforms:

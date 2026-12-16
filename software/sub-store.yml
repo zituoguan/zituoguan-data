@@ -1,7 +1,7 @@
 name: Sub Store
 website_url: https://github.com/sub-store-org/Sub-Store
 source_code_url: https://github.com/sub-store-org/Sub-Store
-description: Sub Store 是一个自托管的  应用。
+description: 面向 QX、Loon、Surge、Stash、Egern、Shadowrocket 的高级订阅管理工具。
 licenses:
   - MIT
 platforms:

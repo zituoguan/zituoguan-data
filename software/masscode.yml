@@ -1,7 +1,7 @@
 name: Masscode
 website_url: https://github.com/massCodeIO/massCode
 source_code_url: https://github.com/massCodeIO/massCode
-description: Masscode 是一个自托管的  应用。
+description: 本地优先的 Markdown 开发者工作台，集代码片段、笔记、API 客户端与绘图于一体。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: AudioBookRequest
 website_url: https://github.com/markbeep/AudioBookRequest/wiki/
 source_code_url: https://github.com/markbeep/AudioBookRequest
-description: Minimal and 轻量级 audiobook request 管理/wishlist for Plex/Audiobookshelf/Jellyfin。
+description: 轻量级有声书请求与愿望单管理工具，支持 Plex、Audiobookshelf 与 Jellyfin。
 licenses:
   - GPL-3.0
 platforms:

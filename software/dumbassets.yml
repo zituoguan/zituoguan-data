@@ -1,7 +1,7 @@
 name: DumbAssets
 website_url: https://dumbassets.dumbware.io
 source_code_url: https://github.com/DumbWareio/DumbAssets
-description: DumbAssets 是一个自托管的  应用。
+description: 极简的资产追踪工具。
 licenses:
   - Apache-2.0
 platforms:

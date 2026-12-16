@@ -1,7 +1,7 @@
 name: Mindoc
 website_url: https://github.com/mindoc-org/mindoc
 source_code_url: https://github.com/mindoc-org/mindoc
-description: Mindoc 是一个自托管的  应用。
+description: 使用 Go 与 Beego 框架实现的在线接口文档管理系统。
 licenses:
   - MIT
 platforms:

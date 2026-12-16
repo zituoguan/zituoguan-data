@@ -1,7 +1,7 @@
 name: Signal
 website_url: https://github.com/ryohey/signal
 source_code_url: https://github.com/ryohey/signal
-description: Signal 是一个自托管的  应用。
+description: 在线 MIDI 音乐编辑器。
 licenses:
   - MIT
 platforms:

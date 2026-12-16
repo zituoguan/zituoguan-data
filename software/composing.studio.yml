@@ -1,7 +1,7 @@
 name: Composing.studio
 website_url: https://github.com/ekzhang/composing.studio
 source_code_url: https://github.com/ekzhang/composing.studio
-description: 协作 音乐 composition for everyone.
+description: 面向所有人的协作式音乐创作工具。
 licenses:
   - MIT
 platforms:

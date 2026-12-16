@@ -1,7 +1,7 @@
 name: Tiddlywiki5
 website_url: https://github.com/Jermolene/TiddlyWiki5
 source_code_url: https://github.com/Jermolene/TiddlyWiki5
-description: Tiddlywiki5 是一个自托管的  应用。
+description: 可在浏览器、Node.js 等环境运行的单文件 JavaScript 维基。
 licenses:
   - MIT
 platforms:

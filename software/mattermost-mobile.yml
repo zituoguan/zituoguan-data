@@ -1,7 +1,7 @@
 name: Mattermost Mobile
 website_url: https://github.com/mattermost/mattermost-mobile
 source_code_url: https://github.com/mattermost/mattermost-mobile
-description: Mattermost Mobile 是一个自托管的  应用。
+description: 使用 React Native 开发的 Mattermost 下一代 iOS 与 Android 客户端。
 licenses:
   - MIT
 platforms:

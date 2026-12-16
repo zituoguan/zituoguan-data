@@ -1,7 +1,7 @@
 name: Smart Mermaid
 website_url: https://github.com/liujuntao123/smart-mermaid
 source_code_url: https://github.com/liujuntao123/smart-mermaid
-description: Smart Mermaid 是一个自托管的  应用。
+description: AI Web 应用，可将文本内容智能转换为 Mermaid 代码并渲染为可视化图表。
 licenses:
   - MIT
 platforms:

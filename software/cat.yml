@@ -1,7 +1,7 @@
 name: Cat
 website_url: https://github.com/celaraze/cat
 source_code_url: https://github.com/celaraze/cat
-description: Sebastian is a LLM assistant with the ability to have permanent 记忆.
+description: 支持永久记忆的 LLM 个人助手。
 licenses:
   - MIT
 platforms:

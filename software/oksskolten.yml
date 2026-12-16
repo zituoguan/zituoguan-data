@@ -1,7 +1,7 @@
 name: Oksskolten
 website_url: https://github.com/babarot/oksskolten
 source_code_url: https://github.com/babarot/oksskolten
-description: Oksskolten 是一个自托管的  应用。
+description: AI 原生的 RSS 阅读器。
 licenses:
   - MIT
 platforms:

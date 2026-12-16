@@ -1,7 +1,7 @@
 name: Docker Filezilla
 website_url: https://github.com/jlesage/docker-filezilla
 source_code_url: https://github.com/jlesage/docker-filezilla
-description: Docker Filezilla 是一个自托管的  应用。
+description: FileZilla 的 Docker 容器。
 licenses:
   - MIT
 platforms:

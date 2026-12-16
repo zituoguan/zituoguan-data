@@ -1,7 +1,7 @@
 name: qBit Manage
 website_url: https://github.com/StuffAnThings/qbit_manage
 source_code_url: https://github.com/StuffAnThings/qbit_manage
-description: qBit Manage 是一个自托管的  应用。
+description: 帮助管理 qBittorrent 中繁琐任务并自动化的工具。
 licenses:
   - GPL-3.0
 platforms:

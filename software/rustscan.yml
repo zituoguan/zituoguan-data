@@ -1,7 +1,7 @@
 name: Rustscan
 website_url: https://github.com/RustScan/RustScan
 source_code_url: https://github.com/RustScan/RustScan
-description: Rustscan 是一个自托管的  应用。
+description: 现代化的高速端口扫描工具。
 licenses:
   - MIT
 platforms:

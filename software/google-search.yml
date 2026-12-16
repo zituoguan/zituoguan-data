@@ -1,7 +1,7 @@
 name: Google Search
 website_url: https://github.com/web-agent-master/google-search
 source_code_url: https://github.com/web-agent-master/google-search
-description: Google Search 是一个自托管的  应用。
+description: 基于 Playwright 的 Node.js 谷歌搜索工具，可绕过反爬限制，适合本地 LLM 使用。
 licenses:
   - MIT
 platforms:

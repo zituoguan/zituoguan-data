@@ -1,7 +1,7 @@
 name: docker-staticmaps
 website_url: https://dietrichmax.github.io/docker-staticmaps/
 source_code_url: https://github.com/dietrichmax/docker-staticmaps
-description: 容器化部署和管理工具。 地图和地理位置服务平台。
+description: 生成静态地图图片的 API 服务。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Maxkb
 website_url: https://github.com/1Panel-dev/MaxKB
 source_code_url: https://github.com/1Panel-dev/MaxKB
-description: Maxkb 是一个自托管的  应用。
+description: 基于大模型的企业级开源知识库问答与智能体平台。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Nzb DAV
 website_url: https://github.com/nzbdav-dev/nzbdav
 source_code_url: https://github.com/nzbdav-dev/nzbdav
-description: Nzb DAV 是一个自托管的  应用。
+description: 通过 WebDAV 与 SABnzbd 兼容 API 提供 Usenet 流媒体访问。
 licenses:
   - GPL-3.0
 platforms:

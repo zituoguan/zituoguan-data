@@ -1,7 +1,7 @@
 name: Sqlchat
 website_url: https://github.com/sqlchat/sqlchat
 source_code_url: https://github.com/sqlchat/sqlchat
-description: Sqlchat 是一个自托管的  应用。
+description: 基于对话的 SQL 客户端与编辑器。
 licenses:
   - MIT
 platforms:

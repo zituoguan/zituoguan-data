@@ -1,7 +1,7 @@
 name: Thrifty
 website_url: https://buymeacoffee.com/tiehfood
 source_code_url: https://github.com/tiehfood/thrifty
-description: Thrifty 是一个自托管的  应用。
+description: 简单的月度收入与支出追踪工具。
 licenses:
   - GPL-3.0
 platforms:

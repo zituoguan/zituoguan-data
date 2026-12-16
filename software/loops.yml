@@ -1,7 +1,7 @@
 name: Loops
 website_url: https://joinloops.org
 source_code_url: https://github.com/joinloops/loops-server
-description: The federated short 视频 sharing platform.
+description: 联邦式短视频分享平台。
 licenses:
   - GPL-3.0
 platforms:

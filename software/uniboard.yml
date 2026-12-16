@@ -1,7 +1,7 @@
 name: Uniboard
 website_url: https://github.com/Coooolfan/UniBoard
 source_code_url: https://github.com/Coooolfan/UniBoard
-description: Uniboard 是一个自托管的  应用。
+description: 集个人介绍、导航页、笔记、短链、文件分享与探针于一体的自托管面板。
 licenses:
   - MIT
 platforms:

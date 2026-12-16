@@ -1,7 +1,7 @@
 name: Sidequests
 website_url: https://github.com/need4swede/SideQuests
 source_code_url: https://github.com/need4swede/SideQuests
-description: Sidequests 是一个自托管的  应用。
+description: 待办事项应用。
 licenses:
   - MIT
 platforms:

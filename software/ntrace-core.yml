@@ -1,7 +1,7 @@
 name: Ntrace Core
 website_url: https://github.com/nxtrace/NTrace-core
 source_code_url: https://github.com/nxtrace/NTrace-core
-description: Ntrace Core 是一个自托管的  应用。
+description: 开源的 NextTrace 可视化路由追踪命令行工具。
 licenses:
   - MIT
 platforms:

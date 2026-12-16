@@ -1,7 +1,7 @@
 name: Dashwise
 website_url: https://dashwise-next.vercel.app/
 source_code_url: https://github.com/andreasmolnardev/dashwise
-description: Dashwise, an all-in-one homelab 仪表板。
+description: 一体化家庭实验室仪表板。
 licenses:
   - GPL-3.0
 platforms:

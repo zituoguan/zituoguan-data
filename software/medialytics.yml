@@ -1,7 +1,7 @@
 name: Medialytics
 website_url: https://github.com/Drewpeifer/medialytics
 source_code_url: https://github.com/Drewpeifer/medialytics
-description: Medialytics 是一个自托管的  应用。
+description: 展示 Plex Media Server 内容统计信息的分析工具。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: MedAssist
 website_url: https://github.com/njic/medassist
 source_code_url: https://github.com/njic/medassist
-description: MedAssist 是一个自托管的  应用。
+description: 个人用药提醒与管理助手。
 licenses:
   - MIT
 platforms:

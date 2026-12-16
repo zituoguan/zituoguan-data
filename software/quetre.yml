@@ -1,7 +1,7 @@
 name: Quetre
 website_url: https://quetre.iket.me
 source_code_url: https://github.com/zyachel/quetre
-description: Quetre 是一个自托管的  应用。
+description: Quora 的自由前端替代品。
 licenses:
   - Apache-2.0
 platforms:

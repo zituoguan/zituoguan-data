@@ -1,7 +1,7 @@
 name: Alexandrie
 website_url: https://alexandrie-hub.fr
 source_code_url: https://github.com/Smaug6739/Alexandrie
-description: 📚 The 开源, offline-first Notion, Obsidian & Confluence alternative. Advanced Markdown, multi-tenant 团队, OIDC/SSO, and local S3 backups. 部署 in one command.
+description: 离线优先的开源 Notion、Obsidian 与 Confluence 替代品，支持高级 Markdown 与多租户团队。
 licenses:
   - GPL-3.0
 platforms:

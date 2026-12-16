@@ -1,7 +1,7 @@
 name: Cleanuparr
 website_url: https://github.com/Cleanuparr/Cleanuparr
 source_code_url: https://github.com/Cleanuparr/Cleanuparr
-description: Advanced 下载 管理器 for the Servarr ecosystem。
+description: 面向 Servarr 生态的高级下载管理工具。
 licenses:
   - GPL-3.0
 platforms:

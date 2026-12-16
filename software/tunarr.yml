@@ -1,7 +1,7 @@
 name: Tunarr
 website_url: https://tunarr.com/
 source_code_url: https://github.com/chrisbenincasa/tunarr
-description: Tunarr 是一个自托管的  应用。
+description: 将 Plex、Jellyfin、Emby 的本地媒体编排为经典电视频道般的 IPTV 体验。
 licenses:
   - GPL-3.0
 platforms:

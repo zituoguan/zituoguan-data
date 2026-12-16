@@ -1,7 +1,7 @@
 name: Codex.docs
 website_url: https://github.com/codex-team/codex.docs
 source_code_url: https://github.com/codex-team/codex.docs
-description: Free 文档 app powered by Editor.js ecosystem。
+description: 基于 Editor.js 生态的免费文档应用。
 licenses:
   - MIT
 platforms:

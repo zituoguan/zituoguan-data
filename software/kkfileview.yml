@@ -1,7 +1,7 @@
 name: Kkfileview
 website_url: https://github.com/kekingcn/kkFileView
 source_code_url: https://github.com/kekingcn/kkFileView
-description: Universal 文件 Online Preview 项目 based on Spring-Boot。
+description: 基于 Spring-Boot 的通用文件在线预览项目。
 licenses:
   - MIT
 platforms:

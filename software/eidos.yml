@@ -1,7 +1,7 @@
 name: Eidos
 website_url: https://github.com/mayneyao/eidos
 source_code_url: https://github.com/mayneyao/eidos
-description: Eidos 是一个自托管的  应用。
+description: 面向个人与智能体的单文件关系型电子表格。
 licenses:
   - MIT
 platforms:

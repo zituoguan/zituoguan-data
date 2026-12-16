@@ -1,7 +1,7 @@
 name: Lanlens
 website_url: https://github.com/AlexRosbach/LanLens
 source_code_url: https://github.com/AlexRosbach/LanLens
-description: LanLens scans your local network, identifies devices by MAC/IP, and gives you a clean web UI to 文档, classify, and 连接 to them.
+description: 扫描本地网络并记录、分类和管理设备的工具。
 licenses:
   - MIT
 platforms:

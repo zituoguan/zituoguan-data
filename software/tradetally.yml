@@ -1,7 +1,7 @@
 name: TradeTally
 website_url: https://tradetally.io
 source_code_url: https://github.com/GeneBO98/tradetally
-description: TradeTally 是一个自托管的  应用。
+description: 交易记录与绩效分析的交易日志工具。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Hivechat
 website_url: https://github.com/HiveNexus/HiveChat
 source_code_url: https://github.com/HiveNexus/HiveChat
-description: Hivechat 是一个自托管的  应用。
+description: 面向中小团队的 AI 聊天机器人，支持 DeepSeek、OpenAI、Claude、Gemini 等模型。
 licenses:
   - MIT
 platforms:

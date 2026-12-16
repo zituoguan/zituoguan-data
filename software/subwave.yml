@@ -1,7 +1,7 @@
 name: SUB/WAVE
 website_url: https://www.getsubwave.com
 source_code_url: https://github.com/perminder-klair/subwave
-description: SUB/WAVE 是一个自托管的  应用。
+description: 由智能体 AI 主持的个人网络电台。
 licenses:
   - GPL-3.0
 platforms:

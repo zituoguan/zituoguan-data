@@ -1,7 +1,7 @@
 name: All In One
 website_url: https://github.com/nextcloud/all-in-one
 source_code_url: https://github.com/nextcloud/all-in-one
-description: 📦 The official Nextcloud 安装 method. Provides 简单 部署 and maintenance with most features included in this one Nextcloud instance.
+description: Nextcloud 官方一体化安装镜像，内置大部分功能组件。
 licenses:
   - MIT
 platforms:

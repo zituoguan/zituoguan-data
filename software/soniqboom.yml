@@ -1,7 +1,7 @@
 name: Soniqboom
 website_url: https://github.com/SFCyris/SoniqBoom
 source_code_url: https://github.com/SFCyris/SoniqBoom
-description: Soniqboom 是一个自托管的  应用。
+description: 自托管音乐服务器，支持 FLAC、无损音频以及 SID、模块音乐、AdLib、MIDI 等复古格式。
 licenses:
   - MIT
 platforms:

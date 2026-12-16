@@ -1,7 +1,7 @@
 name: Drydock
 website_url: https://github.com/CodesWhat/drydock
 source_code_url: https://github.com/CodesWhat/drydock
-description: Drydock 是一个自托管的  应用。
+description: 开源容器更新监控工具，支持 23 个镜像仓库、多种触发器、审计日志、OIDC 与 Prometheus 指标。
 licenses:
   - MIT
 platforms:

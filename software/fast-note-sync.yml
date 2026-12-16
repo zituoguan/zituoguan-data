@@ -1,7 +1,7 @@
 name: Fast Note Sync
 website_url: https://github.com/haierkeys/obsidian-fast-note-sync
 source_code_url: https://github.com/haierkeys/obsidian-fast-note-sync
-description: 可私有化部署的 Obsidian 多端实时笔记同步插件，支持自动备份、版本历史和在线协作。需配合独立服务端使用。
+description: 面向 Obsidian 用户的私密部署笔记实时同步服务。
 licenses:
   - Apache-2.0
 platforms:

@@ -1,7 +1,7 @@
 name: Lunar
 website_url: https://lunarphp.com
 source_code_url: https://github.com/lunarphp/lunar
-description: Lunar 是一个自托管的  应用。
+description: 为 Laravel 带来现代无头电商能力的开源包。
 licenses:
   - GPL-3.0
 platforms:

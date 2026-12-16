@@ -1,7 +1,7 @@
 name: Rotki
 website_url: https://rotki.com
 source_code_url: https://github.com/rotki/rotki
-description: Rotki 是一个自托管的  应用。
+description: 注重隐私的投资组合追踪、分析与会计管理工具。
 licenses:
   - GPL-3.0
 platforms:

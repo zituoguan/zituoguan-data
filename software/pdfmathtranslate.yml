@@ -1,7 +1,7 @@
 name: Pdfmathtranslate
 website_url: https://github.com/Byaidu/PDFMathTranslate
 source_code_url: https://github.com/Byaidu/PDFMathTranslate
-description: Pdfmathtranslate 是一个自托管的  应用。
+description: 基于 AI 保留排版的 PDF 学术论文全文双语翻译工具。
 licenses:
   - MIT
 platforms:

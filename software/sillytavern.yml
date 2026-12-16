@@ -1,7 +1,7 @@
 name: Sillytavern
 website_url: https://github.com/SillyTavern/SillyTavern
 source_code_url: https://github.com/SillyTavern/SillyTavern
-description: Sillytavern 是一个自托管的  应用。
+description: 面向高级用户的 LLM 前端聊天界面。
 licenses:
   - MIT
 platforms:

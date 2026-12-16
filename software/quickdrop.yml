@@ -1,7 +1,7 @@
 name: QuickDrop
 website_url: https://github.com/RoastSlav/quickdrop
 source_code_url: https://github.com/RoastSlav/quickdrop
-description: QuickDrop 是一个自托管的  应用。
+description: 易用的文件分享应用，无需账号即可上传文件并生成下载链接。
 licenses:
   - GPL-3.0
 platforms:

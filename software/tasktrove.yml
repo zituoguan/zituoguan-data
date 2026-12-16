@@ -1,7 +1,7 @@
 name: TaskTrove
 website_url: https://tasktrove.io
 source_code_url: https://github.com/dohsimpson/TaskTrove
-description: TaskTrove 是一个自托管的  应用。
+description: 现代且可完全自托管的待办管理工具。
 licenses:
   - Apache-2.0
 platforms:

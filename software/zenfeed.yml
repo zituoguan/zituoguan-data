@@ -1,7 +1,7 @@
 name: Zenfeed
 website_url: https://github.com/glidea/zenfeed
 source_code_url: https://github.com/glidea/zenfeed
-description: Zenfeed 是一个自托管的  应用。
+description: AI 驱动的 RSS 阅读与信息聚合服务。
 licenses:
   - MIT
 platforms:

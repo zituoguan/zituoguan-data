@@ -1,7 +1,7 @@
 name: Forsaken Mail
 website_url: https://github.com/denghongcai/forsaken-mail
 source_code_url: https://github.com/denghongcai/forsaken-mail
-description: Forsaken Mail 是一个自托管的  应用。
+description: 自托管的临时一次性邮箱服务。
 licenses:
   - MIT
 platforms:

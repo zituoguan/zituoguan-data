@@ -1,7 +1,7 @@
 name: Metacubexd
 website_url: https://github.com/MetaCubeX/metacubexd
 source_code_url: https://github.com/MetaCubeX/metacubexd
-description: Metacubexd 是一个自托管的  应用。
+description: Mihomo 的官方 Web 仪表板。
 licenses:
   - MIT
 platforms:

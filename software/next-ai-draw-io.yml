@@ -1,7 +1,7 @@
 name: Next Ai Draw Io
 website_url: https://github.com/DayuanJiang/next-ai-draw-io
 source_code_url: https://github.com/DayuanJiang/next-ai-draw-io
-description: Next Ai Draw Io 是一个自托管的  应用。
+description: 通过 AI 对话绘制和编辑 draw.io 图表的工具。
 licenses:
   - MIT
 platforms:

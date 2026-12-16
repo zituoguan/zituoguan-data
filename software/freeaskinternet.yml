@@ -1,7 +1,7 @@
 name: Freeaskinternet
 website_url: https://github.com/nashsu/FreeAskInternet
 source_code_url: https://github.com/nashsu/FreeAskInternet
-description: Freeaskinternet 是一个自托管的  应用。
+description: 本地运行的免费私密 AI 搜索聚合与答案生成工具，无需 GPU。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Messense
 website_url: https://github.com/messense/messense
 source_code_url: https://github.com/messense/messense
-description: Messense 是一个自托管的  应用。
+description: Python 与 Rust 开发者 Messense 的个人主页及开源项目入口。
 licenses:
   - MIT
 platforms:

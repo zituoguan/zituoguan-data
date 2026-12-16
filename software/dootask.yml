@@ -1,7 +1,7 @@
 name: Dootask
 website_url: https://github.com/kuaifan/dootask
 source_code_url: https://github.com/kuaifan/dootask
-description: Dootask 是一个自托管的  应用。
+description: 开源在线项目与任务管理工具，提供文档协作、思维导图与流程图。
 licenses:
   - MIT
 platforms:

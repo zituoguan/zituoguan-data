@@ -1,7 +1,7 @@
 name: Iptv Checker
 website_url: https://github.com/zhimin-dev/iptv-checker
 source_code_url: https://github.com/zhimin-dev/iptv-checker
-description: IPTV checker 工具 for Docker && CMD, check your playlist is available。
+description: IPTV 播放列表可用性检测工具，支持 Docker 与命令行。
 licenses:
   - MIT
 platforms:

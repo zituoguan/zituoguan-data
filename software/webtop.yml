@@ -1,7 +1,7 @@
 name: Webtop
 website_url: https://github.com/linuxserver/docker-webtop
 source_code_url: https://github.com/linuxserver/docker-webtop
-description: Webtop 是一个自托管的  应用。
+description: 在浏览器中运行带桌面环境的 Linux 容器镜像。
 licenses:
   - GPL-3.0
 platforms:

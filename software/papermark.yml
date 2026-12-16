@@ -1,7 +1,7 @@
 name: Papermark
 website_url: https://papermark.io
 source_code_url: https://github.com/mfts/papermark
-description: 开源 DocSend 替代品。支持文档分享、访问跟踪、自定义域名和链接到期设置。
+description: 开源 DocSend 替代品，提供带分析统计与自定义域名的安全数据室。
 licenses:
   - AGPL-3.0
 platforms:

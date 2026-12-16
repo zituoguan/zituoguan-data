@@ -1,7 +1,7 @@
 name: Frames
 website_url: https://github.com/eleven-am/frames
 source_code_url: https://github.com/eleven-am/frames
-description: Frames 是一个自托管的  应用。
+description: 基于 React 与 NestJS 构建的现代视频点播服务。
 licenses:
   - MIT
 platforms:

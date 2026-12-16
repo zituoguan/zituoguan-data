@@ -1,7 +1,7 @@
 name: WatchState
 website_url: https://github.com/arabcoders/watchstate
 source_code_url: https://github.com/arabcoders/watchstate
-description: WatchState 是一个自托管的  应用。
+description: 自托管服务，用于同步 Plex、Jellyfin 与 Emby 的播放进度，无需依赖第三方服务。
 licenses:
   - GPL-3.0
 platforms:

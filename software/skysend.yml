@@ -1,7 +1,7 @@
 name: SkySend
 website_url: https://skysend.app
 source_code_url: https://github.com/Skyfay/SkySend
-description: 知识管理和文档协作平台。 文件传输和共享工具。
+description: 极简的端到端加密自托管文件与笔记分享服务，采用零知识架构。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Project N.O.M.A.D.
 website_url: https://github.com/Crosstalk-Solutions/project-nomad
 source_code_url: https://github.com/Crosstalk-Solutions/project-nomad
-description: Project N.O.M.A.D. 是一个自托管的  应用。
+description: 离线优先的知识与教育服务器，内置维基百科、书籍、课程与地图。
 licenses:
   - GPL-3.0
 platforms:

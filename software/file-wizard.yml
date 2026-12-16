@@ -1,7 +1,7 @@
 name: File Wizard
 website_url: https://github.com/LoredCast/filewizard
 source_code_url: https://github.com/LoredCast/filewizard
-description: File Wizard 是一个自托管的  应用。
+description: 集文件转换、OCR、转录与文本转语音于一体的 Web 界面。
 licenses:
   - Apache-2.0
 platforms:

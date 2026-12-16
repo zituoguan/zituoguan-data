@@ -1,7 +1,7 @@
 name: Apktool
 website_url: https://github.com/iBotPeaches/Apktool
 source_code_url: https://github.com/iBotPeaches/Apktool
-description: A 工具 for reverse engineering Android apk 文件。
+description: Android APK 文件逆向工程工具。
 licenses:
   - MIT
 platforms:

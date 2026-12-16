@@ -1,7 +1,7 @@
 name: Docker Wechat
 website_url: https://github.com/RICwang/docker-wechat
 source_code_url: https://github.com/RICwang/docker-wechat
-description: Docker Wechat 是一个自托管的  应用。
+description: 在 Docker 中运行微信，可通过 Web 或 VNC 访问。
 licenses:
   - MIT
 platforms:

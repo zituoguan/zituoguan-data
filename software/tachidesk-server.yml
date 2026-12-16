@@ -1,7 +1,7 @@
 name: Tachidesk Server
 website_url: https://github.com/Suwayomi/Tachidesk-Server
 source_code_url: https://github.com/Suwayomi/Tachidesk-Server
-description: Tachidesk Server 是一个自托管的  应用。
+description: Tachiyomi 的桌面端重写版本。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: MailFlow
 website_url: https://mailflow.sh
 source_code_url: https://github.com/maathimself/mailflow
-description: MailFlow 是一个自托管的  应用。
+description: 自托管的统一 Web 邮箱客户端。
 licenses:
   - GPL-3.0
 platforms:

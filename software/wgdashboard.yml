@@ -1,7 +1,7 @@
 name: WGDashboard
 website_url: https://github.com/WGDashboard/WGDashboard
 source_code_url: https://github.com/WGDashboard/WGDashboard
-description: WGDashboard 是一个自托管的  应用。
+description: 基于 Python 与 Vue.js 的 WireGuard 管理仪表板。
 licenses:
   - GPL-3.0
 platforms:

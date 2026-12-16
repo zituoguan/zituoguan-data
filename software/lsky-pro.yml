@@ -1,7 +1,7 @@
 name: Lsky Pro
 website_url: https://github.com/wisp-x/lsky-pro
 source_code_url: https://github.com/wisp-x/lsky-pro
-description: Lsky Pro 是一个自托管的  应用。
+description: 支持多云存储的在线图片相册与图床系统。
 licenses:
   - MIT
 platforms:

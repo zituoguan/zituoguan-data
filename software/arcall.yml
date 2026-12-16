@@ -1,7 +1,7 @@
 name: Arcall
 website_url: https://github.com/anyRTC-UseCase/ARCall
 source_code_url: https://github.com/anyRTC-UseCase/ARCall
-description: 一对一呼叫、邀请呼叫、音视频通话、多人通话，适合陌生人交友、在线教学、在线医疗、智能终端等场景；更能轻松实现腾讯会议，Zoom会议，钉钉课堂等多人音视频交互类场景。一对一音视频，一对多音视频。
+description: 支持一对一、邀请呼叫、音视频通话与多人通话的实时通信方案。
 licenses:
   - MIT
 platforms:

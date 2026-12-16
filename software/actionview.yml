@@ -1,7 +1,7 @@
 name: Actionview
 website_url: https://github.com/lxerxa/actionview
 source_code_url: https://github.com/lxerxa/actionview
-description: An issue tracking 工具 based on laravel+reactjs for small and medium-sized enterprises, 开源 and free, similar to Jira.
+description: 基于 Laravel 与 React 的中小企业开源问题追踪工具，类似 Jira。
 licenses:
   - MIT
 platforms:

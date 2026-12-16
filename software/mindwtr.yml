@@ -1,7 +1,7 @@
 name: Mindwtr
 website_url: https://mindwtr.app
 source_code_url: https://github.com/dongdongbh/Mindwtr
-description: Mindwtr 是一个自托管的  应用。
+description: 面向桌面与移动端的免费 GTD 待办应用，可离线使用且无需账号。
 licenses:
   - GPL-3.0
 platforms:

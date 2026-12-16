@@ -1,7 +1,7 @@
 name: Web Clipper
 website_url: https://github.com/webclipper/web-clipper
 source_code_url: https://github.com/webclipper/web-clipper
-description: Web Clipper 是一个自托管的  应用。
+description: 支持 Notion、OneNote、Bear、语雀、Joplin 的网页剪藏扩展。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Filegogo
 website_url: https://github.com/a-wing/filegogo
 source_code_url: https://github.com/a-wing/filegogo
-description: Filegogo 是一个自托管的  应用。
+description: 基于 WebRTC P2P 的浏览器文件传输工具。
 licenses:
   - MIT
 platforms:

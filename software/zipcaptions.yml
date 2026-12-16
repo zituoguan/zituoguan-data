@@ -1,7 +1,7 @@
 name: ZipCaptions
 website_url: https://zipcaptions.app
 source_code_url: https://github.com/jptrsn/zip-captions
-description: ZipCaptions 是一个自托管的  应用。
+description: 开源浏览器端隐藏字幕生成器。
 licenses:
   - GPL-3.0
 platforms:

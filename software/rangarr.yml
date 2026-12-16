@@ -1,7 +1,7 @@
 name: Rangarr
 website_url: https://github.com/JudoChinX/rangarr
 source_code_url: https://github.com/JudoChinX/rangarr
-description: Rangarr 是一个自托管的  应用。
+description: 自动错峰执行 Radarr、Sonarr 等实例媒体搜索的工具。
 licenses:
   - GPL-3.0
 platforms:

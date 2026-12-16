@@ -1,7 +1,7 @@
 name: Pawtunes
 website_url: https://github.com/Jackysi/PawTunes
 source_code_url: https://github.com/Jackysi/PawTunes
-description: Pawtunes 是一个自托管的  应用。
+description: 功能丰富的 HTML5 网络电台播放器。
 licenses:
   - MIT
 platforms:

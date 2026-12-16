@@ -1,7 +1,7 @@
 name: BiblioReads
 website_url: https://biblioreads.eu.org
 source_code_url: https://github.com/nesaku/BiblioReads
-description: An Alternative 私有 Goodreads Front-End.
+description: 注重隐私的 Goodreads 替代前端。
 licenses:
   - GPL-3.0
 platforms:

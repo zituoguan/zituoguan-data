@@ -1,7 +1,7 @@
 name: Decypharr
 website_url: https://github.com/sirrobot01/decypharr
 source_code_url: https://github.com/sirrobot01/decypharr
-description: Decypharr 是一个自托管的  应用。
+description: 面向 Debrid 与 Usenet 的媒体下载网关。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Snapp
 website_url: https://github.com/urania-dev/snapp
 source_code_url: https://github.com/urania-dev/snapp
-description: Snapp 是一个自托管的  应用。
+description: 简单易用的 URL 短链接服务。
 licenses:
   - MIT
 platforms:

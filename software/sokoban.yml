@@ -1,7 +1,7 @@
 name: Sokoban
 website_url: https://github.com/ecyrbe/sokoban
 source_code_url: https://github.com/ecyrbe/sokoban
-description: Sokoban 是一个自托管的  应用。
+description: 使用 React 与 TypeScript 实现的推箱子游戏。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Rocket.chat.reactnative
 website_url: https://github.com/RocketChat/Rocket.Chat.ReactNative
 source_code_url: https://github.com/RocketChat/Rocket.Chat.ReactNative
-description: Rocket.chat.reactnative 是一个自托管的  应用。
+description: 高安全性的团队协作移动客户端。
 licenses:
   - MIT
 platforms:

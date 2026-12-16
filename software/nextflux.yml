@@ -1,7 +1,7 @@
 name: Nextflux
 website_url: https://github.com/electh/nextflux
 source_code_url: https://github.com/electh/nextflux
-description: Nextflux 是一个自托管的  应用。
+description: Miniflux 的第三方 Web 前端界面。
 licenses:
   - MIT
 platforms:

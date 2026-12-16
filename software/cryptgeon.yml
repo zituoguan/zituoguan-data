@@ -1,7 +1,7 @@
 name: Cryptgeon
 website_url: https://cryptgeon.org/
 source_code_url: https://github.com/cupcakearmy/cryptgeon
-description: 知识管理和文档协作平台。 地图和地理位置服务平台。
+description: 受 PrivNote 启发的安全笔记与文件分享服务。
 licenses:
   - GPL-3.0
 platforms:

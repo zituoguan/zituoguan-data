@@ -1,7 +1,7 @@
 name: MyBibliotheca
 website_url: https://github.com/pickles4evaaaa/mybibliotheca
 source_code_url: https://github.com/pickles4evaaaa/mybibliotheca
-description: 电子书和阅读管理平台。 物联网设备和智能家居管理平台。
+description: 记录阅读习惯、登记书籍并可视化个人书库的工具。
 licenses:
   - GPL-3.0
 platforms:

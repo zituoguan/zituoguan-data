@@ -1,7 +1,7 @@
 name: Lab Dash
 website_url: https://github.com/AnthonyGress/lab-dash
 source_code_url: https://github.com/AnthonyGress/lab-dash
-description: An 开源 仪表板 designed to 管理 your 服务器/homelab applications and services.
+description: 用于管理服务器与家庭实验室应用服务的开源仪表板。
 licenses:
   - GPL-3.0
 platforms:

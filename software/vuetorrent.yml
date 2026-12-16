@@ -1,7 +1,7 @@
 name: VueTorrent
 website_url: https://vuetorrent.github.io/demo
 source_code_url: https://github.com/VueTorrent/VueTorrent
-description: 轻量级 qBittorrent Web 管理界面，基于 Vue.js。
+description: 使用 Vue.js 打造的 qBittorrent Web 界面。
 licenses:
   - GPL-3.0
 platforms:

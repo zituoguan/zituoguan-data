@@ -1,7 +1,7 @@
 name: Docker 1panel
 website_url: https://github.com/okxlin/docker-1panel
 source_code_url: https://github.com/okxlin/docker-1panel
-description: Docker 1panel 是一个自托管的  应用。
+description: 以 Docker 方式运行的 1Panel 运维面板。
 licenses:
   - MIT
 platforms:

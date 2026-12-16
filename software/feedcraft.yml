@@ -1,7 +1,7 @@
 name: Feedcraft
 website_url: https://github.com/Colin-XKL/FeedCraft
 source_code_url: https://github.com/Colin-XKL/FeedCraft
-description: Feedcraft 是一个自托管的  应用。
+description: 轻量级 RSS 中间件，提供全文提取、翻译与摘要服务。
 licenses:
   - MIT
 platforms:

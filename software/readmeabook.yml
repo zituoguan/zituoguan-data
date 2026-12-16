@@ -1,7 +1,7 @@
 name: ReadMeABook
 website_url: https://github.com/kikootwo/ReadMeABook
 source_code_url: https://github.com/kikootwo/ReadMeABook
-description: ReadMeABook 是一个自托管的  应用。
+description: 功能完整的有声书请求与下载自动化引擎。
 licenses:
   - GPL-3.0
 platforms:

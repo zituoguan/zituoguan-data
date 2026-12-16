@@ -1,7 +1,7 @@
 name: Oshi
 website_url: https://github.com/oshi/oshi
 source_code_url: https://github.com/oshi/oshi
-description: Oshi 是一个自托管的  应用。
+description: 获取原生操作系统与硬件信息的库。
 licenses:
   - MIT
 platforms:

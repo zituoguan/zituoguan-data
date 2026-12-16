@@ -1,7 +1,7 @@
 name: ViniPlay
 website_url: https://github.com/ardoviniandrea/ViniPlay
 source_code_url: https://github.com/ardoviniandrea/ViniPlay
-description: ViniPlay 是一个自托管的  应用。
+description: 自托管 IPTV 与 VOD 流媒体平台，支持 M3U/Xtream 播放列表与 EPG。
 licenses:
   - Apache-2.0
 platforms:

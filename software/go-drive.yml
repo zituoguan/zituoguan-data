@@ -1,7 +1,7 @@
 name: Go Drive
 website_url: https://github.com/devld/go-drive
 source_code_url: https://github.com/devld/go-drive
-description: Go Drive 是一个自托管的  应用。
+description: 支持本地、FTP/SFTP、S3、OneDrive、WebDAV 与 Google Drive 的网盘映射 Web 应用。
 licenses:
   - MIT
 platforms:

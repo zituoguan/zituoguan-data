@@ -1,7 +1,7 @@
 name: Bypy
 website_url: https://github.com/houtianze/bypy
 source_code_url: https://github.com/houtianze/bypy
-description: Python 客户端 for Baidu Yun (Personal 云 存储) 百度云/百度网盘Python客户端。
+description: 百度网盘的 Python 客户端。
 licenses:
   - MIT
 platforms:

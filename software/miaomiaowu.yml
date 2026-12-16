@@ -1,7 +1,7 @@
 name: Miaomiaowu
 website_url: https://github.com/iluobei/miaomiaowu
 source_code_url: https://github.com/iluobei/miaomiaowu
-description: Miaomiaowu 是一个自托管的  应用。
+description: Clash 配置订阅管理工具，支持节点管理、订阅生成与外部订阅导入。
 licenses:
   - MIT
 platforms:

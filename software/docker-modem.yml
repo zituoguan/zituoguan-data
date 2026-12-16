@@ -1,7 +1,7 @@
 name: Docker Modem
 website_url: https://github.com/apocas/docker-modem
 source_code_url: https://github.com/apocas/docker-modem
-description: Docker Modem 是一个自托管的  应用。
+description: Docker Remote API 的网络协议驱动。
 licenses:
   - MIT
 platforms:

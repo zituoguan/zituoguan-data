@@ -1,7 +1,7 @@
 name: FolderHost
 website_url: https://folderhost.org
 source_code_url: https://github.com/MertJSX/folderhost
-description: FolderHost 是一个自托管的  应用。
+description: 单可执行文件的私有云，支持文件分享、代码协作与用户管理。
 licenses:
   - GPL-3.0
 platforms:

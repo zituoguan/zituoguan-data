@@ -1,7 +1,7 @@
 name: Homechart
 website_url: https://github.com/candiddev/homechart
 source_code_url: https://github.com/candiddev/homechart
-description: Homechart 是一个自托管的  应用。
+description: 家庭事务与生活管理中枢。
 licenses:
   - MIT
 platforms:

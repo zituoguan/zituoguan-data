@@ -1,7 +1,7 @@
 name: Extensions
 website_url: https://github.com/FreshRSS/Extensions
 source_code_url: https://github.com/FreshRSS/Extensions
-description: Extensions 是一个自托管的  应用。
+description: FreshRSS 官方扩展集合仓库。
 licenses:
   - MIT
 platforms:

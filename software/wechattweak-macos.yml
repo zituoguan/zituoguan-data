@@ -1,7 +1,7 @@
 name: Wechattweak Macos
 website_url: https://github.com/Sunnyyoung/WeChatTweak-macOS
 source_code_url: https://github.com/Sunnyyoung/WeChatTweak-macOS
-description: Wechattweak Macos 是一个自托管的  应用。
+description: 用于调整微信 macOS 客户端的命令行工具，支持防撤回与多开。
 licenses:
   - MIT
 platforms:

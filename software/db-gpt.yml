@@ -1,7 +1,7 @@
 name: Db Gpt
 website_url: https://github.com/eosphoros-ai/DB-GPT
 source_code_url: https://github.com/eosphoros-ai/DB-GPT
-description: 开源 agentic AI 数据 assistant for the next generation of AI + 数据 products.
+description: 面向受控数据智能体的开源产品。
 licenses:
   - MIT
 platforms:

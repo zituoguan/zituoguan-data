@@ -1,7 +1,7 @@
 name: Pansou
 website_url: https://github.com/fish2018/pansou
 source_code_url: https://github.com/fish2018/pansou
-description: Pansou 是一个自托管的  应用。
+description: 高性能网盘资源搜索 API 服务，支持 Telegram 频道与插件搜索。
 licenses:
   - MIT
 platforms:

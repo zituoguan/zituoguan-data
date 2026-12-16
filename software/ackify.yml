@@ -1,7 +1,7 @@
 name: Ackify
 website_url: https://ackify.eu
 source_code_url: https://github.com/kOlapsis/ackify
-description: 🔏 Proof of Read. 合规 made 简单.
+description: 面向合规审计的「已读确认」签署与记录服务。
 licenses:
   - GPL-3.0
 platforms:

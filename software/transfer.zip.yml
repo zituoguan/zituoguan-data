@@ -1,7 +1,7 @@
 name: Transfer.zip
 website_url: https://transfer.zip
 source_code_url: https://github.com/robinkarlberg/transfer.zip-web
-description: Transfer.zip 是一个自托管的  应用。
+description: 注重可靠性、安全性与易用性的自托管文件分享方案。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Iperf
 website_url: https://github.com/esnet/iperf
 source_code_url: https://github.com/esnet/iperf
-description: Iperf 是一个自托管的  应用。
+description: iperf3 的 TCP、UDP 与 SCTP 网络带宽测量工具。
 licenses:
   - MIT
 platforms:

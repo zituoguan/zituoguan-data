@@ -1,7 +1,7 @@
 name: Deeptutor
 website_url: https://github.com/HKUDS/DeepTutor
 source_code_url: https://github.com/HKUDS/DeepTutor
-description: Deeptutor 是一个自托管的  应用。
+description: 开源个性化终身学习辅导平台。
 licenses:
   - MIT
 platforms:

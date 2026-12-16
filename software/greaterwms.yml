@@ -1,7 +1,7 @@
 name: Greaterwms
 website_url: https://github.com/GreaterWMS/GreaterWMS
 source_code_url: https://github.com/GreaterWMS/GreaterWMS
-description: Greaterwms 是一个自托管的  应用。
+description: 开源仓储与供应链库存管理系统。
 licenses:
   - MIT
 platforms:

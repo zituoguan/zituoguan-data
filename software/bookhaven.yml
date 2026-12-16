@@ -1,7 +1,7 @@
 name: BookHaven
 website_url: https://github.com/HrBingR/BookHaven
 source_code_url: https://github.com/HrBingR/BookHaven
-description: RSS 订阅和新闻阅读器。 电子书和阅读管理平台。
+description: 基于浏览器的 EPUB 电子书阅读器。
 licenses:
   - Apache-2.0
 platforms:

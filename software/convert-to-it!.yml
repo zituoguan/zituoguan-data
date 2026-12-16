@@ -1,7 +1,7 @@
 name: Convert to it!
 website_url: https://github.com/p2r3/convert
 source_code_url: https://github.com/p2r3/convert
-description: Truly universal online 文件 converter。
+description: 通用在线文件转换工具。
 licenses:
   - GPL-3.0
 platforms:

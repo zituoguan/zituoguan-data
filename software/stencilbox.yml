@@ -1,7 +1,7 @@
 name: StencilBox
 website_url: https://jamesread.github.io/StencilBox/
 source_code_url: https://github.com/jamesread/StencilBox
-description: StencilBox 是一个自托管的  应用。
+description: 使用简洁模板构建数据驱动静态站点的工具。
 licenses:
   - GPL-3.0
 platforms:

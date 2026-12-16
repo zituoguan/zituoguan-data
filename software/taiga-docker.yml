@@ -1,7 +1,7 @@
 name: Taiga Docker
 website_url: https://github.com/taigaio/taiga-docker
 source_code_url: https://github.com/taigaio/taiga-docker
-description: Taiga Docker 是一个自托管的  应用。
+description: Taiga 项目管理平台的 Docker 部署配置。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: nodecast-tv
 website_url: https://github.com/technomancer702/nodecast-tv
 source_code_url: https://github.com/technomancer702/nodecast-tv
-description: nodecast-tv 是一个自托管的  应用。
+description: 在浏览器中通过 Xtream Codes 或 M3U 源观看直播电视、电影和剧集的应用。
 licenses:
   - GPL-3.0
 platforms:

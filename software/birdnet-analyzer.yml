@@ -1,7 +1,7 @@
 name: BirdNET-Analyzer
 website_url: https://birdnet-team.github.io/BirdNET-Analyzer/
 source_code_url: https://github.com/birdnet-team/BirdNET-Analyzer
-description: BirdNET analyzer for scientific 音频 数据 processing.
+description: 用于科学音频数据处理的 BirdNET 分析器。
 licenses:
   - GPL-3.0
 platforms:

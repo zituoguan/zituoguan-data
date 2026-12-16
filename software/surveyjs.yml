@@ -1,7 +1,7 @@
 name: SurveyJS
 website_url: https://surveyjs.io/form-library
 source_code_url: https://github.com/surveyjs/survey-library
-description: SurveyJS 是一个自托管的  应用。
+description: 开源 JavaScript 表单库，支持 React、Angular、Vue 等框架。
 licenses:
   - GPL-3.0
 platforms:

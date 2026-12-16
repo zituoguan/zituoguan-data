@@ -1,7 +1,7 @@
 name: FTPGrab
 website_url: https://crazymax.dev/ftpgrab/
 source_code_url: https://github.com/crazy-max/ftpgrab
-description: FTPGrab 是一个自托管的  应用。
+description: 定时从远程 FTP 或 SFTP 服务器抓取文件的工具。
 licenses:
   - GPL-3.0
 platforms:

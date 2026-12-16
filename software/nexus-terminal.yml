@@ -1,7 +1,7 @@
 name: Nexus Terminal
 website_url: https://github.com/Heavrnl/nexus-terminal
 source_code_url: https://github.com/Heavrnl/nexus-terminal
-description: Nexus Terminal 是一个自托管的  应用。
+description: 现代化的 Web SSH、RDP、VNC 客户端，支持 2FA 与操作审计。
 licenses:
   - MIT
 platforms:

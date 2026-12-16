@@ -1,7 +1,7 @@
 name: Gohttpserver
 website_url: https://github.com/codeskyblue/gohttpserver
 source_code_url: https://github.com/codeskyblue/gohttpserver
-description: Gohttpserver 是一个自托管的  应用。
+description: 使用 Go 与 Vue 编写的 HTTP 静态文件服务器。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Glimpse
 website_url: https://github.com/jeremehancock/Glimpse
 source_code_url: https://github.com/jeremehancock/Glimpse
-description: Glimpse 是一个自托管的  应用。
+description: Plex 媒体查看器。
 licenses:
   - MIT
 platforms:

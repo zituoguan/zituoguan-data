@@ -1,7 +1,7 @@
 name: Markdownxiaoshujiang
 website_url: https://github.com/suziwen/markdownxiaoshujiang
 source_code_url: https://github.com/suziwen/markdownxiaoshujiang
-description: Markdownxiaoshujiang 是一个自托管的  应用。
+description: 本地优先、支持选择性同步的全平台知识管理与笔记软件。
 licenses:
   - MIT
 platforms:

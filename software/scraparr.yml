@@ -1,7 +1,7 @@
 name: Scraparr
 website_url: https://github.com/thecfu/scraparr
 source_code_url: https://github.com/thecfu/scraparr
-description: Scraparr 是一个自托管的  应用。
+description: 为 *arr 套件各组件提供 Prometheus 指标的导出器。
 licenses:
   - GPL-3.0
 platforms:

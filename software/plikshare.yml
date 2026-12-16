@@ -1,7 +1,7 @@
 name: PlikShare
 website_url: https://plikshare.com
 source_code_url: https://github.com/damian-krychowski/plikshare
-description: PlikShare 是一个自托管的  应用。
+description: 自托管文件分享平台，支持无限用户、本地磁盘或 S3 存储与外部协作。
 licenses:
   - GPL-3.0
 platforms:

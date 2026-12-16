@@ -1,7 +1,7 @@
 name: SerpBear
 website_url: https://docs.serpbear.com/
 source_code_url: https://github.com/towfiqi/serpbear
-description: SerpBear 是一个自托管的  应用。
+description: 搜索引擎关键词排名追踪工具。
 licenses:
   - GPL-3.0
 platforms:

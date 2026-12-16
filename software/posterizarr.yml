@@ -1,7 +1,7 @@
 name: Posterizarr
 website_url: https://github.com/fscorrupt/posterizarr
 source_code_url: https://github.com/fscorrupt/posterizarr
-description: Posterizarr 是一个自托管的  应用。
+description: 为 Plex、Jellyfin、Emby 自动生成海报与动态覆盖图的工具。
 licenses:
   - GPL-3.0
 platforms:

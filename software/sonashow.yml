@@ -1,7 +1,7 @@
 name: SonaShow
 website_url: https://github.com/TheWicklowWolf/SonaShow
 source_code_url: https://github.com/TheWicklowWolf/SonaShow
-description: SonaShow 是一个自托管的  应用。
+description: 基于已选 Sonarr 剧集并通过 TMDB 提供推荐的剧集发现工具。
 licenses:
   - GPL-3.0
 platforms:

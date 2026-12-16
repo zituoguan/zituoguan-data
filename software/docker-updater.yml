@@ -1,7 +1,7 @@
 name: Docker Updater
 website_url: https://github.com/liquidguru/docker-updater
 source_code_url: https://github.com/liquidguru/docker-updater
-description: Docker Updater 是一个自托管的  应用。
+description: 手动确认更新的自托管 Docker 容器更新管理器。
 licenses:
   - MIT
 platforms:

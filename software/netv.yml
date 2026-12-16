@@ -1,7 +1,7 @@
 name: Netv
 website_url: https://github.com/jvdillon/netv
 source_code_url: https://github.com/jvdillon/netv
-description: Netv 是一个自托管的  应用。
+description: 极简自托管 IPTV Web 界面，支持 GPU 转码、EPG、VOD、Chromecast 与 AI 超分。
 licenses:
   - MIT
 platforms:

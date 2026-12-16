@@ -1,7 +1,7 @@
 name: Music Tag Web
 website_url: https://github.com/xhongc/music-tag-web
 source_code_url: https://github.com/xhongc/music-tag-web
-description: Music Tag Web 是一个自托管的  应用。
+description: 在线编辑音乐文件标签并刮削音乐元数据的工具。
 licenses:
   - MIT
 platforms:

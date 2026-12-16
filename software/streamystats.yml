@@ -1,7 +1,7 @@
 name: Streamystats
 website_url: https://github.com/fredrikburmester/streamystats
 source_code_url: https://github.com/fredrikburmester/streamystats
-description: Streamystats 是一个自托管的  应用。
+description: 为 Jellyfin 提供播放统计与数据可视化的分析服务。
 licenses:
   - GPL-3.0
 platforms:

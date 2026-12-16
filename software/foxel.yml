@@ -1,7 +1,7 @@
 name: Foxel
 website_url: https://github.com/DrizzleTime/Foxel
 source_code_url: https://github.com/DrizzleTime/Foxel
-description: Foxel 是一个自托管的  应用。
+description: 面向个人与团队的高扩展性私有云存储，支持 AI 语义搜索。
 licenses:
   - MIT
 platforms:

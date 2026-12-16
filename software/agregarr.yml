@@ -1,7 +1,7 @@
 name: Agregarr
 website_url: https://github.com/agregarr/agregarr
 source_code_url: https://github.com/agregarr/agregarr
-description: Agregarr is a Plex Collections 管理器 that keeps your Home and Recommended fresh by frequently updating it with collections from various sources。
+description: Plex 合集管理器，定期用各类来源的合集更新首页与推荐内容。
 licenses:
   - GPL-3.0
 platforms:

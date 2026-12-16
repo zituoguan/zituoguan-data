@@ -1,7 +1,7 @@
 name: Tradingagents Cn
 website_url: https://github.com/hsliuping/TradingAgents-CN
 source_code_url: https://github.com/hsliuping/TradingAgents-CN
-description: Tradingagents Cn 是一个自托管的  应用。
+description: 基于多智能体大模型的中文金融交易框架。
 licenses:
   - MIT
 platforms:

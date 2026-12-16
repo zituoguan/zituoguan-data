@@ -1,7 +1,7 @@
 name: Astro
 website_url: https://github.com/igorsheg/astro
 source_code_url: https://github.com/igorsheg/astro
-description: An open, extensible, 仪表板 for all of your homelab services.
+description: 面向所有家庭实验室服务的开放可扩展仪表板。
 licenses:
   - MIT
 platforms:

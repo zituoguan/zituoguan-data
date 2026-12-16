@@ -1,7 +1,7 @@
 name: Xnote
 website_url: https://github.com/xupingmao/xnote
 source_code_url: https://github.com/xupingmao/xnote
-description: Xnote 是一个自托管的  应用。
+description: 个人知识库与工具箱。
 licenses:
   - MIT
 platforms:

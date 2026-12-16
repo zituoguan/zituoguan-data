@@ -1,7 +1,7 @@
 name: Sun Panel
 website_url: https://github.com/hslr-s/sun-panel
 source_code_url: https://github.com/hslr-s/sun-panel
-description: Sun Panel 是一个自托管的  应用。
+description: 服务器与 NAS 导航面板，也可作为浏览器主页。
 licenses:
   - MIT
 platforms:

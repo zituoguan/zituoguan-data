@@ -1,7 +1,7 @@
 name: Web Llm Chat
 website_url: https://github.com/mlc-ai/web-llm-chat
 source_code_url: https://github.com/mlc-ai/web-llm-chat
-description: Web Llm Chat 是一个自托管的  应用。
+description: 在浏览器本地运行大模型并与之对话的隐私友好聊天应用。
 licenses:
   - MIT
 platforms:

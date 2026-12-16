@@ -1,7 +1,7 @@
 name: Mcphub
 website_url: https://github.com/samanhappy/mcphub
 source_code_url: https://github.com/samanhappy/mcphub
-description: Mcphub 是一个自托管的  应用。
+description: 自托管 MCP 网关与控制平面，用于连接、控制和操作 MCP 服务器。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Sonobarr
 website_url: https://github.com/Dodelidoo-Labs/sonobarr
 source_code_url: https://github.com/Dodelidoo-Labs/sonobarr
-description: Sonobarr 是一个自托管的  应用。
+description: 集成 Lidarr 并利用 Last.fm 提供音乐推荐与发现的工具。
 licenses:
   - GPL-3.0
 platforms:

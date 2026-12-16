@@ -1,7 +1,7 @@
 name: Fake115
 website_url: https://github.com/kkHAIKE/fake115
 source_code_url: https://github.com/kkHAIKE/fake115
-description: Fake115 是一个自托管的  应用。
+description: 伪装 115 浏览器的工具。
 licenses:
   - MIT
 platforms:

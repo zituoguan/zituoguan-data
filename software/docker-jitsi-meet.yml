@@ -1,7 +1,7 @@
 name: Docker Jitsi Meet
 website_url: https://github.com/jitsi/docker-jitsi-meet
 source_code_url: https://github.com/jitsi/docker-jitsi-meet
-description: Docker Jitsi Meet 是一个自托管的  应用。
+description: 在 Docker 中部署 Jitsi Meet 视频会议。
 licenses:
   - MIT
 platforms:

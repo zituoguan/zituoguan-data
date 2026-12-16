@@ -1,7 +1,7 @@
 name: TVHeadend
 website_url: https://tvheadend.org
 source_code_url: https://github.com/tvheadend/tvheadend
-description: TVHeadend 是一个自托管的  应用。
+description: Linux 上领先的电视流媒体服务器，支持 ATSC、DVB、IPTV、SAT>IP 等输入源。
 licenses:
   - GPL-3.0
 platforms:

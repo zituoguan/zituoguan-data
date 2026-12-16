@@ -1,7 +1,7 @@
 name: Chatgpt Next Web
 website_url: https://github.com/ChatGPTNextWeb/ChatGPT-Next-Web
 source_code_url: https://github.com/ChatGPTNextWeb/ChatGPT-Next-Web
-description: Chatgpt Next Web 是一个自托管的  应用。
+description: 零配置的 AI 聊天助手，支持 GPT、Claude、Gemini、DeepSeek 等百余种模型。
 licenses:
   - MIT
 platforms:

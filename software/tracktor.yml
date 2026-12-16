@@ -1,7 +1,7 @@
 name: Tracktor
 website_url: https://tracktor.bytedge.in
 source_code_url: https://github.com/javedh-dev/tracktor
-description: Tracktor 是一个自托管的  应用。
+description: 车辆追踪管理系统。
 licenses:
   - GPL-3.0
 platforms:

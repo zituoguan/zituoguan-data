@@ -1,7 +1,7 @@
 name: Go Proxy Bingai
 website_url: https://github.com/adams549659584/go-proxy-bingai
 source_code_url: https://github.com/adams549659584/go-proxy-bingai
-description: Go Proxy Bingai 是一个自托管的  应用。
+description: 用 Vue3 与 Go 搭建的微软 New Bing 演示站点，支持 ChatGPT 提示词。
 licenses:
   - MIT
 platforms:

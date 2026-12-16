@@ -1,7 +1,7 @@
 name: Mediatracker
 website_url: https://github.com/bonukai/MediaTracker
 source_code_url: https://github.com/bonukai/MediaTracker
-description: Mediatracker 是一个自托管的  应用。
+description: 自托管的电影、剧集、游戏、书籍与有声书媒体记录工具。
 licenses:
   - MIT
 platforms:

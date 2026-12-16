@@ -1,7 +1,7 @@
 name: Storybook
 website_url: https://storybook.js.org
 source_code_url: https://github.com/storybookjs/storybook
-description: Storybook 是一个自托管的  应用。
+description: 用于独立构建、文档化和测试 UI 组件的工具。
 licenses:
   - GPL-3.0
 platforms:

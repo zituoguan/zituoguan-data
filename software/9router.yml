@@ -1,7 +1,7 @@
 name: 9router
 website_url: https://github.com/decolua/9router
 source_code_url: https://github.com/decolua/9router
-description: Unlimited FREE AI coding. 连接 Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% 令牌, never hit limits.
+description: 连接多种 AI 编程工具的 AI 网关，支持 40 多个模型提供商。
 licenses:
   - MIT
 platforms:

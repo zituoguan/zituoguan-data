@@ -1,7 +1,7 @@
 name: Davical Docker
 website_url: https://github.com/fintechstudios/davical-docker
 source_code_url: https://github.com/fintechstudios/davical-docker
-description: Standalone DAViCal Docker 图片 (based on official PHP 图片)。
+description: 独立的 DAViCal Docker 镜像，支持 CalDAV 与 iCal。
 licenses:
   - MIT
 platforms:

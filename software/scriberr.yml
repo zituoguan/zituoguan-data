@@ -1,7 +1,7 @@
 name: Scriberr
 website_url: https://scriberr.app
 source_code_url: https://github.com/rishikanthc/Scriberr
-description: Scriberr 是一个自托管的  应用。
+description: 自托管的 AI 音频转录工具。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Libva
 website_url: https://github.com/intel/libva
 source_code_url: https://github.com/intel/libva
-description: Libva is an implementation for VA-API (视频 Acceleration API)。
+description: VA-API 视频硬件加速接口的实现库。
 licenses:
   - MIT
 platforms:

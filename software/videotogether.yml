@@ -1,7 +1,7 @@
 name: Videotogether
 website_url: https://github.com/VideoTogether/VideoTogether
 source_code_url: https://github.com/VideoTogether/VideoTogether
-description: Videotogether 是一个自托管的  应用。
+description: 在所有视频平台上同步播放进度的浏览器扩展。
 licenses:
   - MIT
 platforms:

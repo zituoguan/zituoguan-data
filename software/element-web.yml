@@ -1,7 +1,7 @@
 name: Element Web
 website_url: https://github.com/vector-im/element-web
 source_code_url: https://github.com/vector-im/element-web
-description: Element Web 是一个自托管的  应用。
+description: Matrix 协议的光滑 Web 协作客户端。
 licenses:
   - MIT
 platforms:

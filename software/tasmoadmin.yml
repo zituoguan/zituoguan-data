@@ -1,7 +1,7 @@
 name: TasmoAdmin
 website_url: https://github.com/TasmoAdmin/TasmoAdmin
 source_code_url: https://github.com/TasmoAdmin/TasmoAdmin
-description: TasmoAdmin 是一个自托管的  应用。
+description: 管理刷有 Tasmota 固件的智能设备的 Web 平台。
 licenses:
   - GPL-3.0
 platforms:

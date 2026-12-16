@@ -1,7 +1,7 @@
 name: Invoicerr
 website_url: https://docs.invoicerr.app/
 source_code_url: https://github.com/invoicerr-app/invoicerr
-description: Invoicerr 是一个自托管的  应用。
+description: 面向自由职业者的开票应用，支持报价、发票、收款追踪与安全电子签名。
 licenses:
   - GPL-3.0
 platforms:

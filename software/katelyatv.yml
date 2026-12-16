@@ -1,7 +1,7 @@
 name: Katelyatv
 website_url: https://github.com/katelya77/KatelyaTV
 source_code_url: https://github.com/katelya77/KatelyaTV
-description: 一个基于MoonTV(LunaTV)二次开发的项目。新项目：https://GitHub.com/Decohererk/DecoTV。
+description: 基于 MoonTV（LunaTV）二次开发的影视聚合播放平台。
 licenses:
   - MIT
 platforms:

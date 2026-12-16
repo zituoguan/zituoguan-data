@@ -1,7 +1,7 @@
 name: Music
 website_url: https://github.com/Sherlockouo/music
 source_code_url: https://github.com/Sherlockouo/music
-description: Music 是一个自托管的  应用。
+description: 基于 YesPlayMusic 分叉的第三方网易云音乐播放器，支持 Windows、macOS 与 Linux。
 licenses:
   - MIT
 platforms:

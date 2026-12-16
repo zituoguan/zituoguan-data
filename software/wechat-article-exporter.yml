@@ -1,7 +1,7 @@
 name: Wechat Article Exporter
 website_url: https://github.com/wechat-article/wechat-article-exporter
 source_code_url: https://github.com/wechat-article/wechat-article-exporter
-description: Wechat Article Exporter 是一个自托管的  应用。
+description: 在线批量下载微信公众号文章并导出阅读量与评论数据的工具。
 licenses:
   - MIT
 platforms:

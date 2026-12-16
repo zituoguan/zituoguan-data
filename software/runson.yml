@@ -1,7 +1,7 @@
 name: RunsOn
 website_url: https://runs-on.com
 source_code_url: https://github.com/runs-on/runs-on
-description: RunsOn 是一个自托管的  应用。
+description: 为 AWS 简化的自托管 GitHub Actions 运行器方案。
 licenses:
   - GPL-3.0
 platforms:

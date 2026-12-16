@@ -1,7 +1,7 @@
 name: Paint Board
 website_url: https://github.com/LHRUN/paint-board
 source_code_url: https://github.com/LHRUN/paint-board
-description: Paint Board 是一个自托管的  应用。
+description: 支持多种创意画笔的多端在线绘图板。
 licenses:
   - MIT
 platforms:

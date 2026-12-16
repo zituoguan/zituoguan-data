@@ -1,7 +1,7 @@
 name: Operately
 website_url: https://operately.com
 source_code_url: https://github.com/operately/operately
-description: Operately 是一个自托管的  应用。
+description: 将目标、项目与 KPI 汇聚一体的开源公司运营系统。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Panindex
 website_url: https://github.com/libsgh/PanIndex
 source_code_url: https://github.com/libsgh/PanIndex
-description: Panindex 是一个自托管的  应用。
+description: 网盘目录索引与列表服务。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Md
 website_url: https://github.com/doocs/md
 source_code_url: https://github.com/doocs/md
-description: Md 是一个自托管的  应用。
+description: 简洁的微信 Markdown 编辑器，支持自定义主题、内容管理与多图床。
 licenses:
   - MIT
 platforms:

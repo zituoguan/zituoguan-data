@@ -1,7 +1,7 @@
 name: ExcaliDash
 website_url: https://github.com/ZimengXiong/ExcaliDash
 source_code_url: https://github.com/ZimengXiong/ExcaliDash
-description: ExcaliDash 是一个自托管的  应用。
+description: 带集合管理、实时协作与 OIDC 登录的自托管 Excalidraw 工作空间。
 licenses:
   - GPL-3.0
 platforms:

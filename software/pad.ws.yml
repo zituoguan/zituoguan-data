@@ -1,7 +1,7 @@
 name: pad.ws
 website_url: https://github.com/coderamp-labs/pad.ws
 source_code_url: https://github.com/coderamp-labs/pad.ws
-description: pad.ws 是一个自托管的  应用。
+description: 集白板与 IDE 于一体的在线绘图和编程环境，直接在浏览器中运行。
 licenses:
   - MIT
 platforms:

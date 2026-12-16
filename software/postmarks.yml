@@ -1,7 +1,7 @@
 name: Postmarks
 website_url: https://postmarks.glitch.me
 source_code_url: https://github.com/ckolderup/postmarks
-description: 书签收藏和链接管理工具。 电子书和阅读管理平台。
+description: 运行在联邦宇宙上的单用户书签网站。
 licenses:
   - GPL-3.0
 platforms:

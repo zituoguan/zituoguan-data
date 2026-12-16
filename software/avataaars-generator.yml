@@ -1,7 +1,7 @@
 name: Avataaars Generator
 website_url: https://github.com/fangpenlin/avataaars-generator
 source_code_url: https://github.com/fangpenlin/avataaars-generator
-description: 简单 generator React app for avataaars。
+description: 生成 Avataaars 头像的简易 React 应用。
 licenses:
   - MIT
 platforms:

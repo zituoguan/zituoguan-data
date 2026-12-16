@@ -1,7 +1,7 @@
 name: Rediary
 website_url: https://github.com/aceberg/rediary
 source_code_url: https://github.com/aceberg/rediary
-description: Rediary 是一个自托管的  应用。
+description: 情绪记录日记应用。
 licenses:
   - MIT
 platforms:

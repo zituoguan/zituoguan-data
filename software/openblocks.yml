@@ -1,7 +1,7 @@
 name: Openblocks
 website_url: https://github.com/openblocks-dev/openblocks
 source_code_url: https://github.com/openblocks-dev/openblocks
-description: Openblocks 是一个自托管的  应用。
+description: 开源的低代码内部工具开发平台，可作 Retool 替代品。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Markor
 website_url: https://github.com/gsantner/markor
 source_code_url: https://github.com/gsantner/markor
-description: Markor 是一个自托管的  应用。
+description: Android 端 Markdown 文本编辑器，支持笔记、待办与文件管理。
 licenses:
   - MIT
 platforms:

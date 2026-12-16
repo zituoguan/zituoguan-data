@@ -1,7 +1,7 @@
 name: BBYEN
 website_url: https://github.com/MarcelRobitaille/bbyen
 source_code_url: https://github.com/MarcelRobitaille/bbyen
-description: Bring Back YouTube Email Notifications! YouTube 上传 email 通知 replacement。
+description: 用邮件通知替代 YouTube 上传提醒的工具。
 licenses:
   - MIT
 platforms:

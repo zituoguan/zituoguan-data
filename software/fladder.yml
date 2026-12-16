@@ -1,7 +1,7 @@
 name: Fladder
 website_url: https://donutware.github.io/Fladder/
 source_code_url: https://github.com/DonutWare/Fladder
-description: Fladder 是一个自托管的  应用。
+description: 基于 Flutter 的跨平台 Jellyfin 客户端。
 licenses:
   - GPL-3.0
 platforms:

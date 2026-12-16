@@ -1,7 +1,7 @@
 name: Rocker Versioned2
 website_url: https://github.com/rocker-org/rocker-versioned2
 source_code_url: https://github.com/rocker-org/rocker-versioned2
-description: Rocker Versioned2 是一个自托管的  应用。
+description: 在 Docker 中运行当前及历史版本 R 的镜像。
 licenses:
   - MIT
 platforms:

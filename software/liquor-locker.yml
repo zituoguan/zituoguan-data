@@ -1,7 +1,7 @@
 name: Liquor Locker
 website_url: https://github.com/nguyenjessev/liquor-locker
 source_code_url: https://github.com/nguyenjessev/liquor-locker
-description: A home bar 管理 app to track your bottles and ingredients, with 支持 for AI-powered cocktail recommendations。
+description: 家庭吧台管理应用，记录酒瓶与配料并支持 AI 调酒推荐。
 licenses:
   - Apache-2.0
 platforms:

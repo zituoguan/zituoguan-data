@@ -1,7 +1,7 @@
 name: Minne
 website_url: https://github.com/perstarkse/minne
 source_code_url: https://github.com/perstarkse/minne
-description: 知识管理和文档协作平台。 电子书和阅读管理平台。
+description: 稍后读与个人知识管理工具。
 licenses:
   - GPL-3.0
 platforms:

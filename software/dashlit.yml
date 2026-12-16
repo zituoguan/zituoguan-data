@@ -1,7 +1,7 @@
 name: DashLit
 website_url: https://dashlit.cwec.dev/
 source_code_url: https://github.com/codewec/dashlit
-description: DashLit is 自托管 startpage for your 服务器.
+description: 快速现代的自托管链接、工具与服务状态主页。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Yulegeyu
 website_url: https://github.com/liyupi/yulegeyu
 source_code_url: https://github.com/liyupi/yulegeyu
-description: Yulegeyu 是一个自托管的  应用。
+description: 基于 Vue 3 的纯前端三消网页小游戏。
 licenses:
   - MIT
 platforms:

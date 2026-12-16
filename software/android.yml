@@ -1,7 +1,7 @@
 name: Android
 website_url: https://github.com/gotify/android
 source_code_url: https://github.com/gotify/android
-description: An app for creating push notifications for new messages posted to gotify/服务器.
+description: 为 Gotify 服务器推送消息提供接收的 Android 客户端。
 licenses:
   - MIT
 platforms:

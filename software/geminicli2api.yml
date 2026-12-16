@@ -1,7 +1,7 @@
 name: Geminicli2api
 website_url: https://github.com/gzzhongqi/geminicli2api
 source_code_url: https://github.com/gzzhongqi/geminicli2api
-description: Geminicli2api 是一个自托管的  应用。
+description: 将 Gemini CLI 转换为 OpenAI 兼容与 Gemini 原生 API 的代理服务。
 licenses:
   - MIT
 platforms:

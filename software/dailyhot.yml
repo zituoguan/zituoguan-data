@@ -1,7 +1,7 @@
 name: Dailyhot
 website_url: https://github.com/imsyy/DailyHot
 source_code_url: https://github.com/imsyy/DailyHot
-description: DailyHot 今日热榜前端页面 | API：https://GitHub.com/imsyy/DailyHotApi。
+description: 今日热榜聚合前端页面。
 licenses:
   - MIT
 platforms:

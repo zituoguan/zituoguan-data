@@ -1,7 +1,7 @@
 name: Easyimages2.0
 website_url: https://github.com/icret/EasyImages2.0
 source_code_url: https://github.com/icret/EasyImages2.0
-description: Easyimages2.0 是一个自托管的  应用。
+description: 无需数据库的简单图床系统。
 licenses:
   - MIT
 platforms:

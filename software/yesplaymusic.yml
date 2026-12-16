@@ -1,7 +1,7 @@
 name: Yesplaymusic
 website_url: https://github.com/qier222/YesPlayMusic
 source_code_url: https://github.com/qier222/YesPlayMusic
-description: Yesplaymusic 是一个自托管的  应用。
+description: 开源跨平台桌面音乐播放器，支持插件。
 licenses:
   - MIT
 platforms:

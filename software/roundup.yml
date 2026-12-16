@@ -1,7 +1,7 @@
 name: Roundup
 website_url: https://www.roundup-tracker.org/
 source_code_url: https://github.com/roundup-tracker/roundup
-description: Roundup 是一个自托管的  应用。
+description: Roundup 问题追踪系统的镜像仓库。
 licenses:
   - GPL-3.0
 platforms:

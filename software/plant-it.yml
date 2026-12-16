@@ -1,7 +1,7 @@
 name: Plant It
 website_url: https://github.com/MDeLuise/plant-it
 source_code_url: https://github.com/MDeLuise/plant-it
-description: Plant It 是一个自托管的  应用。
+description: 开源的 Android 园艺伴侣应用。
 licenses:
   - MIT
 platforms:

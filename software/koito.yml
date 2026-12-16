@@ -1,7 +1,7 @@
 name: Koito
 website_url: https://koito.io
 source_code_url: https://github.com/gabehf/Koito
-description: Koito is a 现代化, themeable scrobbler that you can use with any program that scrobbles to a custom ListenBrainz URL。
+description: 现代且可换主题的唱片记录服务，支持任意可自定义 ListenBrainz 地址的播放器。
 licenses:
   - GPL-3.0
 platforms:

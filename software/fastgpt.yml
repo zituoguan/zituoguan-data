@@ -1,7 +1,7 @@
 name: Fastgpt
 website_url: https://github.com/labring/FastGPT
 source_code_url: https://github.com/labring/FastGPT
-description: Fastgpt 是一个自托管的  应用。
+description: 基于大模型的知识库与智能体构建平台。
 licenses:
   - MIT
 platforms:

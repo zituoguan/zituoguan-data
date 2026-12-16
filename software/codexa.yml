@@ -1,7 +1,7 @@
 name: Codexa
 website_url: https://github.com/thehijacker/codexa
 source_code_url: https://github.com/thehijacker/codexa
-description: A 自托管 EPUB web reader with multi-用户 支持, OPDS browsing, KOReader 同步, and a built-in dictionary lookup — all in a single 轻量级 Node.js container.
+description: 支持多用户、OPDS 浏览与 KOReader 同步的 EPUB 在线阅读器。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Quickwit
 website_url: https://quickwit.io
 source_code_url: https://github.com/quickwit-oss/quickwit
-description: 云原生日志和追踪搜索引擎，兼容 Elasticsearch API 和 Jaeger/OTEL 协议。
+description: 面向可观测性的云原生开源搜索引擎。
 licenses:
   - Apache-2.0
 platforms:

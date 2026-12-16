@@ -1,7 +1,7 @@
 name: Dockerfile
 website_url: https://github.com/typecho/Dockerfile
 source_code_url: https://github.com/typecho/Dockerfile
-description: Dockerfile 是一个自托管的  应用。
+description: Typecho 博客系统的 Docker 镜像打包。
 licenses:
   - MIT
 platforms:

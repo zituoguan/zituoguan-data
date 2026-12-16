@@ -1,7 +1,7 @@
 name: Moltis
 website_url: https://github.com/moltis-org/moltis
 source_code_url: https://github.com/moltis-org/moltis
-description: Moltis 是一个自托管的  应用。
+description: 使用 Rust 编写并注重安全的持久化个人智能体服务。
 licenses:
   - MIT
 platforms:

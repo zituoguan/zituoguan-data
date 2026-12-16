@@ -1,7 +1,7 @@
 name: Ntfstool
 website_url: https://github.com/ntfstool/ntfstool
 source_code_url: https://github.com/ntfstool/ntfstool
-description: Ntfstool 是一个自托管的  应用。
+description: macOS 上的免费开源 NTFS 读写工具，基于 Apple FSKit。
 licenses:
   - MIT
 platforms:

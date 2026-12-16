@@ -1,7 +1,7 @@
 name: Ersatztv
 website_url: https://github.com/jasongdove/ErsatzTV
 source_code_url: https://github.com/jasongdove/ErsatzTV
-description: Ersatztv 是一个自托管的  应用。
+description: 将个人媒体库转换为自定义直播电视频道的开源平台。
 licenses:
   - MIT
 platforms:

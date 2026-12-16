@@ -1,7 +1,7 @@
 name: Prompts.chat
 website_url: https://github.com/f/prompts.chat
 source_code_url: https://github.com/f/prompts.chat
-description: Prompts.chat 是一个自托管的  应用。
+description: 分享、发现和收藏社区提示词的提示词平台。
 licenses:
   - MIT
 platforms:

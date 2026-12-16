@@ -1,7 +1,7 @@
 name: Dribdat
 website_url: https://dribdat.cc
 source_code_url: https://github.com/dribdat/dribdat
-description: Dribdat 是一个自托管的  应用。
+description: 面向黑客松活动的自托管挑战看板。
 licenses:
   - GPL-3.0
 platforms:

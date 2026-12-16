@@ -1,7 +1,7 @@
 name: Shelfmark
 website_url: https://github.com/calibrain/shelfmark
 source_code_url: https://github.com/calibrain/shelfmark
-description: Shelfmark 是一个自托管的  应用。
+description: 自托管图书与有声书搜索及请求工具，支持多来源与下载客户端。
 licenses:
   - GPL-3.0
 platforms:

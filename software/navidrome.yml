@@ -1,7 +1,7 @@
 name: Navidrome
 website_url: https://www.navidrome.org
 source_code_url: https://github.com/navidrome/navidrome
-description: 现代音乐流媒体服务，兼容 Subsonic/Airsonic 客户端。支持多种音频格式、元数据管理和多用户。
+description: 个人音乐流媒体服务。
 licenses:
   - GPL-3.0
 platforms:

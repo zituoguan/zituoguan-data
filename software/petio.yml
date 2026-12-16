@@ -1,7 +1,7 @@
 name: Petio
 website_url: https://petio.tv
 source_code_url: https://github.com/petio-team/petio
-description: Petio 是一个自托管的  应用。
+description: 面向媒体服务器的请求、发现与评论平台。
 licenses:
   - MIT
 platforms:

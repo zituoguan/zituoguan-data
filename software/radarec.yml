@@ -1,7 +1,7 @@
 name: RadaRec
 website_url: https://github.com/TheWicklowWolf/RadaRec
 source_code_url: https://github.com/TheWicklowWolf/RadaRec
-description: RadaRec 是一个自托管的  应用。
+description: 基于 TMDB 根据已选 Radarr 电影提供推荐与发现功能的工具。
 licenses:
   - GPL-3.0
 platforms:

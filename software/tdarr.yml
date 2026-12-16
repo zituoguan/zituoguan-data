@@ -1,7 +1,7 @@
 name: Tdarr
 website_url: https://github.com/HaveAGitGat/Tdarr
 source_code_url: https://github.com/HaveAGitGat/Tdarr
-description: Tdarr 是一个自托管的  应用。
+description: 基于 FFmpeg/HandBrake 的分布式转码自动化工具，附带音视频库统计与健康检查。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Pixelfin
 website_url: https://github.com/nothing2obvi/pixelfin
 source_code_url: https://github.com/nothing2obvi/pixelfin
-description: Pixelfin 是一个自托管的  应用。
+description: Jellyfin 海报与图片检查工具。
 licenses:
   - GPL-3.0
 platforms:

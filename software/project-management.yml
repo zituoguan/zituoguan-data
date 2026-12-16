@@ -1,7 +1,7 @@
 name: Project Management
 website_url: https://github.com/devaslanphp/project-management
 source_code_url: https://github.com/devaslanphp/project-management
-description: Project Management 是一个自托管的  应用。
+description: 基于 Laravel 与 Filament 的开源项目管理工具。
 licenses:
   - MIT
 platforms:

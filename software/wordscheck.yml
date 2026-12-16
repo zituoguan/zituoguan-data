@@ -1,7 +1,7 @@
 name: Wordscheck
 website_url: https://github.com/bosnzt/wordscheck
 source_code_url: https://github.com/bosnzt/wordscheck
-description: Wordscheck 是一个自托管的  应用。
+description: 敏感词与违禁词检测过滤工具，支持本地私有化部署。
 licenses:
   - MIT
 platforms:

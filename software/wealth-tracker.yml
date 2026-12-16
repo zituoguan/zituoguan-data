@@ -1,7 +1,7 @@
 name: Wealth Tracker
 website_url: https://github.com/nicejade/wealth-tracker
 source_code_url: https://github.com/nicejade/wealth-tracker
-description: Wealth Tracker 是一个自托管的  应用。
+description: 个人资产记录与分析应用，提供资产状况展示与 AI 财务建议。
 licenses:
   - MIT
 platforms:

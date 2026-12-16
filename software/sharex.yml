@@ -1,7 +1,7 @@
 name: Sharex
 website_url: https://github.com/ShareX/ShareX
 source_code_url: https://github.com/ShareX/ShareX
-description: Sharex 是一个自托管的  应用。
+description: 免费开源截图与录屏工具，一键捕获屏幕任意区域。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Kotaemon
 website_url: https://github.com/Cinnamon/kotaemon
 source_code_url: https://github.com/Cinnamon/kotaemon
-description: An 开源 RAG-based 工具 for chatting with your documents.
+description: 基于 RAG 的开源文档对话工具。
 licenses:
   - MIT
 platforms:

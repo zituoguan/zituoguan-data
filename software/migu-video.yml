@@ -1,7 +1,7 @@
 name: Migu Video
 website_url: https://github.com/develop202/migu_video
 source_code_url: https://github.com/develop202/migu_video
-description: Migu Video 是一个自托管的  应用。
+description: 咪咕视频源采集与播放地址提取工具。
 licenses:
   - MIT
 platforms:

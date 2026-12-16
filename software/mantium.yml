@@ -1,7 +1,7 @@
 name: Mantium
 website_url: https://github.com/diogovalentte/mantium
 source_code_url: https://github.com/diogovalentte/mantium
-description: Mantium 是一个自托管的  应用。
+description: 自托管跨站漫画追踪工具，支持 Manga Plus、Mangadex 等来源。
 licenses:
   - GPL-3.0
 platforms:

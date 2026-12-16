@@ -1,7 +1,7 @@
 name: Vue Salt Rim
 website_url: https://github.com/karlomikus/vue-salt-rim
 source_code_url: https://github.com/karlomikus/vue-salt-rim
-description: Vue Salt Rim 是一个自托管的  应用。
+description: 用于连接 Bar Assistant 服务的 Vue Web 客户端。
 licenses:
   - MIT
 platforms:

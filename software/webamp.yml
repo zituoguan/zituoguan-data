@@ -1,7 +1,7 @@
 name: Webamp
 website_url: https://github.com/captbaritone/webamp
 source_code_url: https://github.com/captbaritone/webamp
-description: Webamp 是一个自托管的  应用。
+description: 在浏览器中重现 Winamp 2 的播放器。
 licenses:
   - MIT
 platforms:

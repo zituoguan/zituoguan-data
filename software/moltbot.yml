@@ -1,7 +1,7 @@
 name: Moltbot
 website_url: https://github.com/moltbot/moltbot
 source_code_url: https://github.com/moltbot/moltbot
-description: Moltbot 是一个自托管的  应用。
+description: 能真正执行任务的跨平台 AI 助手。
 licenses:
   - MIT
 platforms:

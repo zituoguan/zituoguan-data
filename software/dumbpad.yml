@@ -1,7 +1,7 @@
 name: DumbPad
 website_url: https://github.com/DumbWareio/DumbPad
 source_code_url: https://github.com/DumbWareio/DumbPad
-description: DumbPad 是一个自托管的  应用。
+description: 支持协作编辑、模糊搜索与 Markdown 预览的简易记事本。
 licenses:
   - Apache-2.0
 platforms:

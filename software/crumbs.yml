@@ -1,7 +1,7 @@
 name: Crumbs
 website_url: https://github.com/bretzel-app/crumbs
 source_code_url: https://github.com/bretzel-app/crumbs
-description: Crumbs by Bretzel - a 自托管, 隐私-first Google Keep alternative. Capture your thoughts, ideas and 笔记. Built with SvelteKit.
+description: 注重隐私的自托管 Google Keep 替代品。
 licenses:
   - MIT
 platforms:

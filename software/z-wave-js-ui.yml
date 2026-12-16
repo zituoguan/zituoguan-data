@@ -1,7 +1,7 @@
 name: Z-Wave JS UI
 website_url: https://zwave-js.github.io/zwave-js-ui
 source_code_url: https://github.com/zwave-js/zwave-js-ui
-description: HTTP 反向代理和流量管理工具。 物联网设备和智能家居管理平台。
+description: 功能完整的 Z-Wave 控制面板与 MQTT 网关。
 licenses:
   - GPL-3.0
 platforms:

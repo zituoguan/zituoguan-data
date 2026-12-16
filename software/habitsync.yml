@@ -1,7 +1,7 @@
 name: HabitSync
 website_url: https://github.com/jofoerster/habitsync
 source_code_url: https://github.com/jofoerster/habitsync
-description: HabitSync 是一个自托管的  应用。
+description: 自托管习惯追踪应用，支持目标设定与好友挑战。
 licenses:
   - GPL-3.0
 platforms:

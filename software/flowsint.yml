@@ -1,7 +1,7 @@
 name: Flowsint
 website_url: https://github.com/reconurge/flowsint
 source_code_url: https://github.com/reconurge/flowsint
-description: Flowsint 是一个自托管的  应用。
+description: 面向网络安全分析人员的可视化、可扩展图分析调查平台。
 licenses:
   - MIT
 platforms:

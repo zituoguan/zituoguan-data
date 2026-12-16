@@ -1,7 +1,7 @@
 name: Subs Check
 website_url: https://github.com/beck-8/subs-check
 source_code_url: https://github.com/beck-8/subs-check
-description: Subs Check 是一个自托管的  应用。
+description: 代理订阅转换、测速、测活与流媒体检测工具。
 licenses:
   - MIT
 platforms:

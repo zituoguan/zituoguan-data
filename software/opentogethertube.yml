@@ -1,7 +1,7 @@
 name: OpenTogetherTube
 website_url: https://opentogethertube.com
 source_code_url: https://github.com/dyc3/opentogethertube
-description: OpenTogetherTube 是一个自托管的  应用。
+description: 与朋友一起在线观看视频的同步播放工具。
 licenses:
   - GPL-3.0
 platforms:

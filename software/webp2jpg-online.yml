@@ -1,7 +1,7 @@
 name: Webp2jpg Online
 website_url: https://github.com/renzhezhilu/webp2jpg-online
 source_code_url: https://github.com/renzhezhilu/webp2jpg-online
-description: Webp2jpg Online 是一个自托管的  应用。
+description: 浏览器端在线图片格式转换器，无需上传文件。
 licenses:
   - MIT
 platforms:

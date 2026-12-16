@@ -1,7 +1,7 @@
 name: Zjson
 website_url: https://github.com/CN-Tower/zjson
 source_code_url: https://github.com/CN-Tower/zjson
-description: Zjson 是一个自托管的  应用。
+description: 功能强大的在线 JSON 格式化与编辑工具。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Models
 website_url: https://github.com/Sanster/models
 source_code_url: https://github.com/Sanster/models
-description: Models 是一个自托管的  应用。
+description: 为 Sanster 系列图像处理工具提供的模型文件仓库。
 licenses:
   - MIT
 platforms:

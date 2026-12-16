@@ -1,7 +1,7 @@
 name: Rclonebrowser Docker
 website_url: https://github.com/romancin/rclonebrowser-docker
 source_code_url: https://github.com/romancin/rclonebrowser-docker
-description: Rclonebrowser Docker 是一个自托管的  应用。
+description: 在 Docker 中运行图形界面版 RClone Browser 的镜像。
 licenses:
   - MIT
 platforms:

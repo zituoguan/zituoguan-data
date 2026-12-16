@@ -1,7 +1,7 @@
 name: Panhub.shenzjd.com
 website_url: https://github.com/wu529778790/panhub.shenzjd.com
 source_code_url: https://github.com/wu529778790/panhub.shenzjd.com
-description: Panhub.shenzjd.com 是一个自托管的  应用。
+description: 聚合夸克、阿里云盘、百度网盘、115、迅雷等网盘资源的搜索工具。
 licenses:
   - MIT
 platforms:

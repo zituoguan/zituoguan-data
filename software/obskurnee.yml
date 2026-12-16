@@ -1,7 +1,7 @@
 name: Obskurnee
 website_url: https://github.com/zblesk/obskurnee
 source_code_url: https://github.com/zblesk/obskurnee
-description: Obskurnee 是一个自托管的  应用。
+description: 为读书会打造的配套应用。
 licenses:
   - Apache-2.0
 platforms:

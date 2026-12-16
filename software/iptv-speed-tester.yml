@@ -1,7 +1,7 @@
 name: Iptv Speed Tester
 website_url: https://github.com/evecus/IPTV-Speed-Tester
 source_code_url: https://github.com/evecus/IPTV-Speed-Tester
-description: Iptv Speed Tester 是一个自托管的  应用。
+description: 自动聚合、测速、过滤 IPTV 源并输出 M3U8/TXT 播放列表的工具。
 licenses:
   - MIT
 platforms:

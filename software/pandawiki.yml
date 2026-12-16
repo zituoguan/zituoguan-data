@@ -1,7 +1,7 @@
 name: Pandawiki
 website_url: https://github.com/chaitin/PandaWiki
 source_code_url: https://github.com/chaitin/PandaWiki
-description: Pandawiki 是一个自托管的  应用。
+description: AI 大模型驱动的开源知识库搭建系统，可快速构建产品文档、技术文档与 FAQ。
 licenses:
   - MIT
 platforms:

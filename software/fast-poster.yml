@@ -1,7 +1,7 @@
 name: Fast Poster
 website_url: https://github.com/psoho/fast-poster
 source_code_url: https://github.com/psoho/fast-poster
-description: Fast Poster 是一个自托管的  应用。
+description: 快速生成海报与电商图片的在线海报设计工具。
 licenses:
   - MIT
 platforms:

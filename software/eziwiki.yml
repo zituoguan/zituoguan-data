@@ -1,7 +1,7 @@
 name: eziwiki
 website_url: https://github.com/i3months/eziwiki
 source_code_url: https://github.com/i3months/eziwiki
-description: eziwiki 是一个自托管的  应用。
+description: 基于 Next.js 的 Markdown 维基生成器，支持图谱视图与搜索。
 licenses:
   - Apache-2.0
 platforms:

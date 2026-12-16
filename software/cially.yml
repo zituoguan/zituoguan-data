@@ -1,7 +1,7 @@
 name: Cially
 website_url: https://cially.org
 source_code_url: https://github.com/cially/cially
-description: 即时通讯和社交平台。 网站统计和数据分析平台。
+description: 面向 Discord 服务器的开源监控分析仪表板。
 licenses:
   - GPL-3.0
 platforms:

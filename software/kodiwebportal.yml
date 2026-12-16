@@ -1,7 +1,7 @@
 name: Kodiwebportal
 website_url: https://github.com/yanncam/KodiWebPortal
 source_code_url: https://github.com/yanncam/KodiWebPortal
-description: The Web Portal for Kodi to display, 搜索 and 下载 your personal multimedia content.
+description: Kodi 的 Web 门户，用于展示、搜索和下载个人媒体内容。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Gemini Web2api
 website_url: https://github.com/Sophomoresty/gemini-web2api
 source_code_url: https://github.com/Sophomoresty/gemini-web2api
-description: Gemini Web2api 是一个自托管的  应用。
+description: 将 Google Gemini 网页版转换为 OpenAI 兼容 API 的服务。
 licenses:
   - MIT
 platforms:

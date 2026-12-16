@@ -1,7 +1,7 @@
 name: Unlocker
 website_url: https://github.com/paolo-projects/unlocker
 source_code_url: https://github.com/paolo-projects/unlocker
-description: Unlocker 是一个自托管的  应用。
+description: 在 VMware Workstation 上运行 macOS 的工具。
 licenses:
   - MIT
 platforms:

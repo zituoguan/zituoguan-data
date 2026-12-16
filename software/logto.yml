@@ -1,7 +1,7 @@
 name: Logto
 website_url: https://logto.io
 source_code_url: https://github.com/logto-io/logto
-description: 开源身份认证平台（Auth0 替代品）。支持 OIDC、OAuth 2.1、SSO、多租户和 RBAC。
+description: 基于 OIDC 与 OAuth 2.1 的身份认证授权基础设施，面向 SaaS 与 AI 应用。
 licenses:
   - MPL-2.0
 platforms:

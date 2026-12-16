@@ -1,7 +1,7 @@
 name: Vscode Drawio
 website_url: https://github.com/hediet/vscode-drawio
 source_code_url: https://github.com/hediet/vscode-drawio
-description: Vscode Drawio 是一个自托管的  应用。
+description: 将 Draw.io（diagrams.net）集成到 VS Code 的非官方扩展。
 licenses:
   - MIT
 platforms:

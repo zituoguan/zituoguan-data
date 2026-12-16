@@ -1,7 +1,7 @@
 name: Games on Whales
 website_url: https://games-on-whales.github.io/wolf/stable/
 source_code_url: https://github.com/games-on-whales/wolf
-description: 容器化部署和管理工具。 游戏服务器托管和管理平台。
+description: 在 Docker 中运行并通过流式传输访问虚拟桌面和游戏。
 licenses:
   - GPL-3.0
 platforms:

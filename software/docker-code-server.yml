@@ -1,7 +1,7 @@
 name: Docker Code Server
 website_url: https://github.com/linuxserver/docker-code-server
 source_code_url: https://github.com/linuxserver/docker-code-server
-description: Docker Code Server 是一个自托管的  应用。
+description: LinuxServer 维护的 code-server 容器镜像，在浏览器中使用 VS Code。
 licenses:
   - MIT
 platforms:

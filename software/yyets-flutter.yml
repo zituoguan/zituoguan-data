@@ -1,7 +1,7 @@
 name: Yyets Flutter
 website_url: https://github.com/Vove7/yyets_flutter
 source_code_url: https://github.com/Vove7/yyets_flutter
-description: Yyets Flutter 是一个自托管的  应用。
+description: 使用 Flutter 开发的人人影视客户端（API 已停用）。
 licenses:
   - MIT
 platforms:

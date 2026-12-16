@@ -1,7 +1,7 @@
 name: Owlistic
 website_url: https://owlistic-notes.github.io/owlistic/
 source_code_url: https://github.com/owlistic-notes/owlistic
-description: Owlistic 是一个自托管的  应用。
+description: 支持实时同步的免费开源笔记应用。
 licenses:
   - MIT
 platforms:

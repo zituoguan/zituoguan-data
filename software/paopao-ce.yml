@@ -1,7 +1,7 @@
 name: Paopao Ce
 website_url: https://github.com/rocboss/paopao-ce
 source_code_url: https://github.com/rocboss/paopao-ce
-description: Paopao Ce 是一个自托管的  应用。
+description: 基于 Gin 后端与 TypeScript/Vue 前端的可扩展社交社区平台。
 licenses:
   - MIT
 platforms:

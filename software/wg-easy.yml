@@ -1,7 +1,7 @@
 name: wg-easy
 website_url: https://wg-easy.github.io/wg-easy/latest/
 source_code_url: https://github.com/wg-easy/wg-easy
-description: 带 Web 管理界面的 WireGuard VPN 一键部署方案。
+description: 一键部署 WireGuard VPN 并提供 Web 管理界面。
 licenses:
   - GPL-3.0
 platforms:

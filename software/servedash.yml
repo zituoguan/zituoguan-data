@@ -1,7 +1,7 @@
 name: Servedash
 website_url: https://github.com/DestinyJazz/servedash
 source_code_url: https://github.com/DestinyJazz/servedash
-description: Servedash 是一个自托管的  应用。
+description: 简洁的 Docker 仪表板，自动发现容器并展示 CPU/内存使用情况。
 licenses:
   - MIT
 platforms:

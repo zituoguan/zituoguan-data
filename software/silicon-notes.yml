@@ -1,7 +1,7 @@
 name: Silicon Notes
 website_url: https://github.com/cu/silicon
 source_code_url: https://github.com/cu/silicon
-description: Silicon Notes 是一个自托管的  应用。
+description: 简洁的 Web 端个人知识库。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Pancheck
 website_url: https://github.com/Lampon/PanCheck
 source_code_url: https://github.com/Lampon/PanCheck
-description: Pancheck 是一个自托管的  应用。
+description: 支持九种主流网盘的分享链接有效性批量检测系统。
 licenses:
   - MIT
 platforms:

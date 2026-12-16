@@ -1,7 +1,7 @@
 name: Reclip
 website_url: https://github.com/averygan/reclip
 source_code_url: https://github.com/averygan/reclip
-description: Reclip 是一个自托管的  应用。
+description: 轻量级自托管媒体下载器，支持从大量网站下载视频。
 licenses:
   - MIT
 platforms:

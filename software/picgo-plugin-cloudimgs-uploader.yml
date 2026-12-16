@@ -1,7 +1,7 @@
 name: Picgo Plugin Cloudimgs Uploader
 website_url: https://github.com/qazzxxx/picgo-plugin-cloudimgs-uploader
 source_code_url: https://github.com/qazzxxx/picgo-plugin-cloudimgs-uploader
-description: Picgo Plugin Cloudimgs Uploader 是一个自托管的  应用。
+description: PicGo 的云图-cloudimgs 图床上传插件。
 licenses:
   - MIT
 platforms:

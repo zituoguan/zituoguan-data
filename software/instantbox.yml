@@ -1,7 +1,7 @@
 name: Instantbox
 website_url: https://github.com/instantbox/instantbox
 source_code_url: https://github.com/instantbox/instantbox
-description: Instantbox 是一个自托管的  应用。
+description: 几秒内获取干净可用的在线 Linux 环境。
 licenses:
   - MIT
 platforms:

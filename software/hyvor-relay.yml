@@ -1,7 +1,7 @@
 name: Hyvor Relay
 website_url: https://relay.hyvor.com
 source_code_url: https://github.com/hyvor/relay
-description: Hyvor Relay 是一个自托管的  应用。
+description: 开源邮件发送 API，可作为 SES、Mailgun、SendGrid 的自托管替代。
 licenses:
   - GPL-3.0
 platforms:

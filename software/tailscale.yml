@@ -1,7 +1,7 @@
 name: Tailscale
 website_url: https://github.com/tailscale/tailscale
 source_code_url: https://github.com/tailscale/tailscale
-description: Tailscale 是一个自托管的  应用。
+description: 基于 WireGuard 与双重验证的安全组网方案。
 licenses:
   - MIT
 platforms:

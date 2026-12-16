@@ -1,7 +1,7 @@
 name: Nortix Mail
 website_url: https://github.com/Zhoros/NortixMail
 source_code_url: https://github.com/Zhoros/NortixMail
-description: Nortix Mail 是一个自托管的  应用。
+description: 易于部署的一次性临时邮箱服务器。
 licenses:
   - GPL-3.0
 platforms:

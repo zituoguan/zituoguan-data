@@ -1,7 +1,7 @@
 name: Windmill
 website_url: https://www.windmill.dev
 source_code_url: https://github.com/windmill-labs/windmill
-description: 开源开发者平台，可将脚本转换为工作流和 UI。支持低代码应用构建和定时任务调度。
+description: 以代码为先的工作流、应用与 AI 智能体开发平台，内置高性能编排器。
 licenses:
   - AGPL-3.0
 platforms:

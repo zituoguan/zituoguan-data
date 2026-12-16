@@ -1,7 +1,7 @@
 name: Webp Server Go
 website_url: https://github.com/webp-sh/webp_server_go
 source_code_url: https://github.com/webp-sh/webp_server_go
-description: Webp Server Go 是一个自托管的  应用。
+description: Go 版 WebP Server，可实时将 JPG/PNG/BMP/SVG 压缩并转换为 WebP/AVIF 格式。
 licenses:
   - MIT
 platforms:

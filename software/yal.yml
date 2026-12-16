@@ -1,7 +1,7 @@
 name: Yal
 website_url: https://github.com/timo-reymann/yal
 source_code_url: https://github.com/timo-reymann/yal
-description: Yal 是一个自托管的  应用。
+description: 简洁的链接导航与搜索主页，易于定制品牌。
 licenses:
   - MIT
 platforms:

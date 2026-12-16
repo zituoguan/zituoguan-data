@@ -1,7 +1,7 @@
 name: Pptist
 website_url: https://github.com/pipipi-pikachu/PPTist
 source_code_url: https://github.com/pipipi-pikachu/PPTist
-description: Pptist 是一个自托管的  应用。
+description: 在线演示文稿应用，复刻了 MS PowerPoint 的大部分常用功能。
 licenses:
   - MIT
 platforms:

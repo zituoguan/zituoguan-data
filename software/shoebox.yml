@@ -1,7 +1,7 @@
 name: Shoebox
 website_url: https://github.com/slackspace-io/shoebox
 source_code_url: https://github.com/slackspace-io/shoebox
-description: Shoebox 是一个自托管的  应用。
+description: 用于长期整理与保存个人视频的数字摄影盒应用。
 licenses:
   - MIT
 platforms:

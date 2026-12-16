@@ -1,7 +1,7 @@
 name: Docker.ui
 website_url: https://github.com/gohutool/docker.ui
 source_code_url: https://github.com/gohutool/docker.ui
-description: Docker.ui 是一个自托管的  应用。
+description: 可视化管理和维护 Docker 容器与 Swarm 集群的工具。
 licenses:
   - MIT
 platforms:

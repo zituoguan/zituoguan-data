@@ -1,7 +1,7 @@
 name: Metadata Remote
 website_url: https://github.com/wow-signal-dev/metadata-remote
 source_code_url: https://github.com/wow-signal-dev/metadata-remote
-description: Metadata Remote 是一个自托管的  应用。
+description: 通过简洁 Web 界面为无头服务器编辑音频元数据的工具。
 licenses:
   - Apache-2.0
 platforms:

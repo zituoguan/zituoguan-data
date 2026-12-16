@@ -1,7 +1,7 @@
 name: m3u-editor
 website_url: https://github.com/m3ue/m3u-editor
 source_code_url: https://github.com/m3ue/m3u-editor
-description: m3u-editor 是一个自托管的  应用。
+description: 功能完整的自托管 IPTV 播放列表与 EPG 管理器。
 licenses:
   - GPL-3.0
 platforms:

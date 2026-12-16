@@ -1,7 +1,7 @@
 name: Elysian Extension
 website_url: https://github.com/Aadityajoshi151/Elysian-Extension
 source_code_url: https://github.com/Aadityajoshi151/Elysian-Extension
-description: Elysian Extension 是一个自托管的  应用。
+description: 将浏览器常用书签定期备份到家庭实验室 Elysian 服务器的浏览器扩展。
 licenses:
   - MIT
 platforms:

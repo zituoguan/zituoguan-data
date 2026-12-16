@@ -1,7 +1,7 @@
 name: Tracearr
 website_url: https://www.tracearr.com
 source_code_url: https://github.com/connorgallopo/Tracearr
-description: Tracearr 是一个自托管的  应用。
+description: 实时监控 Plex、Jellyfin 与 Emby，跟踪播放流并检测账号共享。
 licenses:
   - GPL-3.0
 platforms:

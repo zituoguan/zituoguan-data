@@ -1,7 +1,7 @@
 name: Vcompose
 website_url: https://github.com/zbrave/vcompose
 source_code_url: https://github.com/zbrave/vcompose
-description: Vcompose 是一个自托管的  应用。
+description: 在浏览器中拖拽构建 Docker Compose 文件的可视化编辑器。
 licenses:
   - MIT
 platforms:

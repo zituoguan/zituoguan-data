@@ -1,7 +1,7 @@
 name: Obico
 website_url: https://obico.io
 source_code_url: https://github.com/TheSpaghettiDetective/obico-server
-description: Obico 是一个自托管的  应用。
+description: 面向 OctoPrint 与 Klipper 3D 打印机的开源 AI 故障检测与远程监控工具。
 licenses:
   - GPL-3.0
 platforms:

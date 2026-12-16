@@ -1,7 +1,7 @@
 name: Neno
 website_url: https://github.com/openneno/neno
 source_code_url: https://github.com/openneno/neno
-description: Neno 是一个自托管的  应用。
+description: 随手记录想法的轻量笔记应用。
 licenses:
   - MIT
 platforms:

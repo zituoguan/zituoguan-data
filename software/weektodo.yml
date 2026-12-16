@@ -1,7 +1,7 @@
 name: Weektodo
 website_url: https://github.com/manuelernestog/weektodo
 source_code_url: https://github.com/manuelernestog/weektodo
-description: Weektodo 是一个自托管的  应用。
+description: 免费开源极简的周计划与待办事项应用。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Gaga
 website_url: https://github.com/duckchat/gaga
 source_code_url: https://github.com/duckchat/gaga
-description: Gaga 是一个自托管的  应用。
+description: DuckChat 开源聊天软件的代码仓库。
 licenses:
   - MIT
 platforms:

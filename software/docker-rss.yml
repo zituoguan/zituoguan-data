@@ -1,7 +1,7 @@
 name: Docker Rss
 website_url: https://github.com/thebigbone/docker-rss
 source_code_url: https://github.com/thebigbone/docker-rss
-description: Docker Rss 是一个自托管的  应用。
+description: 提供 Docker 镜像更新提示的 RSS 订阅源。
 licenses:
   - MIT
 platforms:

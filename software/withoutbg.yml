@@ -1,7 +1,7 @@
 name: withoutbg
 website_url: https://github.com/withoutbg/withoutbg-inference
 source_code_url: https://github.com/withoutbg/withoutbg-inference
-description: withoutbg 是一个自托管的  应用。
+description: withoutBG 开源 ONNX 背景移除模型的 Docker 镜像与 FastAPI 服务。
 licenses:
   - GPL-3.0
 platforms:

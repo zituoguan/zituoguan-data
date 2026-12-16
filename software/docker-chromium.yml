@@ -1,7 +1,7 @@
 name: Docker Chromium
 website_url: https://github.com/linuxserver/docker-chromium
 source_code_url: https://github.com/linuxserver/docker-chromium
-description: Docker Chromium 是一个自托管的  应用。
+description: 在 Debian 容器中运行可通过 Web 访问的 Chromium。
 licenses:
   - MIT
 platforms:

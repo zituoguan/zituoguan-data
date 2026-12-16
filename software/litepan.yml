@@ -1,7 +1,7 @@
 name: Litepan
 website_url: https://github.com/Ponphil/LitePan
 source_code_url: https://github.com/Ponphil/LitePan
-description: LitePan - 多网盘聚合与管理工具，支持 WebDAV、STRM、媒体整理。
+description: 聚合挂载多个网盘并支持 WebDAV、STRM 与媒体整理的工具。
 licenses:
   - MIT
 platforms:

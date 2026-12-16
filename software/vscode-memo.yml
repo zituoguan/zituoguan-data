@@ -1,7 +1,7 @@
 name: Vscode Memo
 website_url: https://github.com/svsool/vscode-memo
 source_code_url: https://github.com/svsool/vscode-memo
-description: Vscode Memo 是一个自托管的  应用。
+description: 基于 VS Code、支持双向链接的 Markdown 知识库。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: DollarDollar Bill Y'all
 website_url: https://github.com/harung1993/dollardollar
 source_code_url: https://github.com/harung1993/dollardollar
-description: DollarDollar Bill Y'all 是一个自托管的  应用。
+description: 本地部署的个人记账与共同支出分摊服务。
 licenses:
   - GPL-3.0
 platforms:

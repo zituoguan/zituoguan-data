@@ -1,7 +1,7 @@
 name: Tl Rtc File
 website_url: https://github.com/tl-open-source/tl-rtc-file
 source_code_url: https://github.com/tl-open-source/tl-rtc-file
-description: Tl Rtc File 是一个自托管的  应用。
+description: 基于 WebRTC P2P 的在线文件、视频与屏幕共享及直播工具。
 licenses:
   - MIT
 platforms:

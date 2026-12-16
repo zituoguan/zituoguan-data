@@ -1,7 +1,7 @@
 name: Wxpusher Docs
 website_url: https://github.com/wxpusher/wxpusher-docs
 source_code_url: https://github.com/wxpusher/wxpusher-docs
-description: Wxpusher Docs 是一个自托管的  应用。
+description: WxPusher 微信消息实时推送服务的说明文档。
 licenses:
   - MIT
 platforms:

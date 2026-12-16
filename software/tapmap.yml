@@ -1,7 +1,7 @@
 name: TapMap
 website_url: https://olalie.github.io/tapmap/
 source_code_url: https://github.com/olalie/tapmap
-description: VPN 和网络安全连接工具。 地图和地理位置服务平台。
+description: 实时可视化电脑的网络连接并发现应用背后的世界。
 licenses:
   - GPL-3.0
 platforms:

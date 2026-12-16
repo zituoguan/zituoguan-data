@@ -1,7 +1,7 @@
 name: ZenNotes
 website_url: https://zennotes.org
 source_code_url: https://github.com/ZenNotes/zennotes
-description: ZenNotes 是一个自托管的  应用。
+description: 键盘优先的本地 Markdown 笔记应用，支持 Vim 操作、图表与 MCP 集成。
 licenses:
   - GPL-3.0
 platforms:

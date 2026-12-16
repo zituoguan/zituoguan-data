@@ -1,7 +1,7 @@
 name: Atheos Docker
 website_url: https://github.com/Atheos/Atheos-Docker
 source_code_url: https://github.com/Atheos/Atheos-Docker
-description: 基于 Web 云 IDE and code editor with minimal footprint and requirements.
+description: 轻量的浏览器端云 IDE 与代码编辑器。
 licenses:
   - MIT
 platforms:

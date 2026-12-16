@@ -1,7 +1,7 @@
 name: Inbox Zero
 website_url: https://getinboxzero.com
 source_code_url: https://github.com/elie222/inbox-zero
-description: AI 个人邮件助手，帮助你快速清空收件箱。支持自动分类、批量处理、模板回复等。
+description: 开源 AI 邮件助手，帮助你快速实现收件箱清零。
 licenses:
   - AGPL-3.0
 platforms:

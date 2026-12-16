@@ -1,7 +1,7 @@
 name: Onenvr
 website_url: https://github.com/cyb3rdoc/onenvr
 source_code_url: https://github.com/cyb3rdoc/onenvr
-description: Onenvr 是一个自托管的  应用。
+description: 统一管理所有摄像头的网络视频录像机。
 licenses:
   - MIT
 platforms:

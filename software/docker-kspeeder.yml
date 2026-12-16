@@ -1,7 +1,7 @@
 name: Docker Kspeeder
 website_url: https://github.com/linkease/docker_kspeeder
 source_code_url: https://github.com/linkease/docker_kspeeder
-description: Docker Kspeeder 是一个自托管的  应用。
+description: Docker 镜像加速工具，支持多镜像并发下载、动态负载均衡与断点续传。
 licenses:
   - MIT
 platforms:

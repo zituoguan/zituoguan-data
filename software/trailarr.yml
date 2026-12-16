@@ -1,7 +1,7 @@
 name: Trailarr
 website_url: https://nandyalu.github.io/trailarr/
 source_code_url: https://github.com/nandyalu/trailarr
-description: Trailarr 是一个自托管的  应用。
+description: 为媒体库下载并管理预告片的自托管应用。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Gpt4free
 website_url: https://github.com/xtekky/gpt4free
 source_code_url: https://github.com/xtekky/gpt4free
-description: Gpt4free 是一个自托管的  应用。
+description: 聚合多种强大语言模型的接口库。
 licenses:
   - MIT
 platforms:

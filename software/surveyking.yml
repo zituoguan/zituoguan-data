@@ -1,7 +1,7 @@
 name: Surveyking
 website_url: https://github.com/javahuang/SurveyKing
 source_code_url: https://github.com/javahuang/SurveyKing
-description: Surveyking 是一个自托管的  应用。
+description: 一条命令即可部署的强大自托管问卷系统，可替代 SurveyMonkey。
 licenses:
   - MIT
 platforms:

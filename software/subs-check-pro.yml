@@ -1,7 +1,7 @@
 name: Subs Check Pro
 website_url: https://github.com/sinspired/subs-check-pro
 source_code_url: https://github.com/sinspired/subs-check-pro
-description: Subs Check Pro 是一个自托管的  应用。
+description: 高性能代理检测命令行工具，支持并发检测、WebUI 与订阅管理。
 licenses:
   - MIT
 platforms:

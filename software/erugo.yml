@@ -1,7 +1,7 @@
 name: Erugo
 website_url: https://erugo.app
 source_code_url: https://github.com/ErugoOSS/Erugo
-description: Erugo 是一个自托管的  应用。
+description: 基于 PHP/Laravel 与 Vue.js 的自托管文件分享平台。
 licenses:
   - GPL-3.0
 platforms:

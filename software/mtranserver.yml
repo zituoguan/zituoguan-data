@@ -1,7 +1,7 @@
 name: Mtranserver
 website_url: https://github.com/xxnuo/MTranServer
 source_code_url: https://github.com/xxnuo/MTranServer
-description: Mtranserver 是一个自托管的  应用。
+description: 轻量快速的离线机器翻译与 LLM 翻译服务，兼容 Firefox NMT 与 Hy-MT3 模型。
 licenses:
   - MIT
 platforms:

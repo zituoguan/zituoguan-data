@@ -1,7 +1,7 @@
 name: SeerrBridge
 website_url: https://soluify.com
 source_code_url: https://github.com/Woahai321/SeerrBridge
-description: SeerrBridge 是一个自托管的  应用。
+description: 将 Jellyseerr/Overseerr 与 DebridMediaManager 集成以自动获取电影种子。
 licenses:
   - Apache-2.0
 platforms:

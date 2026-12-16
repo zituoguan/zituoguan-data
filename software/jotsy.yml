@@ -1,7 +1,7 @@
 name: Jotsy
 website_url: https://github.com/ohsayan/jotsy
 source_code_url: https://github.com/ohsayan/jotsy
-description: Jotsy is a 自托管, free and 开源 笔记 taking app with a goal of simplicity in mind。
+description: 简洁的自托管免费开源笔记应用。
 licenses:
   - MIT
 platforms:

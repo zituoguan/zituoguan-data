@@ -1,7 +1,7 @@
 name: Langflow
 website_url: https://github.com/langflow-ai/langflow
 source_code_url: https://github.com/langflow-ai/langflow
-description: Langflow is a 强大 工具 for building and deploying AI-powered 智能体 and 工作流.
+description: 用于构建和部署 AI 智能体与工作流的工具。
 licenses:
   - MIT
 platforms:

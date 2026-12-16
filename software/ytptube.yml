@@ -1,7 +1,7 @@
 name: YTPTube
 website_url: https://github.com/arabcoders/ytptube
 source_code_url: https://github.com/arabcoders/ytptube
-description: YTPTube 是一个自托管的  应用。
+description: 基于 yt-dlp 的媒体下载、自动化与媒体库管理工具。
 licenses:
   - GPL-3.0
 platforms:

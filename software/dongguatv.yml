@@ -1,7 +1,7 @@
 name: Dongguatv
 website_url: https://github.com/EdNovas/dongguaTV
 source_code_url: https://github.com/EdNovas/dongguaTV
-description: Dongguatv 是一个自托管的  应用。
+description: E视界，基于 TMDb 与 MacCMS 采集源的影视聚合播放器。
 licenses:
   - MIT
 platforms:

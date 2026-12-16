@@ -1,7 +1,7 @@
 name: Self Hosted
 website_url: https://github.com/revoltchat/self-hosted
 source_code_url: https://github.com/revoltchat/self-hosted
-description: Self Hosted 是一个自托管的  应用。
+description: 在自己的基础设施上自托管部署 Stoat 的方案。
 licenses:
   - MIT
 platforms:

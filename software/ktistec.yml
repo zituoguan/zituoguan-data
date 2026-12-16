@@ -1,7 +1,7 @@
 name: Ktistec
 website_url: https://github.com/toddsundsted/ktistec
 source_code_url: https://github.com/toddsundsted/ktistec
-description: ActivityPub (https://www.w3.org/TR/activitypub/) 服务器 for individual 用户 and small groups.
+description: 面向个人和小型群体的 ActivityPub 服务器。
 licenses:
   - GPL-3.0
 platforms:

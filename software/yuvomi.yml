@@ -1,7 +1,7 @@
 name: Yuvomi
 website_url: https://yuvomi.cloud/
 source_code_url: https://github.com/ulsklyc/yuvomi
-description: Yuvomi 是一个自托管的  应用。
+description: 自托管的家庭规划中心，整合任务、日历、预算、餐食、购物与健康管理。
 licenses:
   - GPL-3.0
 platforms:

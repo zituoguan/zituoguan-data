@@ -1,7 +1,7 @@
 name: Call Me
 website_url: https://github.com/miroslavpejic85/call-me
 source_code_url: https://github.com/miroslavpejic85/call-me
-description: 🟢 WebRTC click-to-call platform for instant 实时 communication in a persistent shared room with unlimited participants where 用户 can join and call each other instantly. No signup or 设置 required.
+description: 开源自托管 WebRTC 网页视频通话按钮方案，让访客一键发起通话。
 licenses:
   - MIT
 platforms:

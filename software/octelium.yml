@@ -1,7 +1,7 @@
 name: Octelium
 website_url: https://octelium.com/docs
 source_code_url: https://github.com/octelium/octelium
-description: Octelium 是一个自托管的  应用。
+description: 新一代自托管零信任安全访问平台，可充当远程访问 VPN、ZTNA 与 API/AI 网关。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Mini QR
 website_url: https://github.com/lyqht/mini-qr
 source_code_url: https://github.com/lyqht/mini-qr
-description: Mini QR 是一个自托管的  应用。
+description: 简单易用的二维码生成与扫描工具。
 licenses:
   - GPL-3.0
 platforms:

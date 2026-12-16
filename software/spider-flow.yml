@@ -1,7 +1,7 @@
 name: Spider Flow
 website_url: https://github.com/ssssssss-team/spider-flow
 source_code_url: https://github.com/ssssssss-team/spider-flow
-description: Spider Flow 是一个自托管的  应用。
+description: 新一代图形化爬虫平台，无需写代码即可定义爬虫流程。
 licenses:
   - MIT
 platforms:

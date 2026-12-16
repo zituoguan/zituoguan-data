@@ -1,7 +1,7 @@
 name: Frona
 website_url: https://github.com/fronalabs/frona
 source_code_url: https://github.com/fronalabs/frona
-description: Frona 是一个自托管的  应用。
+description: 个人 AI 助手，可创建自主智能体、配置工具并通过聊天界面与其交互。
 licenses:
   - MIT
 platforms:

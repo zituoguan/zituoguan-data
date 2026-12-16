@@ -1,7 +1,7 @@
 name: Holyclaude
 website_url: https://github.com/CoderLuii/HolyClaude
 source_code_url: https://github.com/CoderLuii/HolyClaude
-description: Holyclaude 是一个自托管的  应用。
+description: AI 编程工作站，集成 Claude Code、Web 界面、多种 AI CLI 与无头浏览器。
 licenses:
   - MIT
 platforms:

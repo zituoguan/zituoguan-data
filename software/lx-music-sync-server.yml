@@ -1,7 +1,7 @@
 name: Lx Music Sync Server
 website_url: https://github.com/lyswhut/lx-music-sync-server
 source_code_url: https://github.com/lyswhut/lx-music-sync-server
-description: Lx Music Sync Server 是一个自托管的  应用。
+description: 运行在 Node.js 上的 LX Music 数据同步服务。
 licenses:
   - MIT
 platforms:

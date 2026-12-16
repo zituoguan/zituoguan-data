@@ -1,7 +1,7 @@
 name: Rsspub
 website_url: https://github.com/harshit181/RSSPub
 source_code_url: https://github.com/harshit181/RSSPub
-description: Rsspub 是一个自托管的  应用。
+description: 将 RSS 订阅与稍后读文章排版成个人日报，适合电子书阅读器阅读。
 licenses:
   - MIT
 platforms:

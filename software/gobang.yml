@@ -1,7 +1,7 @@
 name: Gobang
 website_url: https://github.com/lihongxun945/gobang
 source_code_url: https://github.com/lihongxun945/gobang
-description: Gobang 是一个自托管的  应用。
+description: 基于 Alpha-Beta 剪枝算法的 JavaScript 五子棋 AI。
 licenses:
   - MIT
 platforms:

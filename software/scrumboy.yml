@@ -1,7 +1,7 @@
 name: Scrumboy
 website_url: https://github.com/markrai/scrumboy
 source_code_url: https://github.com/markrai/scrumboy
-description: Scrumboy 是一个自托管的  应用。
+description: 自托管项目管理工具，提供可定制看板、跨项目负载分析与日历。
 licenses:
   - MIT
 platforms:

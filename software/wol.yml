@@ -1,7 +1,7 @@
 name: wol
 website_url: https://github.com/Trugamr/wol
 source_code_url: https://github.com/Trugamr/wol
-description: wol 是一个自托管的  应用。
+description: 支持命令行与 Web 界面的网络唤醒（Wake-on-LAN）工具。
 licenses:
   - GPL-3.0
 platforms:

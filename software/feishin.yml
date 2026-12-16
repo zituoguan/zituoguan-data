@@ -1,7 +1,7 @@
 name: Feishin
 website_url: https://github.com/jeffvli/feishin
 source_code_url: https://github.com/jeffvli/feishin
-description: Feishin 是一个自托管的  应用。
+description: 现代化的自托管音乐播放器。
 licenses:
   - MIT
 platforms:

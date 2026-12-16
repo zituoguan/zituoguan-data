@@ -1,7 +1,7 @@
 name: Glass Keep
 website_url: https://github.com/nikunjsingh93/react-glass-keep
 source_code_url: https://github.com/nikunjsingh93/react-glass-keep
-description: Glass Keep 是一个自托管的  应用。
+description: Glass 设计风格的 Google Keep 替代笔记应用，包含服务端、桌面客户端与 PWA。
 licenses:
   - Apache-2.0
 platforms:

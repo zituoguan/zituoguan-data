@@ -1,7 +1,7 @@
 name: Dockdash
 website_url: https://github.com/dougmaitelli/DockDash
 source_code_url: https://github.com/dougmaitelli/DockDash
-description: Dockdash 是一个自托管的  应用。
+description: 可视化 Docker 容器与网络服务的自托管仪表板，可自动发现服务。
 licenses:
   - MIT
 platforms:

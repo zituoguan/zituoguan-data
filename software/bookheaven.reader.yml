@@ -1,7 +1,7 @@
 name: Bookheaven.reader
 website_url: https://github.com/BookHeaven/BookHeaven.Reader
 source_code_url: https://github.com/BookHeaven/BookHeaven.Reader
-description: BookHeaven Reader is an ebook reader app developed for Android e-ink readers (although it can work on any Android device) with the ability to 连接 to a BookHeaven 服务器 instance to 下载 ebooks, fonts and 同步 reading progress.
+description: 面向 Android 电子墨水屏设备的 EPUB 电子书阅读器。
 licenses:
   - MIT
 platforms:

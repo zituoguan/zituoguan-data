@@ -1,7 +1,7 @@
 name: Pushdeer
 website_url: https://github.com/easychen/pushdeer
 source_code_url: https://github.com/easychen/pushdeer
-description: Pushdeer 是一个自托管的  应用。
+description: 开源的无 App 消息推送服务，扫码即用，支持多端客户端。
 licenses:
   - MIT
 platforms:

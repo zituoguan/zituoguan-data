@@ -1,7 +1,7 @@
 name: Iptv
 website_url: https://github.com/rebeliptv/iptv
 source_code_url: https://github.com/rebeliptv/iptv
-description: Automatic M3U playlist and XML 指南 updater for IPTV clients with interactive web 界面.
+description: 为 IPTV 客户端自动更新 M3U 播放列表与 XML 节目单的 Web 工具。
 licenses:
   - MIT
 platforms:

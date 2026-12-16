@@ -1,7 +1,7 @@
 name: Invio
 website_url: https://invio.dev
 source_code_url: https://github.com/kittendevv/Invio
-description: Invio 是一个自托管的  应用。
+description: 简洁的自托管开票工具。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Nginxconfig.io
 website_url: https://github.com/digitalocean/nginxconfig.io
 source_code_url: https://github.com/digitalocean/nginxconfig.io
-description: Nginxconfig.io 是一个自托管的  应用。
+description: 功能强大的 NGINX 配置生成器。
 licenses:
   - MIT
 platforms:

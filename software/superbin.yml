@@ -1,7 +1,7 @@
 name: SuperBin
 website_url: https://github.com/Zhoros/SuperBin
 source_code_url: https://github.com/Zhoros/SuperBin
-description: 网址缩短服务。 代码片段和文本分享工具。
+description: 支持密码、curl 与二维码的 Pastebin、文件分享与短链服务。
 licenses:
   - GPL-3.0
 platforms:

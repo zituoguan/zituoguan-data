@@ -1,7 +1,7 @@
 name: Flask Mdict
 website_url: https://github.com/liuyug/flask-mdict
 source_code_url: https://github.com/liuyug/flask-mdict
-description: Flask Mdict 是一个自托管的  应用。
+description: 基于 Flask 的在线 MDict 词典查询服务。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Trendradar
 website_url: https://github.com/sansan0/TrendRadar
 source_code_url: https://github.com/sansan0/TrendRadar
-description: Trendradar 是一个自托管的  应用。
+description: AI 驱动的舆情与热点趋势监控工具，聚合多平台、RSS 与网页搜索并支持智能告警。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Aurral
 website_url: https://aurral.org
 source_code_url: https://github.com/lklynet/aurral
-description: The best in 开源 音乐 discovery.
+description: 在自己的服务器上发现、获取并播放音乐的工具。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: OmniPoly
 website_url: https://github.com/kWeglinski/OmniPoly
 source_code_url: https://github.com/kWeglinski/OmniPoly
-description: OmniPoly 是一个自托管的  应用。
+description: 整合 LanguageTool 与 LibreTranslate 的语言处理前端。
 licenses:
   - GPL-3.0
 platforms:

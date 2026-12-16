@@ -1,7 +1,7 @@
 name: NeoDB
 website_url: https://neodb.net
 source_code_url: https://github.com/neodb-social/neodb
-description: 数据库管理和查询工具。 网站统计和数据分析平台。
+description: 记录你阅读、观看、收听内容的联邦式自托管书影音标记服务。
 licenses:
   - GPL-3.0
 platforms:

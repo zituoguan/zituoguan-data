@@ -1,7 +1,7 @@
 name: OxiCloud
 website_url: https://atalayalabs.github.io/OxiCloud/
 source_code_url: https://github.com/AtalayaLabs/OxiCloud
-description: OxiCloud 是一个自托管的  应用。
+description: 使用 Rust 构建的快速安全的轻量自托管云存储，整合文件、照片、日历与联系人。
 licenses:
   - GPL-3.0
 platforms:

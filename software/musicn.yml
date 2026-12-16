@@ -1,7 +1,7 @@
 name: Musicn
 website_url: https://github.com/zonemeen/musicn
 source_code_url: https://github.com/zonemeen/musicn
-description: Musicn 是一个自托管的  应用。
+description: 可播放及下载音乐的 Node.js 命令行工具。
 licenses:
   - MIT
 platforms:

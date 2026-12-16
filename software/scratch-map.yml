@@ -1,7 +1,7 @@
 name: Scratch Map
 website_url: https://github.com/ad3m3r5/scratch-map
 source_code_url: https://github.com/ad3m3r5/scratch-map
-description: 网站统计和数据分析平台。 地图和地理位置服务平台。
+description: 开源的刮刮乐风格旅行足迹地图。
 licenses:
   - MIT
 platforms:

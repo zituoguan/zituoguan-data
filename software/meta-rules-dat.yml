@@ -1,7 +1,7 @@
 name: Meta Rules Dat
 website_url: https://github.com/MetaCubeX/meta-rules-dat
 source_code_url: https://github.com/MetaCubeX/meta-rules-dat
-description: Meta Rules Dat 是一个自托管的  应用。
+description: 适用于 mihomo 的规则数据库。
 licenses:
   - MIT
 platforms:

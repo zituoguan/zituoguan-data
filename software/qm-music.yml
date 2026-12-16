@@ -1,7 +1,7 @@
 name: Qm Music
 website_url: https://github.com/chenqimiao/qm-music
 source_code_url: https://github.com/chenqimiao/qm-music
-description: Qm Music 是一个自托管的  应用。
+description: 私有音乐流媒体服务。
 licenses:
   - MIT
 platforms:

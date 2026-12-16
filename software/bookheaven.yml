@@ -1,7 +1,7 @@
 name: BookHeaven
 website_url: https://bookheaven.ggarrido.dev/
 source_code_url: https://github.com/BookHeaven/BookHeaven.Server
-description: BookHeaven 服务器 is a web app to 管理 your ebook 库. Compatible with OPDS, Koreader 同步 and a custom API for the BookHeaven Reader android app.
+description: 管理电子书库的 Web 应用，兼容 OPDS 与 KOReader 同步。
 licenses:
   - GPL-3.0
 platforms:

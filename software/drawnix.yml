@@ -1,7 +1,7 @@
 name: Drawnix
 website_url: https://github.com/plait-board/drawnix
 source_code_url: https://github.com/plait-board/drawnix
-description: Drawnix 是一个自托管的  应用。
+description: 开源一体化白板工具，包含思维导图、流程图与自由绘图。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: WhoRang
 website_url: https://github.com/Beast12/who-rang
 source_code_url: https://github.com/Beast12/who-rang
-description: WhoRang 是一个自托管的  应用。
+description: AI 驱动的门铃访客识别系统，支持人脸识别与访客分析。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Mobile Security Framework Mobsf
 website_url: https://github.com/MobSF/Mobile-Security-Framework-MobSF
 source_code_url: https://github.com/MobSF/Mobile-Security-Framework-MobSF
-description: Mobile Security Framework Mobsf 是一个自托管的  应用。
+description: 集移动应用渗透测试、恶意软件分析与安全评估于一体的自动化框架。
 licenses:
   - MIT
 platforms:

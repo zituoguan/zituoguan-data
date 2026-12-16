@@ -1,7 +1,7 @@
 name: Nowen Note
 website_url: https://github.com/cropflre/nowen-note
 source_code_url: https://github.com/cropflre/nowen-note
-description: Nowen Note 是一个自托管的  应用。
+description: 自托管离线优先工作空间，整合富文本/Markdown、Office 文档、财资管理、思维导图与任务。
 licenses:
   - MIT
 platforms:

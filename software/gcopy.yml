@@ -1,7 +1,7 @@
 name: Gcopy
 website_url: https://github.com/llaoj/gcopy
 source_code_url: https://github.com/llaoj/gcopy
-description: Gcopy 是一个自托管的  应用。
+description: 跨设备同步文本、截图和文件的剪贴板同步服务。
 licenses:
   - MIT
 platforms:

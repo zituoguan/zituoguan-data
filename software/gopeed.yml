@@ -1,7 +1,7 @@
 name: Gopeed
 website_url: https://github.com/GopeedLab/gopeed
 source_code_url: https://github.com/GopeedLab/gopeed
-description: Gopeed 是一个自托管的  应用。
+description: 基于 Golang 与 Flutter 的现代跨平台下载管理器，支持 HTTP、BitTorrent、磁力、m3u8、FTP 与 ed2k。
 licenses:
   - MIT
 platforms:

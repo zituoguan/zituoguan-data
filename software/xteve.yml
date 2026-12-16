@@ -1,7 +1,7 @@
 name: Xteve
 website_url: https://github.com/xteve-project/xTeVe
 source_code_url: https://github.com/xteve-project/xTeVe
-description: Xteve 是一个自托管的  应用。
+description: 为 Plex DVR 与 Emby Live TV 提供 M3U 代理的工具。
 licenses:
   - MIT
 platforms:

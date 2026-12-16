@@ -1,7 +1,7 @@
 name: OpenCut
 website_url: https://opencut.app
 source_code_url: https://github.com/OpenCut-app/OpenCut
-description: OpenCut 是一个自托管的  应用。
+description: 开源的 CapCut 视频剪辑替代工具。
 licenses:
   - GPL-3.0
 platforms:

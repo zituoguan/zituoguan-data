@@ -1,7 +1,7 @@
 name: Jellysweep
 website_url: https://github.com/jon4hz/jellysweep
 source_code_url: https://github.com/jon4hz/jellysweep
-description: 🧹 Jellysweep is a smart cleanup 工具 for your Jellyfin 媒体 服务器。
+description: 针对 Jellyfin 媒体服务器的智能清理工具。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Filecodebox
 website_url: https://github.com/vastsa/FileCodeBox
 source_code_url: https://github.com/vastsa/FileCodeBox
-description: Filecodebox 是一个自托管的  应用。
+description: 文件快递柜，支持文本与文件的匿名口令分享。
 licenses:
   - MIT
 platforms:

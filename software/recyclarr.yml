@@ -1,7 +1,7 @@
 name: Recyclarr
 website_url: https://recyclarr.dev
 source_code_url: https://github.com/recyclarr/recyclarr
-description: Recyclarr 是一个自托管的  应用。
+description: 自动将 TRaSH 指南同步到 Sonarr 与 Radarr 实例的工具。
 licenses:
   - GPL-3.0
 platforms:

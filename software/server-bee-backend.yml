@@ -1,7 +1,7 @@
 name: Server Bee Backend
 website_url: https://github.com/ZingerLittleBee/server_bee-backend
 source_code_url: https://github.com/ZingerLittleBee/server_bee-backend
-description: Server Bee Backend 是一个自托管的  应用。
+description: Server Bee 旧版后端代码的冻结快照。
 licenses:
   - MIT
 platforms:

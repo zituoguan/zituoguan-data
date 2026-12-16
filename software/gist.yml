@@ -1,7 +1,7 @@
 name: Gist
 website_url: https://github.com/9bingyin/Gist
 source_code_url: https://github.com/9bingyin/Gist
-description: Gist 是一个自托管的  应用。
+description: 使用 React 与 Go 构建的现代 RSS 阅读器。
 licenses:
   - MIT
 platforms:

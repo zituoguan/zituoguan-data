@@ -1,7 +1,7 @@
 name: DataEase
 website_url: https://dataease.io
 source_code_url: https://github.com/dataease/dataease
-description: 开源 BI 分析平台（Tableau 替代品）。支持拖拽式可视化、多数据源连接和大屏展示。
+description: 人人可用的开源 BI 与数据可视化工具。
 licenses:
   - GPL-3.0
 platforms:

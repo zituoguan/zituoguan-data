@@ -1,7 +1,7 @@
 name: Copaw
 website_url: https://github.com/agentscope-ai/CoPaw
 source_code_url: https://github.com/agentscope-ai/CoPaw
-description: Copaw 是一个自托管的  应用。
+description: 易于安装部署的个人 AI 助手，支持多种聊天应用与可扩展能力。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Markopolis
 website_url: https://markopolis.app
 source_code_url: https://github.com/rishikanthc/markopolis
-description: Markopolis 是一个自托管的  应用。
+description: 可编程的 Markdown 内容接口与管理工具。
 licenses:
   - MIT
 platforms:

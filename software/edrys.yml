@@ -1,7 +1,7 @@
 name: Edrys
 website_url: https://github.com/edrys-org/edrys
 source_code_url: https://github.com/edrys-org/edrys
-description: Edrys 是一个自托管的  应用。
+description: 开放且模块化的远程教学平台。
 licenses:
   - MIT
 platforms:

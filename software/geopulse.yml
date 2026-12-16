@@ -1,7 +1,7 @@
 name: GeoPulse
 website_url: https://tess1o.github.io/geopulse/
 source_code_url: https://github.com/tess1o/geopulse
-description: 网站统计和数据分析平台。 地图和地理位置服务平台。
+description: 自托管位置时间线平台，支持自动行程识别与位置分析。
 licenses:
   - GPL-3.0
 platforms:

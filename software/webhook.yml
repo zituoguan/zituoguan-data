@@ -1,7 +1,7 @@
 name: Webhook
 website_url: https://github.com/adnanh/webhook
 source_code_url: https://github.com/adnanh/webhook
-description: 轻量级 Webhook 服务器，通过 HTTP 请求触发 Shell 命令。
+description: 轻量级入站 Webhook 服务器，用于接收请求并执行 Shell 命令。
 licenses:
   - GPL-3.0
 platforms:

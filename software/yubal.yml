@@ -1,7 +1,7 @@
 name: yubal
 website_url: https://github.com/guillevc/yubal
 source_code_url: https://github.com/guillevc/yubal
-description: yubal 是一个自托管的  应用。
+description: 自托管 YouTube Music 下载器，支持自动打标、整理并保持播放列表同步。
 licenses:
   - GPL-3.0
 platforms:

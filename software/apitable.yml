@@ -1,7 +1,7 @@
 name: Apitable
 website_url: https://github.com/apitable/apitable
 source_code_url: https://github.com/apitable/apitable
-description: 🚀🎉📚 APITable, an API-oriented low-code platform for building 协作 apps and better than all other Airtable 开源 alternatives.
+description: 面向 API 的低代码协作表格平台。
 licenses:
   - MIT
 platforms:

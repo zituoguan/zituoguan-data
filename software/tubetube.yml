@@ -1,7 +1,7 @@
 name: Tubetube
 website_url: https://github.com/MattBlackOnly/TubeTube
 source_code_url: https://github.com/MattBlackOnly/TubeTube
-description: Tubetube 是一个自托管的  应用。
+description: 基于 yt-dlp 的 YouTube 视频下载工具。
 licenses:
   - MIT
 platforms:

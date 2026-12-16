@@ -1,7 +1,7 @@
 name: lurker
 website_url: https://github.com/oppiliappan/lurker
 source_code_url: https://github.com/oppiliappan/lurker
-description: lurker 是一个自托管的  应用。
+description: 可自托管的只读 Reddit 客户端。
 licenses:
   - GPL-3.0
 platforms:

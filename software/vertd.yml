@@ -1,7 +1,7 @@
 name: Vertd
 website_url: https://github.com/VERT-sh/vertd
 source_code_url: https://github.com/VERT-sh/vertd
-description: Vertd 是一个自托管的  应用。
+description: 自托管的在线视频格式转换服务。
 licenses:
   - MIT
 platforms:

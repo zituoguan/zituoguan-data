@@ -1,7 +1,7 @@
 name: Gpt Load
 website_url: https://github.com/tbphp/gpt-load
 source_code_url: https://github.com/tbphp/gpt-load
-description: Gpt Load 是一个自托管的  应用。
+description: 面向多渠道、多凭据场景的自托管 AI 网关，支持键轮询、故障转移与请求调度。
 licenses:
   - MIT
 platforms:

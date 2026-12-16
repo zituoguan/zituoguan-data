@@ -1,7 +1,7 @@
 name: Euserv Extend
 website_url: https://github.com/CokeMine/EUserv_extend
 source_code_url: https://github.com/CokeMine/EUserv_extend
-description: Euserv Extend 是一个自托管的  应用。
+description: 用于自动续期免费 EUserv IPv6 VPS 的 Python 脚本。
 licenses:
   - MIT
 platforms:

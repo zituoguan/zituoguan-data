@@ -1,7 +1,7 @@
 name: Unraid Guardian
 website_url: https://github.com/stephondoestech/unraid-config-guardian
 source_code_url: https://github.com/stephondoestech/unraid-config-guardian
-description: Unraid Guardian 是一个自托管的  应用。
+description: 为 Unraid 服务器生成灾难恢复文档、Docker Compose 与恢复脚本的工具。
 licenses:
   - GPL-3.0
 platforms:

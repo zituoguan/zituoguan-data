@@ -1,7 +1,7 @@
 name: HA Time Machine
 website_url: https://github.com/saihgupr/HomeAssistantTimeMachine
 source_code_url: https://github.com/saihgupr/HomeAssistantTimeMachine
-description: HA Time Machine 是一个自托管的  应用。
+description: 为 Home Assistant 配置提供「时间机器」式版本管理的 Web 工具。
 licenses:
   - GPL-3.0
 platforms:

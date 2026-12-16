@@ -1,7 +1,7 @@
 name: Muximux
 website_url: https://github.com/mescon/Muximux
 source_code_url: https://github.com/mescon/Muximux
-description: Muximux 是一个自托管的  应用。
+description: 自托管家庭实验室仪表板，可选内置反向代理让不支持 iframe 的应用也能嵌入。
 licenses:
   - MIT
 platforms:

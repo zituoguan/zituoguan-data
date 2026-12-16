@@ -1,7 +1,7 @@
 name: Crproxy
 website_url: https://github.com/wzshiming/crproxy
 source_code_url: https://github.com/wzshiming/crproxy
-description: Crproxy 是一个自托管的  应用。
+description: 通用的容器镜像仓库代理。
 licenses:
   - MIT
 platforms:

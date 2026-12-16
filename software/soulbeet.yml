@@ -1,7 +1,7 @@
 name: Soulbeet
 website_url: https://github.com/terry90/soulbeet
 source_code_url: https://github.com/terry90/soulbeet
-description: Soulbeet 是一个自托管的  应用。
+description: 面向 Navidrome 的一体化音乐工作室，支持搜索、下载、标签、发现与播放。
 licenses:
   - GPL-3.0
 platforms:

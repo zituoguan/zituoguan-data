@@ -1,7 +1,7 @@
 name: Highlight
 website_url: https://www.highlight.io
 source_code_url: https://github.com/highlight/highlight
-description: 开源全栈监控平台。集成会话回放、错误追踪、日志管理和性能监控。
+description: 开源全栈监控平台，提供错误监控、会话回放、日志与链路追踪。
 licenses:
   - Apache-2.0
 platforms:

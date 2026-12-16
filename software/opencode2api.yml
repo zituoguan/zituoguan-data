@@ -1,7 +1,7 @@
 name: Opencode2api
 website_url: https://github.com/TiaraBasori/opencode2api
 source_code_url: https://github.com/TiaraBasori/opencode2api
-description: Opencode2api 是一个自托管的  应用。
+description: 将 OpenCode 封装为 OpenAI 兼容 API 的服务。
 licenses:
   - MIT
 platforms:

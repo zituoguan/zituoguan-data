@@ -1,7 +1,7 @@
 name: FileSync
 website_url: https://filesync.app
 source_code_url: https://github.com/polius/FileSync
-description: FileSync 是一个自托管的  应用。
+description: 实时将文件从一台设备发送到多台设备。
 licenses:
   - GPL-3.0
 platforms:

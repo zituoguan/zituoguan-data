@@ -1,7 +1,7 @@
 name: Hanko
 website_url: https://www.hanko.io
 source_code_url: https://github.com/teamhanko/hanko
-description: 开源身份认证平台（Auth0 替代品）。支持 Passkey、WebAuthn、OAuth 2.0、SAML 和 MFA。
+description: 现代化的身份认证方案，可作为 Auth0、Clerk、WorkOS 的开源替代。
 licenses:
   - AGPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Webos
 website_url: https://github.com/fs185085781/webos
 source_code_url: https://github.com/fs185085781/webos
-description: Webos 是一个自托管的  应用。
+description: 专注于浏览器端 Win11 体验的 Web 桌面，支持挂载多种云盘。
 licenses:
   - MIT
 platforms:

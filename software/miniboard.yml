@@ -1,7 +1,7 @@
 name: Miniboard
 website_url: https://github.com/aceberg/miniboard
 source_code_url: https://github.com/aceberg/miniboard
-description: Miniboard 是一个自托管的  应用。
+description: 带标签页、在线监控与通知的轻量仪表板。
 licenses:
   - MIT
 platforms:

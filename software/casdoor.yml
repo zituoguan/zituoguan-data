@@ -1,7 +1,7 @@
 name: Casdoor
 website_url: https://casdoor.org
 source_code_url: https://github.com/casdoor/casdoor
-description: 开源身份和访问管理（IAM）平台。支持 OAuth 2.0、OIDC、SAML、WebAuthn 和 MFA。
+description: 开源的 Agent 优先身份与访问管理（IAM）及 LLM/MCP 网关认证服务。
 licenses:
   - Apache-2.0
 platforms:

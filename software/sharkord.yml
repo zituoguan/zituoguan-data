@@ -1,7 +1,7 @@
 name: Sharkord
 website_url: https://sharkord.com
 source_code_url: https://github.com/Sharkord/sharkord
-description: Sharkord 是一个自托管的  应用。
+description: 轻量级自托管开源聊天服务器，支持语音、视频、文字与屏幕共享。
 licenses:
   - GPL-3.0
 platforms:

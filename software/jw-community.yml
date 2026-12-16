@@ -1,7 +1,7 @@
 name: Jw Community
 website_url: https://github.com/jogetworkflow/jw-community
 source_code_url: https://github.com/jogetworkflow/jw-community
-description: Joget is an 开源 no-code/low-code application platform that combines the best of rapid application development, 商业 process 自动化 and 工作流 管理. This Joget 开源 repository is licensed under GPLv3. For commercial licensing, please visit www.joget.org.
+description: Joget 低代码/无代码应用开发平台。
 licenses:
   - MIT
 platforms:

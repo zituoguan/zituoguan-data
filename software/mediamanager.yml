@@ -1,7 +1,7 @@
 name: MediaManager
 website_url: https://github.com/maxdorninger/MediaManager
 source_code_url: https://github.com/maxdorninger/MediaManager
-description: MediaManager 是一个自托管的  应用。
+description: 现代化的自托管媒体库管理系统。
 licenses:
   - GPL-3.0
 platforms:

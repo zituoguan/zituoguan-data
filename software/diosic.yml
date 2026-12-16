@@ -1,7 +1,7 @@
 name: Diosic
 website_url: https://github.com/Reknij/diosic
 source_code_url: https://github.com/Reknij/diosic
-description: Diosic 是一个自托管的  应用。
+description: 开源 Web 端音乐收藏服务与流媒体播放器，适合低配服务器部署。
 licenses:
   - MIT
 platforms:

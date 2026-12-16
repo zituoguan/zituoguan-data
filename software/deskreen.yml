@@ -1,7 +1,7 @@
 name: Deskreen
 website_url: https://github.com/pavlobu/deskreen
 source_code_url: https://github.com/pavlobu/deskreen
-description: Deskreen 是一个自托管的  应用。
+description: 将任何带浏览器的设备变为电脑第二屏幕的工具。
 licenses:
   - MIT
 platforms:

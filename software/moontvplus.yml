@@ -1,7 +1,7 @@
 name: Moontvplus
 website_url: https://github.com/mtvpls/MoonTVPlus
 source_code_url: https://github.com/mtvpls/MoonTVPlus
-description: Moontvplus 是一个自托管的  应用。
+description: 基于 MoonTV 二次开发的影视聚合播放器，新增外部播放器支持等功能。
 licenses:
   - MIT
 platforms:

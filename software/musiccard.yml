@@ -1,7 +1,7 @@
 name: Musiccard
 website_url: https://github.com/aidaox/MusicCard
 source_code_url: https://github.com/aidaox/MusicCard
-description: Musiccard 是一个自托管的  应用。
+description: 音乐卡片分享工具。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Domain Admin
 website_url: https://github.com/dromara/domain-admin
 source_code_url: https://github.com/dromara/domain-admin
-description: Domain Admin 是一个自托管的  应用。
+description: 域名 SSL 证书监测与申请续签管理平台。
 licenses:
   - MIT
 platforms:

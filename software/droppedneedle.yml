@@ -1,7 +1,7 @@
 name: DroppedNeedle
 website_url: https://musicseerr.com/
 source_code_url: https://github.com/DroppedNeedle/DroppedNeedle
-description: DroppedNeedle 是一个自托管的  应用。
+description: 自托管音乐请求与发现应用，支持 MusicBrainz 搜索与多下载器自动化。
 licenses:
   - GPL-3.0
 platforms:

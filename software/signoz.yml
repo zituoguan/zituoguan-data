@@ -1,7 +1,7 @@
 name: SigNoz
 website_url: https://signoz.io
 source_code_url: https://github.com/SigNoz/signoz
-description: 开源应用可观测性平台（DataDog/NewRelic 替代品）。支持分布式追踪、指标和日志管理。
+description: 基于 OpenTelemetry 的开源可观测性平台，统一日志、指标与链路追踪。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Timeful
 website_url: https://timeful.app
 source_code_url: https://github.com/schej-it/timeful.app
-description: Timeful 是一个自托管的  应用。
+description: 帮助团队找到最佳会议时间的日程协调平台。
 licenses:
   - GPL-3.0
 platforms:

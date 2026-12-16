@@ -1,7 +1,7 @@
 name: Django Mdict
 website_url: https://github.com/jiangnianshun/django-mdict
 source_code_url: https://github.com/jiangnianshun/django-mdict
-description: Django Mdict 是一个自托管的  应用。
+description: 基于 Django 实现的 MDict 词典查询工具。
 licenses:
   - MIT
 platforms:

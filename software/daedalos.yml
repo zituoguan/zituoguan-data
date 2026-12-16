@@ -1,7 +1,7 @@
 name: Daedalos
 website_url: https://github.com/DustinBrett/daedalOS
 source_code_url: https://github.com/DustinBrett/daedalOS
-description: 桌面 environment in the browser。
+description: 在浏览器中运行的桌面环境。
 licenses:
   - MIT
 platforms:

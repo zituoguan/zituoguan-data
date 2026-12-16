@@ -1,7 +1,7 @@
 name: Next Terminal
 website_url: https://github.com/dushixiang/next-terminal
 source_code_url: https://github.com/dushixiang/next-terminal
-description: Next Terminal 是一个自托管的  应用。
+description: 简单安全的堡垒机与会话审计系统，支持 RDP、SSH、VNC、Telnet、HTTP 会话录制回放。
 licenses:
   - MIT
 platforms:

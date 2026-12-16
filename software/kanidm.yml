@@ -1,7 +1,7 @@
 name: Kanidm
 website_url: https://kanidm.com
 source_code_url: https://github.com/kanidm/kanidm
-description: 开源身份管理平台，支持 OAuth 2.0、WebAuthn 和 LDAP。
+description: 简单、安全且快速的身份管理平台。
 licenses:
   - GPL-3.0
 platforms:

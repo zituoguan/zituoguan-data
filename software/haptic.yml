@@ -1,7 +1,7 @@
 name: Haptic
 website_url: https://haptic.md
 source_code_url: https://github.com/chroxify/haptic
-description: Haptic 是一个自托管的  应用。
+description: 本地优先、注重隐私的开源 Markdown 笔记应用。
 licenses:
   - Apache-2.0
 platforms:

@@ -1,7 +1,7 @@
 name: Rss
 website_url: https://github.com/ssddanbrown/rss
 source_code_url: https://github.com/ssddanbrown/rss
-description: Rss 是一个自托管的  应用。
+description: 类似 Twitter 信息流的简单 RSS 聚合器（已迁移至 Codeberg）。
 licenses:
   - MIT
 platforms:

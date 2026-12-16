@@ -1,7 +1,7 @@
 name: Semaphore
 website_url: https://semaphoreui.com
 source_code_url: https://github.com/semaphoreui/semaphore
-description: Ansible、Terraform 和 Shell 脚本的现代化 Web UI。支持运行任务、环境管理和访问控制。
+description: 面向 Ansible、Terraform、OpenTofu、PowerShell 等 DevOps 工具的现代界面与 API。
 licenses:
   - MIT
 platforms:

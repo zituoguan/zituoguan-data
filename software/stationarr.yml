@@ -1,7 +1,7 @@
 name: Stationarr
 website_url: https://github.com/rroy676/Stationarr
 source_code_url: https://github.com/rroy676/Stationarr
-description: Stationarr 是一个自托管的  应用。
+description: 支持多源 EPG 匹配的 M3U 播放列表导入、编辑与服务工具。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Comic Library Utilities
 website_url: https://clucomics.org
 source_code_url: https://github.com/allaboutduncan/clu-comics
-description: Digital comic curation app to read, 管理, edit, and 更新 库 of any size.
+description: 自托管漫画库管理器，支持 CBR 转 CBZ、元数据编辑与下载自动化。
 licenses:
   - GPL-3.0
 platforms:

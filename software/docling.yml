@@ -1,7 +1,7 @@
 name: Docling
 website_url: https://github.com/docling-project/docling
 source_code_url: https://github.com/docling-project/docling
-description: Docling 是一个自托管的  应用。
+description: 为生成式 AI 准备文档数据的工具。
 licenses:
   - MIT
 platforms:

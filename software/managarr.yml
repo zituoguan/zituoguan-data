@@ -1,7 +1,7 @@
 name: Managarr
 website_url: https://github.com/Dark-Alex-17/managarr
 source_code_url: https://github.com/Dark-Alex-17/managarr
-description: Managarr 是一个自托管的  应用。
+description: 使用 Rust 编写、管理 *arr 服务器的 TUI 与 CLI 工具。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Configarr
 website_url: https://configarr.de/
 source_code_url: https://github.com/raydak-labs/configarr
-description: 同步 TRaSH 指南 + custom configs with Sonarr/Radarr。
+description: 将 TRaSH Guides 与自定义配置同步到 Sonarr/Radarr 的工具。
 licenses:
   - GPL-3.0
 platforms:
