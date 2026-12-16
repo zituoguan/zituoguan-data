@@ -8,3 +8,4 @@ platforms:
 tags:
   - DNS - 服务器
 source_code_url: https://salsa.debian.org/debian/djbdns
+source: awesome-sysadmin

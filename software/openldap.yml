@@ -8,3 +8,4 @@ platforms:
 tags:
   - 身份管理 - LDAP
 source_code_url: https://git.openldap.org/openldap/openldap
+source: awesome-sysadmin

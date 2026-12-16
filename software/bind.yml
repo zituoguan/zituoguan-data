@@ -8,3 +8,4 @@ platforms:
 tags:
   - DNS - 服务器
 source_code_url: https://gitlab.isc.org/isc-projects/bind9
+source: awesome-sysadmin

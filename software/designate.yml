@@ -8,3 +8,4 @@ platforms:
 tags:
   - DNS - 控制面板与域名管理
 source_code_url: https://opendev.org/openstack/designate
+source: awesome-sysadmin

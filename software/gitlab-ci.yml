@@ -8,3 +8,4 @@ platforms:
 tags:
   - 持续集成和持续部署
 source_code_url: https://gitlab.com/gitlab-org/gitlab-foss
+source: awesome-sysadmin

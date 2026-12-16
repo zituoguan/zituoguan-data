@@ -8,3 +8,4 @@ platforms:
 tags:
   - 容器
 source_code_url: https://github.com/containers/podman
+source: awesome-sysadmin

@@ -8,3 +8,4 @@ platforms:
 tags:
   - DNS - 服务器
 source_code_url: https://gitlab.nic.cz/knot/knot-dns
+source: awesome-sysadmin

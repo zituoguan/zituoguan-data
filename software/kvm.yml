@@ -9,3 +9,4 @@ platforms:
 tags:
   - 虚拟化
 source_code_url: https://git.kernel.org/pub/scm/virt/kvm/kvm.git/
+source: awesome-sysadmin
