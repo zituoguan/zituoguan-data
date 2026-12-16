@@ -9,7 +9,7 @@ tags:
   - 通信 - 电子邮件 - 邮件列表和通讯
 source_code_url: https://github.com/mautic/mautic
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/mautic.webp
-stargazers_count: 11226
+stargazers_count: 11231
 updated_at: '2026-12-15'
 archived: false
 current_release:
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 384
   2026-10: 1262
   2026-11: 2492
-  2026-12: 660
+  2026-12: 676

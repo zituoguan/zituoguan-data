@@ -12,8 +12,8 @@ stargazers_count: 5660
 updated_at: '2026-12-12'
 archived: false
 current_release:
-  tag: haraka@4.0.0-alpha.12
-  published_at: '2026-12-14'
+  tag: v3.5.4
+  published_at: '2026-12-10'
 commit_history:
   2026-01: 5
   2026-02: 3

@@ -11,12 +11,12 @@ tags:
 source_code_url: https://github.com/usememos/memos
 demo_url: https://demo.usememos.com/explore
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/memos.webp
-stargazers_count: 65100
+stargazers_count: 65126
 updated_at: '2026-12-15'
 archived: false
 current_release:
-  tag: 26.12.0-rc.1
-  published_at: '2026-12-02'
+  tag: 26.11.3
+  published_at: '2026-11-28'
 commit_history:
   2026-01: 113
   2026-02: 67

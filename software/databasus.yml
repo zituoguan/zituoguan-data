@@ -8,12 +8,12 @@ platforms:
 tags:
   - 备份
 source_code_url: https://github.com/databasus/databasus
-stargazers_count: 9433
-updated_at: '2026-12-12'
+stargazers_count: 9438
+updated_at: '2026-12-15'
 archived: false
 current_release:
-  tag: v3.80.0
-  published_at: '2026-12-12'
+  tag: v3.81.0
+  published_at: '2026-12-15'
 commit_history:
   2026-04: 24
   2026-05: 123
@@ -23,5 +23,5 @@ commit_history:
   2026-09: 79
   2026-10: 149
   2026-11: 363
-  2026-12: 66
+  2026-12: 107
 source: awesome-sysadmin

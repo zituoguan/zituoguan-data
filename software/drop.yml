@@ -14,8 +14,8 @@ stargazers_count: 787
 updated_at: '2026-12-14'
 archived: false
 current_release:
-  tag: v0.4.0-flatpak-test-4
-  published_at: '2026-11-12'
+  tag: v0.4.0-rc-6
+  published_at: '2026-10-18'
 commit_history:
   2026-01: 20
   2026-02: 62

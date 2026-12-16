@@ -9,11 +9,11 @@ tags:
   - 通信 - 电子邮件 - 邮件投递代理
 source_code_url: https://github.com/cyrusimap/cyrus-imapd
 stargazers_count: 657
-updated_at: '2026-12-08'
+updated_at: '2026-12-16'
 archived: false
 current_release:
-  tag: cyrus-imapd-3.14.0-beta1
-  published_at: '2026-12-01'
+  tag: cyrus-imapd-3.12.5
+  published_at: '2026-11-17'
 commit_history:
   2026-01: 168
   2026-02: 158
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 507
   2026-10: 483
   2026-11: 344
-  2026-12: 5
+  2026-12: 7

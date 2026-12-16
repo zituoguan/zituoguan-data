@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 日志管理
-stargazers_count: 1817
+stargazers_count: 1818
 updated_at: '2026-12-15'
 archived: false
 current_release:
-  tag: desktop/v0.1.2
-  published_at: '2026-12-13'
+  tag: cli/v0.18.3
+  published_at: '2026-12-05'
 commit_history:
   2026-05: 94
   2026-06: 7

@@ -8,11 +8,11 @@ platforms:
   - Docker
 tags:
   - 密码管理器
-stargazers_count: 8727
+stargazers_count: 8732
 updated_at: '2026-12-14'
 archived: false
 current_release:
-  tag: capjs-core@0.1.25
+  tag: capd@4.1.1
   published_at: '2026-12-12'
 commit_history:
   2026-05: 54

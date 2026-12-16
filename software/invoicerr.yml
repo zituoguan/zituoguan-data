@@ -9,11 +9,11 @@ platforms:
 tags:
   - 自动化
 stargazers_count: 737
-updated_at: '2026-12-15'
+updated_at: '2026-12-16'
 archived: false
 current_release:
-  tag: 26.12.0-beta.2
-  published_at: '2026-12-14'
+  tag: v1.4.5c
+  published_at: '2026-06-29'
 commit_history:
   2026-05: 3
   2026-06: 149
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 845
   2026-10: 599
   2026-11: 649
-  2026-12: 322
+  2026-12: 327

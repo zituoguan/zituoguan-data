@@ -9,13 +9,13 @@ platforms:
   - Docker
 tags:
   - 笔记工具
-stargazers_count: 82938
-updated_at: '2026-12-13'
+stargazers_count: 82977
+updated_at: '2026-12-15'
 archived: false
 current_release:
-  tag: v2026.12.15-canary.906
-  published_at: '2026-12-15'
+  tag: v0.27.4
+  published_at: '2026-08-18'
 commit_history:
   2026-10: 36
   2026-11: 109
-  2026-12: 24
+  2026-12: 25

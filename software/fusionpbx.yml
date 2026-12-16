@@ -9,7 +9,7 @@ tags:
   - 通信 - SIP
 source_code_url: https://github.com/fusionpbx/fusionpbx
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/fusionpbx.webp
-stargazers_count: 1110
+stargazers_count: 1109
 updated_at: '2026-12-15'
 archived: false
 current_release:
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 160
   2026-10: 76
   2026-11: 255
-  2026-12: 49
+  2026-12: 52
