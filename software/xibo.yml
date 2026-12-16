@@ -7,7 +7,7 @@ licenses:
 platforms:
   - Docker
 tags:
-  - 版本控制
+  - 内容管理系统（CMS）
 stargazers_count: 720
 updated_at: '2026-07-13'
 archived: false

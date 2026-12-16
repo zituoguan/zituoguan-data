@@ -7,7 +7,7 @@ licenses:
 platforms:
   - Docker
 tags:
-  - 版本控制
+  - 远程访问
 stargazers_count: 2026
 updated_at: '2026-11-26'
 archived: false

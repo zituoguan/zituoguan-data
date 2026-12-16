@@ -7,7 +7,7 @@ licenses:
 platforms:
   - Docker
 tags:
-  - 版本控制
+  - 网络工具
 stargazers_count: 5880
 updated_at: '2026-06-05'
 archived: false

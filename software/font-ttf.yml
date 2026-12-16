@@ -7,7 +7,7 @@ licenses:
 platforms:
   - Docker
 tags:
-  - 版本控制
+  - 媒体管理
 stargazers_count: 4
 updated_at: '2018-07-14'
 archived: false

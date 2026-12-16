@@ -7,7 +7,7 @@ licenses:
 platforms:
   - Docker
 tags:
-  - 版本控制
+  - 文件传输 - 点对点文件共享
 stargazers_count: 29975
 updated_at: '2026-12-14'
 archived: false

@@ -7,7 +7,7 @@ licenses:
 platforms:
   - Go
 tags:
-  - 版本控制
+  - 通信 - 定制通信系统
 stargazers_count: 3759
 updated_at: '2026-11-06'
 archived: false
