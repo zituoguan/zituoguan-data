@@ -9,11 +9,11 @@ platforms:
 tags:
   - 通信 - 视频会议
 stargazers_count: 1420
-updated_at: '2026-12-15'
+updated_at: '2026-12-16'
 archived: false
 current_release:
-  tag: v2283.0.0+5f608d9d
-  published_at: '2026-12-15'
+  tag: v2284.0.0+36425b2e
+  published_at: '2026-12-16'
 commit_history:
   2026-05: 8
   2026-06: 7
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 20
   2026-10: 27
   2026-11: 28
-  2026-12: 15
+  2026-12: 16

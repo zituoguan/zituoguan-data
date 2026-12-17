@@ -9,7 +9,7 @@ platforms:
   - Docker
 tags:
   - 代理
-stargazers_count: 17437
+stargazers_count: 17438
 updated_at: '2026-12-16'
 archived: false
 current_release:
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 44
   2026-10: 45
   2026-11: 84
-  2026-12: 44
+  2026-12: 49

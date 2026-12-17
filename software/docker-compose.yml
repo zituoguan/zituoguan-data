@@ -8,7 +8,7 @@ platforms:
 tags:
   - 容器
 source_code_url: https://github.com/docker/compose
-stargazers_count: 39267
+stargazers_count: 39283
 updated_at: '2026-12-16'
 archived: false
 current_release:
@@ -23,5 +23,5 @@ commit_history:
   2026-09: 146
   2026-10: 238
   2026-11: 140
-  2026-12: 58
+  2026-12: 63
 source: awesome-sysadmin

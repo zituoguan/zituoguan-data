@@ -10,7 +10,7 @@ platforms:
 tags:
   - 持续集成和持续部署
 stargazers_count: 22534
-updated_at: '2026-12-16'
+updated_at: '2026-12-17'
 archived: false
 current_release:
   tag: v2.0.0
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 1805
   2026-10: 2195
   2026-11: 1607
-  2026-12: 259
+  2026-12: 293
