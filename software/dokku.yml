@@ -11,7 +11,7 @@ platforms:
 tags:
   - PaaS
 source_code_url: https://github.com/dokku/dokku
-stargazers_count: 32278
+stargazers_count: 32283
 updated_at: '2026-12-18'
 archived: false
 current_release:
@@ -26,5 +26,5 @@ commit_history:
   2026-09: 217
   2026-10: 224
   2026-11: 285
-  2026-12: 258
+  2026-12: 283
 source: awesome-sysadmin

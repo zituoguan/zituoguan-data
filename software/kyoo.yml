@@ -10,8 +10,8 @@ tags:
   - 流媒体 - 多媒体流媒体
 demo_url: https://kyoo.zoriya.dev
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/kyoo.webp
-stargazers_count: 2575
-updated_at: '2026-12-17'
+stargazers_count: 2574
+updated_at: '2026-12-18'
 archived: false
 current_release:
   tag: v5.4.0
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 110
   2026-10: 138
   2026-11: 218
-  2026-12: 128
+  2026-12: 153

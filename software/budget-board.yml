@@ -9,12 +9,12 @@ platforms:
 tags:
   - 财务与预算管理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/budget-board.webp
-stargazers_count: 914
+stargazers_count: 916
 updated_at: '2026-12-15'
 archived: false
 current_release:
-  tag: v3.9.4
-  published_at: '2026-12-06'
+  tag: v3.9.5
+  published_at: '2026-12-18'
 commit_history:
   2026-05: 24
   2026-06: 38

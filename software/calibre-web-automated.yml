@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - 文档管理 - 电子书
-stargazers_count: 6782
-updated_at: '2026-12-14'
+stargazers_count: 6787
+updated_at: '2026-12-18'
 archived: false
 current_release:
   tag: v4.0.8
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 40
   2026-10: 2
   2026-11: 0
-  2026-12: 2
+  2026-12: 4

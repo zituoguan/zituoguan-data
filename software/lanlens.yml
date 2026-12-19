@@ -10,11 +10,11 @@ platforms:
 tags:
   - 网络工具
 stargazers_count: 154
-updated_at: '2026-12-14'
+updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: v1.7.0
-  published_at: '2026-12-06'
+  tag: v1.8.0
+  published_at: '2026-12-18'
 commit_history:
   2026-05: 137
   2026-06: 97
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 2
   2026-10: 10
   2026-11: 117
-  2026-12: 80
+  2026-12: 118

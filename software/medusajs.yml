@@ -9,12 +9,12 @@ tags:
   - 电子商务
 source_code_url: https://github.com/medusajs/medusa
 demo_url: https://next.medusajs.com/
-stargazers_count: 37750
-updated_at: '2026-12-17'
+stargazers_count: 37764
+updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: v2.24.3
-  published_at: '2026-12-17'
+  tag: v2.25.0
+  published_at: '2026-12-18'
 commit_history:
   2026-01: 152
   2026-02: 79
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 223
   2026-10: 236
   2026-11: 338
-  2026-12: 219
+  2026-12: 242

@@ -8,14 +8,14 @@ platforms:
   - Go
 tags:
   - 生成式人工智能（GenAI）
-stargazers_count: 2597
-updated_at: '2026-09-20'
+stargazers_count: 2596
+updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: v2.6.4
-  published_at: '2026-09-14'
+  tag: v2.7.2
+  published_at: '2026-12-18'
 commit_history:
   2026-09: 7
   2026-10: 0
   2026-11: 0
-  2026-12: 0
+  2026-12: 4
