@@ -34,3 +34,8 @@ steps:
         - https://codeberg.org/inventaire/inventaire # metadata stale due to update_metadata CI failures; remove after refresh
         - https://github.com/kibitzr/kibitzr # metadata stale due to update_metadata CI failures; remove after refresh
         - https://github.com/phpList/phplist3 # metadata stale due to update_metadata CI failures; remove after refresh
+        - https://github.com/kieraneglin/pinchflat # kept by upstream despite a stale last-update date
+        - https://github.com/farfalleflickan/cmyflix # kept by upstream despite a stale last-update date
+        - https://github.com/nskondratev/socks5-proxy-server # kept by upstream despite a stale last-update date
+        - https://github.com/alephdata/aleph # kept by upstream despite a stale last-update date
+        - https://github.com/Litlyx/litlyx # kept by upstream despite a stale last-update date
