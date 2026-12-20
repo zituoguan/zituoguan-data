@@ -10,12 +10,12 @@ tags:
   - 虚拟专用网络（VPN）
 source_code_url: https://github.com/firezone/firezone
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/firezone.webp
-stargazers_count: 9223
-updated_at: '2026-12-15'
+stargazers_count: 9224
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: headless-client-1.5.17
-  published_at: '2026-12-05'
+  tag: gui-client-1.5.23
+  published_at: '2026-12-16'
 commit_history:
   2026-01: 286
   2026-02: 308
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 485
   2026-10: 435
   2026-11: 609
-  2026-12: 229
+  2026-12: 295

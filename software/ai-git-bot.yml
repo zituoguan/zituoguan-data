@@ -1,7 +1,7 @@
 name: AI-Git-Bot
 website_url: https://gitbot.eu
 source_code_url: https://github.com/tmseidel/ai-git-bot/
-description: 面向 Git 仓库的 AI 工作流自动化——PR 审查、测试生成、问题细化、编码智能体、文档与翻译同步，支持 Gitea、GitHub、GitLab、Bitbucket 和 Azure DevOps。
+description: 面向 Git 仓库的 AI 工作流自动化，为 Gitea、GitHub、GitLab、Bitbucket 和 Azure DevOps 提供 PR 审查、测试生成、议题优化、编码智能体、文档与翻译同步。
 licenses:
   - MIT
 platforms:
@@ -12,13 +12,13 @@ tags:
   - 软件开发 - 测试
 depends_3rdparty: true
 icon_url: https://gitbot.eu/images/logo.png
-stargazers_count: 212
-updated_at: '2026-12-15'
+stargazers_count: 215
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: 1.35.0
-  published_at: '2026-12-15'
+  tag: 1.36.0
+  published_at: '2026-12-19'
 commit_history:
   2026-10: 240
   2026-11: 201
-  2026-12: 156
+  2026-12: 208

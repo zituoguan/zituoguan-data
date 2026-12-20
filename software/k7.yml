@@ -1,0 +1,22 @@
+name: K7
+website_url: https://github.com/kaybi-gh/K7
+description: 面向电影、剧集和音乐的媒体服务器，支持服务器间联邦、可选的社交功能（评论、历史、列表）、管理员默认配置与用户覆盖，以及原生 PostgreSQL 和 OIDC 支持。
+licenses:
+  - AGPL-3.0
+platforms:
+  - C#
+  - Docker
+tags:
+  - 流媒体 - 多媒体流媒体
+source_code_url: https://github.com/kaybi-gh/K7
+demo_url: https://k7.kaybi.dev
+stargazers_count: 365
+updated_at: '2026-12-19'
+archived: false
+current_release:
+  tag: v1.21.0
+  published_at: '2026-12-19'
+commit_history:
+  2026-10: 182
+  2026-11: 134
+  2026-12: 207

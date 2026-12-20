@@ -3,7 +3,7 @@ website_url: https://forgejo.org
 source_code_url: https://codeberg.org/forgejo/forgejo/
 description: 一款专注于扩展、联邦和隐私的轻量级软件锻造工具（基于 Gitea 的分支）。
 licenses:
-  - MIT
+  - AGPL-3.0
 platforms:
   - Docker
   - Go

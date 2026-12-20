@@ -1,5 +1,5 @@
 name: dayGLANCE
-website_url: https://dayglance.app
+website_url: https://www.glance-apps.com/apps/dayglance
 source_code_url: https://github.com/krelltunez/dayGLANCE
 description: 支持拖放时间块、收件箱、重复任务、习惯、例程、目标和项目以及番茄钟专注模式的日程规划工具，并支持 iCal 和 CalDAV 日历同步。数据保存在浏览器中，可选 WebDAV 或 GLANCEvault 同步。
 licenses:
@@ -10,9 +10,10 @@ platforms:
 tags:
   - 任务管理和待办清单
   - 日历和联系人
+demo_url: https://dayglance.app
 related_software_url: https://github.com/glance-apps/glance-vault
-stargazers_count: 208
-updated_at: '2026-12-15'
+stargazers_count: 209
+updated_at: '2026-12-20'
 archived: false
 current_release:
   tag: v5.20.0
@@ -24,4 +25,4 @@ commit_history:
   2026-09: 942
   2026-10: 825
   2026-11: 425
-  2026-12: 242
+  2026-12: 339
