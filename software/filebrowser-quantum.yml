@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 文件传输 - 基于 Web 的文件管理器
-stargazers_count: 9634
+stargazers_count: 9684
 updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v2.2.1-beta
-  published_at: '2026-12-09'
+  tag: v2.1.0-stable
+  published_at: '2026-11-24'
 commit_history:
   2026-05: 9
   2026-06: 5

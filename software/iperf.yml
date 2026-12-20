@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 网络工具
-stargazers_count: 8947
-updated_at: '2026-12-11'
+stargazers_count: 8952
+updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: 3.22.1
-  published_at: '2026-11-20'
+  tag: 3.22.2
+  published_at: '2026-12-18'
 commit_history:
   2026-05: 10
   2026-06: 9
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 16
   2026-10: 16
   2026-11: 21
-  2026-12: 5
+  2026-12: 9

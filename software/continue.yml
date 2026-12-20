@@ -9,11 +9,11 @@ platforms:
   - Docker
 tags:
   - AI 智能体
-stargazers_count: 36686
+stargazers_count: 36698
 updated_at: '2026-07-21'
 archived: false
 current_release:
-  tag: v2.1.0-vscode
+  tag: v2.0.0-vscode
   published_at: '2026-06-19'
 commit_history:
   2026-05: 0

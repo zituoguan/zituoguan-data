@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - 密码管理器
-stargazers_count: 88
-updated_at: '2026-12-15'
+stargazers_count: 89
+updated_at: '2026-12-18'
 archived: false
 current_release:
   tag: v1.18.0
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 41
   2026-10: 58
   2026-11: 60
-  2026-12: 29
+  2026-12: 32

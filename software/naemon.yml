@@ -9,7 +9,7 @@ tags:
   - 监控和状态页面
 source_code_url: https://github.com/naemon/naemon-core
 stargazers_count: 174
-updated_at: '2026-12-09'
+updated_at: '2026-12-18'
 archived: false
 current_release:
   tag: v1.6.0
@@ -23,5 +23,5 @@ commit_history:
   2026-09: 44
   2026-10: 20
   2026-11: 15
-  2026-12: 18
+  2026-12: 20
 source: awesome-sysadmin

@@ -8,8 +8,8 @@ platforms:
 tags:
   - 分布式文件系统
 source_code_url: https://github.com/LINBIT/drbd
-stargazers_count: 732
-updated_at: '2026-12-14'
+stargazers_count: 733
+updated_at: '2026-12-18'
 archived: false
 commit_history:
   2026-04: 78
@@ -20,5 +20,5 @@ commit_history:
   2026-09: 368
   2026-10: 154
   2026-11: 227
-  2026-12: 133
+  2026-12: 135
 source: awesome-sysadmin

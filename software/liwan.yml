@@ -15,8 +15,8 @@ stargazers_count: 240
 updated_at: '2026-12-16'
 archived: false
 current_release:
-  tag: liwan-v1.10.0-rc.0
-  published_at: '2026-12-12'
+  tag: liwan-v1.9.0
+  published_at: '2026-12-01'
 commit_history:
   2026-01: 15
   2026-02: 0

@@ -12,7 +12,7 @@ stargazers_count: 7206
 updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: '@evidence-dev/universal-sql@3.0.1'
+  tag: '@evidence-dev/evidence@40.1.8'
   published_at: '2026-02-06'
 commit_history:
   2026-01: 0

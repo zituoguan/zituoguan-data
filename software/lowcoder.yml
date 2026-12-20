@@ -8,8 +8,8 @@ platforms:
   - HTML
 tags:
   - 软件开发 - 低代码
-stargazers_count: 1627
-updated_at: '2026-12-15'
+stargazers_count: 1628
+updated_at: '2026-12-17'
 archived: false
 current_release:
   tag: 3.0.1
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 12
   2026-10: 54
   2026-11: 392
-  2026-12: 124
+  2026-12: 141

@@ -10,11 +10,11 @@ tags:
   - 软件开发 - 项目管理
 source_code_url: https://github.com/chocolatey/choco
 stargazers_count: 11581
-updated_at: '2026-12-10'
+updated_at: '2026-12-16'
 archived: false
 current_release:
-  tag: 1.4.9
-  published_at: '2026-12-08'
+  tag: 2.8.0
+  published_at: '2026-12-07'
 commit_history:
   2026-04: 11
   2026-05: 15
@@ -24,5 +24,5 @@ commit_history:
   2026-09: 7
   2026-10: 20
   2026-11: 34
-  2026-12: 12
+  2026-12: 13
 source: awesome-sysadmin

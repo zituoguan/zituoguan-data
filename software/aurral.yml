@@ -8,12 +8,12 @@ platforms:
   - JavaScript
 tags:
   - 流媒体 - 视频流媒体
-stargazers_count: 2844
-updated_at: '2026-12-15'
+stargazers_count: 2869
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: v3.4.1-nightly.20261215.1467
-  published_at: '2026-12-15'
+  tag: v3.4.1
+  published_at: '2026-12-18'
 commit_history:
   2026-05: 253
   2026-06: 19
@@ -21,4 +21,4 @@ commit_history:
   2026-09: 161
   2026-10: 334
   2026-11: 628
-  2026-12: 344
+  2026-12: 437

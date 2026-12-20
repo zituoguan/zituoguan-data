@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 文档管理
-stargazers_count: 3019
-updated_at: '2026-12-15'
+stargazers_count: 3026
+updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: '@eventcatalog/core@5.24.1'
-  published_at: '2026-12-15'
+  tag: '@eventcatalog/core@5.25.0'
+  published_at: '2026-12-18'
 commit_history:
   2026-05: 107
   2026-06: 50
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 67
   2026-10: 69
   2026-11: 69
-  2026-12: 33
+  2026-12: 41

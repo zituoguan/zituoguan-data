@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - 企业资源规划（ERP）
-stargazers_count: 12449
-updated_at: '2026-12-11'
+stargazers_count: 12480
+updated_at: '2026-12-17'
 archived: false
 current_release:
   tag: v1.8.0
@@ -20,5 +20,5 @@ commit_history:
   2026-07: 142
   2026-09: 181
   2026-10: 352
-  2026-11: 110
-  2026-12: 48
+  2026-11: 112
+  2026-12: 51

@@ -8,8 +8,8 @@ platforms:
 tags:
   - 包管理
 source_code_url: https://github.com/aptly-dev/aptly
-stargazers_count: 2894
-updated_at: '2026-12-12'
+stargazers_count: 2897
+updated_at: '2026-12-16'
 archived: false
 current_release:
   tag: v1.6.3
@@ -22,5 +22,5 @@ commit_history:
   2026-09: 4
   2026-10: 23
   2026-11: 77
-  2026-12: 5
+  2026-12: 30
 source: awesome-sysadmin

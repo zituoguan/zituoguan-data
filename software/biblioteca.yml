@@ -9,11 +9,11 @@ platforms:
 tags:
   - 物联网（IoT）
 stargazers_count: 88
-updated_at: '2026-12-14'
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: v0.18.0
-  published_at: '2026-10-23'
+  tag: v0.18.1
+  published_at: '2026-12-17'
 commit_history:
   2026-05: 10
   2026-06: 6
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 6
   2026-10: 11
   2026-11: 6
-  2026-12: 2
+  2026-12: 13
