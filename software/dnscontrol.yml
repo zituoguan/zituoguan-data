@@ -9,12 +9,12 @@ platforms:
 tags:
   - DNS - 控制面板与域名管理
 source_code_url: https://github.com/dnscontrol/dnscontrol
-stargazers_count: 4035
-updated_at: '2026-12-18'
+stargazers_count: 4038
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: v5.12.0
-  published_at: '2026-12-08'
+  tag: v5.13.0
+  published_at: '2026-12-19'
 commit_history:
   2026-04: 0
   2026-05: 117
@@ -24,5 +24,5 @@ commit_history:
   2026-09: 87
   2026-10: 76
   2026-11: 73
-  2026-12: 66
+  2026-12: 75
 source: awesome-sysadmin

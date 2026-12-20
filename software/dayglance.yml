@@ -12,7 +12,7 @@ tags:
   - 日历和联系人
 related_software_url: https://github.com/glance-apps/glance-vault
 stargazers_count: 209
-updated_at: '2026-12-18'
+updated_at: '2026-12-20'
 archived: false
 current_release:
   tag: v5.20.0
@@ -24,4 +24,4 @@ commit_history:
   2026-09: 942
   2026-10: 825
   2026-11: 425
-  2026-12: 324
+  2026-12: 339
