@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 密码管理器
-stargazers_count: 8767
-updated_at: '2026-12-19'
+stargazers_count: 8773
+updated_at: '2026-12-20'
 archived: false
 current_release:
-  tag: capd@4.1.4
-  published_at: '2026-12-19'
+  tag: capd@4.1.5
+  published_at: '2026-12-20'
 commit_history:
   2026-05: 54
   2026-06: 18
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 18
   2026-10: 10
   2026-11: 74
-  2026-12: 63
+  2026-12: 69

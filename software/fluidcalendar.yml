@@ -9,7 +9,7 @@ platforms:
 tags:
   - 日历和联系人
 stargazers_count: 1022
-updated_at: '2026-12-19'
+updated_at: '2026-12-20'
 archived: false
 current_release:
   tag: v1.5.0
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 3
   2026-10: 0
   2026-11: 0
-  2026-12: 8
+  2026-12: 9

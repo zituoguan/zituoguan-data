@@ -9,11 +9,11 @@ platforms:
 tags:
   - 通信 - 定制通信系统
 stargazers_count: 8350
-updated_at: '2026-12-14'
+updated_at: '2026-12-20'
 archived: false
 current_release:
-  tag: fizzy@5db0bce
-  published_at: '2026-12-14'
+  tag: fizzy@a56e6f4
+  published_at: '2026-12-20'
 commit_history:
   2026-05: 23
   2026-06: 21
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 56
   2026-10: 644
   2026-11: 119
-  2026-12: 18
+  2026-12: 21

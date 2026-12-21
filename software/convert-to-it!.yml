@@ -8,8 +8,8 @@ platforms:
   - TypeScript
 tags:
   - 文件传输 - 对象存储和文件服务器
-stargazers_count: 4273
-updated_at: '2026-12-19'
+stargazers_count: 4279
+updated_at: '2026-12-20'
 archived: false
 current_release:
   tag: latest
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 140
   2026-10: 101
   2026-11: 74
-  2026-12: 31
+  2026-12: 32
