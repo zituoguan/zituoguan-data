@@ -39,3 +39,4 @@ steps:
         - https://github.com/nskondratev/socks5-proxy-server # kept by upstream despite a stale last-update date
         - https://github.com/alephdata/aleph # kept by upstream despite a stale last-update date
         - https://github.com/Litlyx/litlyx # kept by upstream despite a stale last-update date
+        - https://github.com/TheNickOfTime/handbrake-web # kept by upstream despite a stale last-update date
