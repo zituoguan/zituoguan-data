@@ -9,7 +9,7 @@ platforms:
 tags:
   - 文件传输 - 对象存储和文件服务器
 stargazers_count: 1442
-updated_at: '2026-12-22'
+updated_at: '2026-12-23'
 archived: false
 current_release:
   tag: v1.19.3
@@ -20,4 +20,4 @@ commit_history:
   2026-07: 65
   2026-10: 200
   2026-11: 103
-  2026-12: 89
+  2026-12: 90

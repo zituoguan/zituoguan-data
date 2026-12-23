@@ -8,7 +8,7 @@ platforms:
 tags:
   - 日志管理
 source_code_url: https://github.com/fluent/fluentd
-stargazers_count: 13653
+stargazers_count: 13654
 updated_at: '2026-12-22'
 archived: false
 current_release:
@@ -23,5 +23,5 @@ commit_history:
   2026-09: 16
   2026-10: 36
   2026-11: 44
-  2026-12: 56
+  2026-12: 57
 source: awesome-sysadmin

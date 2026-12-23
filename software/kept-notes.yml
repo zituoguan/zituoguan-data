@@ -11,14 +11,14 @@ platforms:
 tags:
   - 任务管理和待办清单
   - 笔记工具
-stargazers_count: 673
+stargazers_count: 677
 updated_at: '2026-12-22'
 archived: false
 current_release:
-  tag: v1.9.11
-  published_at: '2026-12-16'
+  tag: v1.9.12
+  published_at: '2026-12-22'
 commit_history:
   2026-09: 18
   2026-10: 76
   2026-11: 105
-  2026-12: 143
+  2026-12: 144

@@ -8,8 +8,8 @@ platforms:
 tags:
   - DNS - 服务器
 source_code_url: https://github.com/coredns/coredns
-stargazers_count: 14527
-updated_at: '2026-12-19'
+stargazers_count: 14531
+updated_at: '2026-12-23'
 archived: false
 current_release:
   tag: v1.15.0
@@ -23,5 +23,5 @@ commit_history:
   2026-09: 82
   2026-10: 75
   2026-11: 57
-  2026-12: 59
+  2026-12: 63
 source: awesome-sysadmin
