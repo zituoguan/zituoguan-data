@@ -8,8 +8,8 @@ platforms:
 tags:
   - 服务发现
 source_code_url: https://github.com/etcd-io/etcd
-stargazers_count: 52770
-updated_at: '2026-12-18'
+stargazers_count: 52834
+updated_at: '2026-12-22'
 archived: false
 current_release:
   tag: v3.7.5
@@ -23,5 +23,5 @@ commit_history:
   2026-09: 62
   2026-10: 89
   2026-11: 129
-  2026-12: 78
+  2026-12: 83
 source: awesome-sysadmin

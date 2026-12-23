@@ -8,8 +8,8 @@ platforms:
 tags:
   - 控制面板
 source_code_url: https://github.com/cockpit-project/cockpit
-stargazers_count: 15547
-updated_at: '2026-12-18'
+stargazers_count: 15562
+updated_at: '2026-12-20'
 archived: false
 current_release:
   tag: '375'
@@ -23,5 +23,5 @@ commit_history:
   2026-09: 76
   2026-10: 118
   2026-11: 89
-  2026-12: 80
+  2026-12: 81
 source: awesome-sysadmin

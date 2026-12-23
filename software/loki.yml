@@ -8,8 +8,8 @@ platforms:
 tags:
   - 日志管理
 source_code_url: https://github.com/grafana/loki
-stargazers_count: 29625
-updated_at: '2026-12-18'
+stargazers_count: 29667
+updated_at: '2026-12-22'
 archived: false
 current_release:
   tag: v3.7.11
@@ -23,5 +23,5 @@ commit_history:
   2026-09: 355
   2026-10: 620
   2026-11: 447
-  2026-12: 246
+  2026-12: 257
 source: awesome-sysadmin

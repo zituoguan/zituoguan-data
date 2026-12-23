@@ -8,8 +8,8 @@ platforms:
   - Python
 tags:
   - 生成式人工智能（GenAI）
-stargazers_count: 157390
-updated_at: '2026-12-18'
+stargazers_count: 157442
+updated_at: '2026-12-23'
 archived: false
 current_release:
   tag: v1.14.1
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 282
   2026-10: 342
   2026-11: 372
-  2026-12: 142
+  2026-12: 144
