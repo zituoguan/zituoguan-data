@@ -1,7 +1,7 @@
 name: "Continuwuity"
 website_url: "https://continuwuity.org/"
 source_code_url: "https://forgejo.ellis.link/continuwuation/continuwuity"
-description: 社区驱动的 Matrix 家庭服务器，专注于用户体验和新功能（conduwuit 的延续，Conduit 的分支）。
+description: 社区驱动的 Matrix 主服务器，专注于用户体验。
 licenses:
   - Apache-2.0
 platforms:
@@ -9,6 +9,7 @@ platforms:
   - Docker
   - K8S
   - deb
+  - Nix
 tags:
   - 通信 - 定制通信系统
 icon_url: "https://cdn.jsdelivr.net/gh/selfhst/icons/webp/continuwuity.webp"

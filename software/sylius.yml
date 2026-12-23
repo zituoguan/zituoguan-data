@@ -9,12 +9,12 @@ tags:
   - 电子商务
 source_code_url: https://github.com/Sylius/Sylius
 demo_url: https://sylius.com/try/
-stargazers_count: 8584
-updated_at: '2026-12-17'
+stargazers_count: 8586
+updated_at: '2026-12-21'
 archived: false
 current_release:
-  tag: v2.3.5
-  published_at: '2026-12-17'
+  tag: v2.3.6
+  published_at: '2026-12-21'
 commit_history:
   2026-01: 91
   2026-02: 182
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 89
   2026-10: 95
   2026-11: 96
-  2026-12: 65
+  2026-12: 69
