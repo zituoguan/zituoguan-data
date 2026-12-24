@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 笔记工具
-stargazers_count: 13655
-updated_at: '2026-12-22'
+stargazers_count: 13662
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: '@doocs/md-cli@2.2.0'
-  published_at: '2026-12-22'
+  tag: '@doocs/md-cli@2.3.0'
+  published_at: '2026-12-23'
 commit_history:
   2026-05: 62
   2026-06: 116
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 24
   2026-10: 8
   2026-11: 35
-  2026-12: 43
+  2026-12: 48

@@ -10,8 +10,8 @@ tags:
   - 通信 - 电子邮件 - 完整解决方案
 source_code_url: https://github.com/anonaddy/anonaddy
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/anonaddy.webp
-stargazers_count: 4986
-updated_at: '2026-12-20'
+stargazers_count: 4987
+updated_at: '2026-12-23'
 archived: false
 current_release:
   tag: v1.7.5
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 2
   2026-10: 4
   2026-11: 2
-  2026-12: 7
+  2026-12: 9
