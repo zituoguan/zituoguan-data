@@ -1,6 +1,6 @@
 name: Libervia
 website_url: https://repos.goffi.org/libervia-web
-description: Salut à Toi的Web前端。
+description: Salut à Toi 的 Web 前端。
 licenses:
   - AGPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Diskover
 website_url: https://diskoverdata.com
 source_code_url: https://github.com/diskoverdata/diskover-community
-description: 全文搜索引擎和索引管理服务。
+description: 开源文件索引、搜索与数据分析引擎。
 licenses:
   - GPL-3.0
 platforms:

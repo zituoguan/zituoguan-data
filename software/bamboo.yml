@@ -1,6 +1,6 @@
 name: Bamboo
 website_url: https://www.atlassian.com/software/bamboo
-description: 持续集成服务器。
+description: Atlassian 的持续集成与持续部署服务器（专有软件）。
 licenses:
   - ⊘ Proprietary
 platforms:

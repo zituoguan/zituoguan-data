@@ -1,7 +1,7 @@
 name: Oxker
 website_url: https://github.com/mrjackwills/oxker
 source_code_url: https://github.com/mrjackwills/oxker
-description: 容器化部署和管理工具。 AI 驱动的智能应用和智能体平台。
+description: 在终端中查看和管理 Docker 容器的 TUI 工具。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Dbackup
 website_url: https://github.com/Skyfay/DBackup
 source_code_url: https://github.com/Skyfay/DBackup
-description: 数据库管理和 Web 管理界面。
+description: 面向数据库与文件的自托管备份自动化工具。
 licenses:
   - MIT
 platforms:

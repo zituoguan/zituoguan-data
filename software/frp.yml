@@ -1,7 +1,7 @@
 name: Frp
 website_url: https://github.com/fatedier/frp
 source_code_url: https://github.com/fatedier/frp
-description: VPN 连接和网络安全隧道工具。
+description: 将内网服务暴露到公网的高速反向代理工具。
 licenses:
   - MIT
 platforms:

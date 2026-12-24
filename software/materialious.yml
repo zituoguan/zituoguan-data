@@ -1,7 +1,7 @@
 name: Materialious
 website_url: https://materialio.us
 source_code_url: https://github.com/Materialious/Materialious
-description: 面向 YouTube 与 Invidious 的 Material Design 风格客户端。
+description: 面向 YouTube 与 Invidious 的 Material Design 风格前端客户端。
 licenses:
   - GPL-3.0
 platforms:

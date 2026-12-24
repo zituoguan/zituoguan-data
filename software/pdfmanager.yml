@@ -1,7 +1,7 @@
 name: Pdfmanager
 website_url: https://github.com/G0rsthir/pdfmanager
 source_code_url: https://github.com/G0rsthir/pdfmanager
-description: 文档管理和自动化处理平台。
+description: 简洁的 PDF 管理工具。
 licenses:
   - MIT
 platforms:

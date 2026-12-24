@@ -1,7 +1,7 @@
 name: Nexterm
 website_url: https://nexterm.dev
 source_code_url: https://github.com/gnmyt/Nexterm
-description: 远程桌面和服务器访问工具。
+description: 支持 SSH、VNC 与 RDP 的开源服务器管理软件。
 licenses:
   - GPL-3.0
 platforms:

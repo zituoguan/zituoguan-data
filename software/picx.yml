@@ -1,7 +1,7 @@
 name: Picx
 website_url: https://github.com/XPoet/picx
 source_code_url: https://github.com/XPoet/picx
-description: 照片管理和相册展示平台。
+description: 基于 GitHub 的在线图片托管与处理平台。
 licenses:
   - MIT
 platforms:

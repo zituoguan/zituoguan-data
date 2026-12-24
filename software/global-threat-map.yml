@@ -1,7 +1,7 @@
 name: Global Threat Map
 website_url: https://github.com/unicodeveloper/globalthreatmap
 source_code_url: https://github.com/unicodeveloper/globalthreatmap
-description: 地图和地理位置服务平台。
+description: 展示全球冲突、军事基地与地缘事件的交互式地图。
 licenses:
   - GPL-3.0
 platforms:

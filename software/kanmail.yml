@@ -1,7 +1,7 @@
 name: Kanmail
 website_url: https://github.com/Oxygem/Kanmail
 source_code_url: https://github.com/Oxygem/Kanmail
-description: 📥 将收件箱变成看板。
+description: 将收件箱变成看板的邮件客户端。
 licenses:
   - MIT
 platforms:

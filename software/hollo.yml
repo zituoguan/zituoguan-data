@@ -1,7 +1,7 @@
 name: Hollo
 website_url: https://docs.hollo.social/
 source_code_url: https://github.com/fedify-dev/hollo
-description: 集中式日志采集、分析和可视化平台。
+description: 联邦宇宙单用户微博软件。
 licenses:
   - GPL-3.0
 platforms:

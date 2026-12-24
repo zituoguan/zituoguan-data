@@ -1,7 +1,7 @@
 name: GitSave
 website_url: https://github.com/TimWitzdam/GitSave
 source_code_url: https://github.com/TimWitzdam/GitSave
-description: 日历和日程管理服务。
+description: 自托管的 Git 仓库备份工具。
 licenses:
   - Apache-2.0
 platforms:

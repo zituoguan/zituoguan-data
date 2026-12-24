@@ -1,7 +1,7 @@
 name: PigeonPod
 website_url: https://pigeonpod.cloud
 source_code_url: https://github.com/aizhimou/pigeon-pod
-description: 地图和地理位置服务平台。
+description: 将 YouTube 与 Bilibili 频道转为可订阅播客的自托管工具。
 licenses:
   - GPL-3.0
 platforms:

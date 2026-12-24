@@ -1,7 +1,7 @@
 name: Traefik Manager
 website_url: https://traefik-manager.xyzlab.dev/
 source_code_url: https://github.com/chr0nzz/traefik-manager
-description: 现代化反向代理和负载均衡器。
+description: Traefik 反向代理的自托管 Web 管理界面。
 licenses:
   - GPL-3.0
 platforms:

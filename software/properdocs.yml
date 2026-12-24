@@ -1,7 +1,7 @@
 name: ProperDocs
 website_url: https://properdocs.org/
 source_code_url: https://github.com/ProperDocs/properdocs
-description: 知识库和文档管理平台。
+description: 基于 Markdown 的静态文档站点生成工具。
 licenses:
   - GPL-3.0
 platforms:

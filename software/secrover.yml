@@ -1,7 +1,7 @@
 name: Secrover
 website_url: https://secrover.org
 source_code_url: https://github.com/Secrover/Secrover
-description: 工单管理和 Helpdesk 客服系统。
+description: 生成可执行安全审计报告的开源工具。
 licenses:
   - GPL-3.0
 platforms:

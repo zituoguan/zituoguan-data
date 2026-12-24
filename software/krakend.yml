@@ -1,7 +1,7 @@
 name: KrakenD
 website_url: https://www.krakend.io
 source_code_url: https://github.com/krakend/krakend-ce
-description: HTTP 反向代理和流量管理工具。
+description: 高性能无状态 API 网关。
 licenses:
   - GPL-3.0
 platforms:

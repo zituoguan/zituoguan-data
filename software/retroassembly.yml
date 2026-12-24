@@ -1,7 +1,7 @@
 name: RetroAssembly
 website_url: https://retroassembly.com
 source_code_url: https://github.com/arianrhodsandlot/retroassembly
-description: 游戏服务器托管和管理平台。
+description: 在浏览器中运行的个人复古游戏收藏柜。
 licenses:
   - GPL-3.0
 platforms:

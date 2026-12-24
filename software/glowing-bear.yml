@@ -1,6 +1,6 @@
 name: Glowing Bear
 website_url: https://github.com/glowing-bear/glowing-bear
-description: WeeChat的Web前端。
+description: WeeChat 的 Web 前端。
 licenses:
   - GPL-3.0
 platforms:

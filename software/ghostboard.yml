@@ -1,7 +1,7 @@
 name: Ghostboard
 website_url: https://github.com/jon6fingrs/ghostboard
 source_code_url: https://github.com/jon6fingrs/ghostboard
-description: 内容管理和网站建设平台。
+description: 通过 Web 或命令行在设备间快速分享文本的小工具。
 licenses:
   - MIT
 platforms:

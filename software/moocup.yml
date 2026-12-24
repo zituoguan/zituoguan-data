@@ -1,7 +1,7 @@
 name: Moocup
 website_url: https://github.com/jellydeck/moocup
 source_code_url: https://github.com/jellydeck/moocup
-description: 食谱管理和餐食规划工具。
+description: 快速生成精美产品截图的工具。
 licenses:
   - GPL-3.0
 platforms:

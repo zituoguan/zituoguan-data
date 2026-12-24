@@ -1,7 +1,7 @@
 name: Mbin
 website_url: https://joinmbin.org
 source_code_url: https://github.com/MbinOrg/mbin
-description: 集中式日志采集、分析和可视化平台。
+description: 联邦式内容聚合、讨论与微博平台。
 licenses:
   - GPL-3.0
 platforms:

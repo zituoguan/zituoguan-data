@@ -1,7 +1,7 @@
 name: Vykar
 website_url: https://vykar.borgbase.com
 source_code_url: https://github.com/borgbase/vykar
-description: 数据备份和恢复工具。
+description: 使用 Rust 编写的高效加密备份工具，提供桌面应用、CLI 与调度器。
 licenses:
   - GPL-3.0
 platforms:

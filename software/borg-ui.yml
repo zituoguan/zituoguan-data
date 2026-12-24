@@ -1,7 +1,7 @@
 name: Borg UI
 website_url: https://docs.borgui.com
 source_code_url: https://github.com/karanhudia/borg-ui
-description: 数据备份和恢复工具。
+description: Borg Backup 的 Web 界面，用于创建、计划和恢复备份。
 licenses:
   - GPL-3.0
 platforms:

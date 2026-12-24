@@ -1,7 +1,7 @@
 name: Atria
 website_url: https://atria.gg
 source_code_url: https://github.com/thesubtleties/atria
-description: VPN 和网络安全连接工具。
+description: 面向虚拟与混合活动的管理平台，支持实时社交与会议安排。
 licenses:
   - Apache-2.0
 platforms:

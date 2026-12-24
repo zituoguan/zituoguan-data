@@ -1,6 +1,6 @@
 name: Appwrite
 website_url: https://appwrite.io
-description: 为 Web、本地和移动开发人员提供的端到端后端服务器 🚀。
+description: 面向 Web、移动和原生应用的后端开发平台。
 licenses:
   - BSD-3-Clause
 platforms:

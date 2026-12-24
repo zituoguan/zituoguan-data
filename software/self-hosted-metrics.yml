@@ -1,7 +1,7 @@
 name: Self-Hosted Metrics
 website_url: https://self-hosted-metrics.com
 source_code_url: https://github.com/kOlapsis/shm
-description: 服务器和服务的实时监控与状态检测平台。
+description: 面向自托管软件的隐私优先遥测方案。
 licenses:
   - GPL-3.0
 platforms:

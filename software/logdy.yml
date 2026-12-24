@@ -1,7 +1,7 @@
 name: Logdy
 website_url: https://logdy.dev
 source_code_url: https://github.com/logdyhq/logdy-core
-description: 集中式日志采集、分析和可视化平台。
+description: 带 Web 界面的实时日志查看工具。
 licenses:
   - Apache-2.0
 platforms:

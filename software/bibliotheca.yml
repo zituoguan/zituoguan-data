@@ -1,7 +1,7 @@
 name: Bibliotheca
 website_url: https://github.com/pickles4evaaaa/bibliotheca
 source_code_url: https://github.com/pickles4evaaaa/bibliotheca
-description: 照片管理和相册展示平台。
+description: 记录阅读习惯并可视化个人书库的自托管应用。
 licenses:
   - MIT
 platforms:

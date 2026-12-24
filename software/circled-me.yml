@@ -1,7 +1,7 @@
 name: circled.me
 website_url: https://circled.me
 source_code_url: https://github.com/circled-me/server
-description: 即时通讯和社交平台。
+description: 支持视频通话、聊天与照片分享的自托管社区服务器。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Homelab Monitor
 website_url: https://github.com/SikamikanikoBG/homelab-monitor
 source_code_url: https://github.com/SikamikanikoBG/homelab-monitor
-description: 服务器和服务的实时监控与状态检测平台。
+description: 单容器家庭实验室仪表板，监控 GPU、Docker、系统与能耗。
 licenses:
   - MIT
 platforms:

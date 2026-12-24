@@ -1,7 +1,7 @@
 name: Youlag
 website_url: https://github.com/civilblur/youlag
 source_code_url: https://github.com/civilblur/youlag
-description: RSS 订阅和新闻阅读器。
+description: 为 FreshRSS 提供 YouTube 风格浏览体验的扩展。
 licenses:
   - GPL-3.0
 platforms:

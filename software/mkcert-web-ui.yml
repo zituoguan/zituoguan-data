@@ -1,7 +1,7 @@
 name: mkcert Web UI
 website_url: https://github.com/jeffcaldwellca/mkcertWeb
 source_code_url: https://github.com/jeffcaldwellca/mkcertWeb
-description: 工单管理和 Helpdesk 客服系统。
+description: mkcert 的 Web 界面，用于生成和管理本地可信 SSL 证书。
 licenses:
   - GPL-3.0
 platforms:

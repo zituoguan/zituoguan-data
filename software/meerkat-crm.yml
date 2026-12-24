@@ -1,7 +1,7 @@
 name: Meerkat CRM
 website_url: https://fbuchner.github.io/meerkat-crm/
 source_code_url: https://github.com/fbuchner/meerkat-crm
-description: 客户关系和销售管理平台。
+description: 面向个人生活的人脉与联系人管理工具。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Notifuse
 website_url: https://www.notifuse.com
 source_code_url: https://github.com/Notifuse/notifuse
-description: 文件传输和共享工具。 AI 驱动的智能应用和智能体平台。
+description: 自托管的邮件营销与事务邮件平台，支持可视化编辑器。
 licenses:
   - GPL-3.0
 platforms:

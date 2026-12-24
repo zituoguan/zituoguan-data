@@ -1,7 +1,7 @@
 name: Mind Map
 website_url: https://github.com/wanglin2/mind-map
 source_code_url: https://github.com/wanglin2/mind-map
-description: 地图和地理信息服务平台。
+description: 功能强大的思维导图应用。
 licenses:
   - MIT
 platforms:

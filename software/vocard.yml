@@ -1,7 +1,7 @@
 name: Vocard
 website_url: https://vocard.xyz
 source_code_url: https://github.com/ChocoMeow/Vocard
-description: 即时通讯和社交平台。
+description: 支持 YouTube、SoundCloud 等来源的 Discord 音乐机器人。
 licenses:
   - GPL-3.0
 platforms:

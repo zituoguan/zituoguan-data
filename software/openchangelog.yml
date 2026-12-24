@@ -1,7 +1,7 @@
 name: Openchangelog
 website_url: https://openchangelog.com
 source_code_url: https://github.com/JonasHiltl/openchangelog
-description: 集中式日志采集、分析和可视化平台。
+description: 易于配置和自托管的更新日志网站。
 licenses:
   - GPL-3.0
 platforms:

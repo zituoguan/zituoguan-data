@@ -1,7 +1,7 @@
 name: Ocrmypdf
 website_url: https://github.com/ocrmypdf/OCRmyPDF
 source_code_url: https://github.com/ocrmypdf/OCRmyPDF
-description: 客户关系和销售管理平台。
+description: 为扫描版 PDF 添加可搜索 OCR 文本层的工具。
 licenses:
   - MIT
 platforms:

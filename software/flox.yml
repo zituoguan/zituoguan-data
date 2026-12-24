@@ -1,7 +1,7 @@
 name: Flox
 website_url: https://simounet.github.io/flox/
 source_code_url: https://github.com/Simounet/flox
-description: Flox 是一个自托管的  应用。
+description: 自托管的电影、剧集和动漫追踪清单。
 licenses:
   - GPL-3.0
 platforms:

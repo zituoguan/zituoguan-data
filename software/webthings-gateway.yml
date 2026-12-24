@@ -1,6 +1,6 @@
 name: WebThings Gateway
 website_url: https://webthings.io/gateway/
-description: Web of Things 的实现，包括 WebThings Gateway 和 WebThings Framework。
+description: Web of Things 网关实现，用于连接和管理智能设备。
 licenses:
   - MPL-2.0
 platforms:

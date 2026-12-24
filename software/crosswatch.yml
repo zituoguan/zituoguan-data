@@ -1,7 +1,7 @@
 name: CrossWatch
 website_url: https://wiki.crosswatch.app
 source_code_url: https://github.com/cenodude/CrossWatch
-description: 服务器和服务的实时监控与状态检测平台。
+description: 在媒体服务器、代理与追踪器之间同步观影记录与评分。
 licenses:
   - GPL-3.0
 platforms:

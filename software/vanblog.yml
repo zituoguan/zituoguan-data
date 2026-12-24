@@ -1,7 +1,7 @@
 name: Vanblog
 website_url: https://github.com/Mereithhh/vanblog
 source_code_url: https://github.com/Mereithhh/vanblog
-description: 内容管理和网站建设平台。
+description: AI 原生的开源博客与无头 CMS。
 licenses:
   - MIT
 platforms:

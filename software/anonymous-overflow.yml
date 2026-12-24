@@ -1,7 +1,7 @@
 name: Anonymous Overflow
 website_url: https://aohub.httpjames.space
 source_code_url: https://github.com/httpjamesm/AnonymousOverflow
-description: HTTP 反向代理和流量管理工具。
+description: 隐私友好的 StackOverflow 前端代理。
 licenses:
   - GPL-3.0
 platforms:

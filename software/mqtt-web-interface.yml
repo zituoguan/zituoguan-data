@@ -1,7 +1,7 @@
 name: MQTT Web Interface
 website_url: https://github.com/terdia/mqttui
 source_code_url: https://github.com/terdia/mqttui
-description: 物联网设备和智能家居管理平台。
+description: 轻量的 MQTT 实时数据可视化 Web 界面。
 licenses:
   - GPL-3.0
 platforms:

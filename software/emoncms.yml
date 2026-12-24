@@ -1,7 +1,7 @@
 name: Emoncms
 website_url: https://emoncms.org
 source_code_url: https://github.com/emoncms/emoncms
-description: 集中式日志采集、分析和可视化平台。
+description: 用于记录和可视化能源、温度等环境数据的 Web 应用。
 licenses:
   - GPL-3.0
 platforms:

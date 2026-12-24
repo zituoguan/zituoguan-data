@@ -1,7 +1,7 @@
 name: Redisinsight
 website_url: https://github.com/RedisInsight/RedisInsight
 source_code_url: https://github.com/RedisInsight/RedisInsight
-description: 数据库管理和 Web 管理界面。
+description: Redis 官方图形化管理工具。
 licenses:
   - MIT
 platforms:

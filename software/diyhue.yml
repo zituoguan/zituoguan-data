@@ -1,7 +1,7 @@
 name: diyHue
 website_url: https://diyhue.org/
 source_code_url: https://github.com/diyhue/diyHue
-description: 智能家居和物联网设备管理平台。
+description: 模拟 Philips Hue 桥接器的自托管智能灯光控制项目。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Authgear
 website_url: https://www.authgear.com
 source_code_url: https://github.com/authgear/authgear-server
-description: 身份认证和访问控制解决方案。
+description: 开源身份认证平台，支持通行密钥、SSO、MFA 与无密码登录。
 licenses:
   - GPL-3.0
 platforms:

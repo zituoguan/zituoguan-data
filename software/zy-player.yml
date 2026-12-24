@@ -1,7 +1,7 @@
 name: Zy Player
 website_url: https://github.com/Hunlongyu/ZY-Player
 source_code_url: https://github.com/Hunlongyu/ZY-Player
-description: 游戏服务器托管和管理工具。
+description: 跨平台桌面视频资源播放器。
 licenses:
   - MIT
 platforms:

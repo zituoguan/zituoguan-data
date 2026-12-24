@@ -1,7 +1,7 @@
 name: Nextcloud Office
 website_url: https://nextcloud.com/collaboraonline
 source_code_url: https://github.com/nextcloud/richdocuments
-description: 自托管私有云存储和协作平台，支持文件同步和共享。
+description: Nextcloud 的 Collabora Online 在线办公集成。
 licenses:
   - GPL-3.0
 platforms:

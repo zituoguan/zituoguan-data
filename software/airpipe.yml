@@ -1,7 +1,7 @@
 name: AirPipe
 website_url: https://airpipe.sanyamgarg.com
 source_code_url: https://github.com/Sanyam-G/Airpipe
-description: 文件传输和共享工具。 AI 驱动的智能应用和智能体平台。
+description: 通过扫码在终端与设备间端到端加密传输文件的工具。
 licenses:
   - GPL-3.0
 platforms:

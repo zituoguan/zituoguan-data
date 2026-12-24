@@ -1,7 +1,7 @@
 name: html2rss
 website_url: https://html2rss.github.io/web-application/
 source_code_url: https://github.com/html2rss/html2rss-web
-description: RSS 订阅和新闻阅读器。
+description: 将几乎任意网站转换为 RSS 订阅源的工具。
 licenses:
   - GPL-3.0
 platforms:

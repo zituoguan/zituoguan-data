@@ -1,7 +1,7 @@
 name: Atuin
 website_url: https://atuin.sh
 source_code_url: https://github.com/atuinsh/atuin
-description: 多设备文件同步和分发工具。
+description: 可跨设备同步和搜索 Shell 历史与 AI 会话记录的工具。
 licenses:
   - GPL-3.0
 platforms:

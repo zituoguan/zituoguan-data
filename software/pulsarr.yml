@@ -1,7 +1,7 @@
 name: Pulsarr
 website_url: https://jamcalli.github.io/Pulsarr/
 source_code_url: https://github.com/jamcalli/Pulsarr
-description: 服务器和服务的监控与告警平台。
+description: 实时监控 Plex 观看列表并与 Sonarr/Radarr 联动获取内容的工具。
 licenses:
   - GPL-3.0
 platforms:

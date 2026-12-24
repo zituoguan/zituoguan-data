@@ -1,7 +1,7 @@
 name: Bulwark
 website_url: https://bulwarkmail.org
 source_code_url: https://github.com/bulwarkmail/webmail
-description: JMAP Webmail built for the 21st Century. A 现代化, 自托管 email 客户端 for Stalwart Mail 服务器 powered by the JMAP protocol. Email, 日历, contacts and 文件. 快速, 私有, and 开源.
+description: 面向 Stalwart Mail 的自托管 JMAP Web 邮件客户端，支持邮件、日历、联系人和文件。
 licenses:
   - GPL-3.0
 platforms:

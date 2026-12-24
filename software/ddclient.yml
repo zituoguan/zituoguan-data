@@ -1,7 +1,7 @@
 name: ddclient
 website_url: https://ddclient.net
 source_code_url: https://github.com/ddclient/ddclient
-description: DNS 管理和域名解析工具。
+description: 为多种动态 DNS 服务更新域名记录的客户端。
 licenses:
   - GPL-3.0
 platforms:

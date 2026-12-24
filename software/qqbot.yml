@@ -1,7 +1,7 @@
 name: Qqbot
 website_url: https://github.com/sliverp/qqbot
 source_code_url: https://github.com/sliverp/qqbot
-description: 企业资源规划和业务管理平台。
+description: QQ 机器人服务。
 licenses:
   - MIT
 platforms:

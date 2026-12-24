@@ -1,7 +1,7 @@
 name: Immich Drop
 website_url: https://github.com/Nasogaa/immich-drop
 source_code_url: https://github.com/Nasogaa/immich-drop
-description: 身份认证和访问控制解决方案。
+description: 无需登录即可向 Immich 服务器收集照片和视频的小工具。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Meet
 website_url: https://visio.numerique.gouv.fr
 source_code_url: https://github.com/suitenumerique/meet
-description: 即时通讯和社交平台。
+description: 基于 LiveKit 的开源视频会议应用。
 licenses:
   - GPL-3.0
 platforms:

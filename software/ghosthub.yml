@@ -1,7 +1,7 @@
 name: Ghosthub
 website_url: https://github.com/BleedingXiko/GhostHub
 source_code_url: https://github.com/BleedingXiko/GhostHub
-description: 内容管理和网站建设平台。
+description: 面向树莓派的本地媒体中心，支持流媒体、投屏与私有存储。
 licenses:
   - MIT
 platforms:

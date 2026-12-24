@@ -1,7 +1,7 @@
 name: Kerkerker
 website_url: https://github.com/unilei/kerkerker
 source_code_url: https://github.com/unilei/kerkerker
-description: 🎬 这是壳儿 - 影视聚合平台 - 豆瓣集成/多源切换/智能匹配 | Next.js + TypeScript | Docker 部署 | Vercel 部署。
+description: 影视聚合平台，支持豆瓣集成、多播放源切换与智能匹配。
 licenses:
   - MIT
 platforms:

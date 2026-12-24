@@ -1,7 +1,7 @@
 name: Ignidash
 website_url: https://ignidash.com
 source_code_url: https://github.com/schelskedevco/ignidash
-description: 个人或企业财务管理和预算工具。
+description: 开源的 AI 个人财务长期规划工具。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Melody Auth
 website_url: https://auth.valuemelody.com/
 source_code_url: https://github.com/ValueMelody/melody-auth
-description: 身份认证和访问控制解决方案。
+description: 面向 Cloudflare Workers 与 Node.js 的 OAuth 与身份认证系统。
 licenses:
   - GPL-3.0
 platforms:

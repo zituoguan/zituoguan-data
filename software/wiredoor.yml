@@ -1,7 +1,7 @@
 name: Wiredoor
 website_url: https://www.wiredoor.net
 source_code_url: https://github.com/wiredoor/wiredoor
-description: VPN 和网络安全连接工具。
+description: 自托管的内网穿透与反向代理平台，用于安全暴露私有网络中的服务。
 licenses:
   - GPL-3.0
 platforms:

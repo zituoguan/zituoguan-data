@@ -1,7 +1,7 @@
 name: ZaneOps
 website_url: https://zaneops.dev
 source_code_url: https://github.com/zane-ops/zane-ops
-description: 数据库管理和查询工具。
+description: 自托管 PaaS 平台，用于部署 Web 应用、数据库和静态站点。
 licenses:
   - GPL-3.0
 platforms:

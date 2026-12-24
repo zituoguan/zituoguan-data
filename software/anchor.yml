@@ -1,7 +1,7 @@
 name: Anchor
 website_url: https://github.com/ZhFahim/anchor
 source_code_url: https://github.com/ZhFahim/anchor
-description: Offline first, self hostable 笔记 taking application。
+description: 离线优先、可自托管的笔记应用。
 licenses:
   - GPL-3.0
 platforms:

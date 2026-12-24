@@ -1,7 +1,7 @@
 name: Rackpad
 website_url: https://rackpad.net
 source_code_url: https://github.com/Kobii-git/rackpad
-description: IT 资产和库存管理平台。
+description: 面向家庭实验室的机架、设备、端口、线缆与 IPAM 资产管理工具。
 licenses:
   - GPL-3.0
 platforms:

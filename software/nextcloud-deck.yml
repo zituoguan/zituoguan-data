@@ -1,7 +1,7 @@
 name: Nextcloud Deck
 website_url: https://apps.nextcloud.com/apps/deck
 source_code_url: https://github.com/nextcloud/deck
-description: 自托管私有云存储和协作平台，支持文件同步和共享。
+description: Nextcloud 的看板式项目与个人任务管理应用。
 licenses:
   - GPL-3.0
 platforms:

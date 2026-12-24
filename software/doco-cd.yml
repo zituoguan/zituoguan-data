@@ -1,7 +1,7 @@
 name: Doco-CD
 website_url: https://github.com/kimdre/doco-cd
 source_code_url: https://github.com/kimdre/doco-cd
-description: 容器化部署和管理工具。
+description: 基于 Docker Compose 的持续部署工具。
 licenses:
   - GPL-3.0
 platforms:

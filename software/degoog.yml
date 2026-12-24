@@ -1,7 +1,7 @@
 name: degoog
 website_url: https://github.com/degoog-org/degoog
 source_code_url: https://github.com/degoog-org/degoog
-description: 全文搜索引擎和索引管理服务。
+description: 聚合多个搜索源并支持插件扩展的搜索引擎。
 licenses:
   - GPL-3.0
 platforms:

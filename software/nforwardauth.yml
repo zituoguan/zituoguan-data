@@ -1,7 +1,7 @@
 name: nforwardauth
 website_url: https://github.com/nosduco/nforwardauth
 source_code_url: https://github.com/nosduco/nforwardauth
-description: 身份认证和访问控制解决方案。
+description: 面向 Traefik、Caddy、Nginx 等反向代理的轻量前置认证服务。
 licenses:
   - GPL-3.0
 platforms:

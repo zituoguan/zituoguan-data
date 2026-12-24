@@ -1,7 +1,7 @@
 name: Sqliteviz
 website_url: https://github.com/lana-k/sqliteviz
 source_code_url: https://github.com/lana-k/sqliteviz
-description: 数据库管理和 Web 管理界面。
+description: 在浏览器中离线运行 SQL 并可视化数据的工具。
 licenses:
   - MIT
 platforms:

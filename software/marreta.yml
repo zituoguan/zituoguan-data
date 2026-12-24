@@ -1,7 +1,7 @@
 name: Marreta
 website_url: https://marreta.link
 source_code_url: https://github.com/manualdousuario/marreta
-description: 网址缩短和链接管理服务。
+description: 去除网页付费墙与干扰元素、便于阅读的工具。
 licenses:
   - GPL-3.0
 platforms:

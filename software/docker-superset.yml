@@ -1,7 +1,7 @@
 name: Docker Superset
 website_url: https://github.com/amancevice/docker-superset
 source_code_url: https://github.com/amancevice/docker-superset
-description: Airbnb Superset 的 Docker 镜像。
+description: Apache Superset 的 Docker 镜像。
 licenses:
   - MIT
 platforms:

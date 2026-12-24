@@ -1,7 +1,7 @@
 name: Rauthy
 website_url: https://sebadob.github.io/rauthy/
 source_code_url: https://github.com/sebadob/rauthy
-description: 身份认证和访问控制解决方案。
+description: 基于 OpenID Connect、OAuth 2 和 PAM 的单点登录与身份访问管理平台。
 licenses:
   - GPL-3.0
 platforms:

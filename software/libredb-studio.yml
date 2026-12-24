@@ -1,7 +1,7 @@
 name: LibreDB Studio
 website_url: https://libredb.org
 source_code_url: https://github.com/libredb/libredb-studio
-description: 基于浏览器的 SQL IDE，支持 PostgreSQL、MySQL、Oracle、SQL Server、MongoDB、Redis、ClickHouse、DuckDB 等，具备 SSO、审计跟踪、ER 图和可选的自带模型密钥 AI 辅助（DataGrip、DBeaver、CloudBeaver 的替代品）。
+description: 基于浏览器的 SQL IDE，支持 PostgreSQL、MySQL、Oracle、SQL Server、MongoDB、Redis 等多种数据库，可作为 DataGrip、DBeaver 的替代品。
 licenses:
   - MIT
 platforms:

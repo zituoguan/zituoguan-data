@@ -1,6 +1,6 @@
 name: Designate
 website_url: https://wiki.openstack.org/wiki/Designate
-description: OpenStack 的 DNSaaS 服务。
+description: OpenStack 的 DNS 即服务组件。
 licenses:
   - Apache-2.0
 platforms:

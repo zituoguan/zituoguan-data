@@ -1,7 +1,7 @@
 name: Hauk
 website_url: https://github.com/bilde2910/Hauk
 source_code_url: https://github.com/bilde2910/Hauk
-description: Hauk 是一个自托管的  应用。
+description: 开源的实时位置共享服务。
 licenses:
   - MIT
 platforms:

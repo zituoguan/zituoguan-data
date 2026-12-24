@@ -1,7 +1,7 @@
 name: Nginxwebui
 website_url: https://github.com/cym1102/nginxWebUI
 source_code_url: https://github.com/cym1102/nginxWebUI
-description: HTTP 反向代理和流量管理工具。
+description: 通过 Web 页面配置和管理 Nginx 的工具。
 licenses:
   - MIT
 platforms:

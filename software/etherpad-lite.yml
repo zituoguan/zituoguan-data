@@ -1,7 +1,7 @@
 name: Etherpad Lite
 website_url: https://github.com/ether/etherpad-lite
 source_code_url: https://github.com/ether/etherpad-lite
-description: 企业资源规划和业务管理平台。
+description: 实时协作的在线文档编辑器。
 licenses:
   - MIT
 platforms:

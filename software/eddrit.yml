@@ -1,7 +1,7 @@
 name: eddrit
 website_url: https://eddrit.com
 source_code_url: https://github.com/corenting/eddrit
-description: 健康数据和健身活动追踪工具。
+description: 轻量的 Reddit 替代前端。
 licenses:
   - GPL-3.0
 platforms:

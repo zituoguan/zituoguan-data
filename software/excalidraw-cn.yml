@@ -1,7 +1,7 @@
 name: Excalidraw Cn
 website_url: https://github.com/korbinzhao/excalidraw-cn
 source_code_url: https://github.com/korbinzhao/excalidraw-cn
-description: 图表、流程图和白板绘制工具。
+description: 支持中文手写与多画布的 Excalidraw 白板工具。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Frigate-Notify
 website_url: https://frigate-notify.0x2142.com/
 source_code_url: https://github.com/0x2142/frigate-notify
-description: 日历、联系人和日程管理服务。
+description: 为 Frigate NVR 提供事件通知的工具。
 licenses:
   - Apache-2.0
 platforms:

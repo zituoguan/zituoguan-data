@@ -1,7 +1,7 @@
 name: Ispy
 website_url: https://github.com/ispysoftware/iSpy
 source_code_url: https://github.com/ispysoftware/iSpy
-description: 开源 surveillance software。
+description: 开源视频监控软件。
 licenses:
   - MIT
 platforms:

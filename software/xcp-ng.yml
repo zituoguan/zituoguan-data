@@ -1,6 +1,6 @@
 name: XCP-ng
 website_url: https://www.xcp-ng.org/
-description: 基于 Xen Source 和 Citrix® Hypervisor（前 XenServer）的虚拟化平台。
+description: 基于 Xen 的虚拟化平台（XenServer/Citrix Hypervisor 的分支）。
 licenses:
   - GPL-2.0
 platforms:

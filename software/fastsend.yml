@@ -1,7 +1,7 @@
 name: Fastsend
 website_url: https://github.com/ShouChenICU/FastSend
 source_code_url: https://github.com/ShouChenICU/FastSend
-description: 点对点文件传输和共享工具。
+description: 基于 WebRTC 的点对点文件传输与目录同步工具。
 licenses:
   - MIT
 platforms:

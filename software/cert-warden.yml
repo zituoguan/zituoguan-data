@@ -1,7 +1,7 @@
 name: Cert Warden
 website_url: https://www.certwarden.com/
 source_code_url: https://github.com/gregtwallace/certwarden
-description: 工单管理和 Helpdesk 客服系统。
+description: 集中式 ACME 客户端，为证书使用方提供统一签发与分发 API。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: 8mb.local
 website_url: https://8mb.campuscal.tech/
 source_code_url: https://github.com/JMS1717/8mb.local
-description: 身份认证和访问控制解决方案。
+description: 本地自托管的视频压缩 Web 界面，适合将视频压缩到指定大小。
 licenses:
   - GPL-3.0
 platforms:

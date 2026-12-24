@@ -1,6 +1,6 @@
 name: CUPS
 website_url: https://www.cups.org/
-description: CUPS（Common Unix Print System）使用Internet Printing Protocol（IPP）支持打印到本地和网络打印机。
+description: 通用 Unix 打印系统，支持通过 IPP 协议使用本地和网络打印机。
 licenses:
   - GPL-2.0
 platforms:

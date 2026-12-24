@@ -1,7 +1,7 @@
 name: Briefing
 website_url: https://brie.fi/ng
 source_code_url: https://github.com/holtwick/briefing
-description: 即时通讯和社交平台。
+description: 安全的点对点视频群聊工具。
 licenses:
   - Apache-2.0
 platforms:

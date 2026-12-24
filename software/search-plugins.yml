@@ -1,7 +1,7 @@
 name: Search Plugins
 website_url: https://github.com/qbittorrent/search-plugins
 source_code_url: https://github.com/qbittorrent/search-plugins
-description: 全文搜索引擎和索引管理服务。
+description: qBittorrent 搜索功能的插件集合。
 licenses:
   - MIT
 platforms:

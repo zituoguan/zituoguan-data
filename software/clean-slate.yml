@@ -1,7 +1,7 @@
 name: Clean Slate
 website_url: https://cleanslate.sh
 source_code_url: https://github.com/successible/cleanslate
-description: ☀️ 不设评判地记录饮食。
+description: 无压力记录饮食的健康追踪应用。
 licenses:
   - GPL-3.0
 platforms:

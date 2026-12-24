@@ -1,7 +1,7 @@
 name: Spacepad
 website_url: https://spacepad.io
 source_code_url: https://github.com/magweter/spacepad
-description: 视频会议和远程协作平台。
+description: 注重隐私的会议室显示屏应用。
 licenses:
   - GPL-3.0
 platforms:

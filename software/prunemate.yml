@@ -1,7 +1,7 @@
 name: PruneMate
 website_url: https://prunemate.org
 source_code_url: https://github.com/anoniemerd/PruneMate
-description: 容器化部署和管理工具。
+description: 按计划清理 Docker 镜像与资源的工具。
 licenses:
   - GPL-3.0
 platforms:

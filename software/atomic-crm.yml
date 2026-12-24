@@ -1,7 +1,7 @@
 name: Atomic CRM
 website_url: https://http://marmelab.com/atomic-crm/
 source_code_url: https://github.com/marmelab/atomic-crm
-description: 客户关系和销售管理平台。
+description: 基于 React 与 Supabase 构建的全功能 CRM。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Middleware Manager
 website_url: https://github.com/hhftechnology/middleware-manager
 source_code_url: https://github.com/hhftechnology/middleware-manager
-description: HTTP 反向代理和流量管理工具。
+description: 为 Pangolin/Traefik 资源添加自定义中间件的管理服务。
 licenses:
   - GPL-3.0
 platforms:

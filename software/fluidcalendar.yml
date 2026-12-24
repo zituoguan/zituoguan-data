@@ -1,7 +1,7 @@
 name: FluidCalendar
 website_url: https://github.com/dotnetfactory/fluid-calendar
 source_code_url: https://github.com/dotnetfactory/fluid-calendar
-description: 日历和日程管理服务。
+description: 自托管的日历聚合与前端展示应用。
 licenses:
   - GPL-3.0
 platforms:

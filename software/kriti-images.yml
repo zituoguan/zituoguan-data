@@ -1,7 +1,7 @@
 name: Kriti Images
 website_url: https://kritiimages.com
 source_code_url: https://github.com/kritihq/kriti-images
-description: 照片管理和相册展示平台。
+description: 图片转换与优化服务，可作为 Cloudflare Images 替代方案。
 licenses:
   - Apache-2.0
 platforms:

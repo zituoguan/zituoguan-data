@@ -1,7 +1,7 @@
 name: Nps
 website_url: https://github.com/cnlh/nps
 source_code_url: https://github.com/cnlh/nps
-description: VPN 连接和网络安全隧道工具。
+description: 支持多协议的轻量内网穿透代理服务器。
 licenses:
   - MIT
 platforms:

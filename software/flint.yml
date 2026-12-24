@@ -1,7 +1,7 @@
 name: Flint
 website_url: https://github.com/0xchasercat/flint
 source_code_url: https://github.com/0xchasercat/flint
-description: 健康数据和健身活动追踪工具。
+description: 自托管的个人财务与记账工具。
 licenses:
   - GPL-3.0
 platforms:

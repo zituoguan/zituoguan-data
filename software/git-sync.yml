@@ -1,7 +1,7 @@
 name: Git-Sync
 website_url: https://github.com/AkashRajpurohit/git-sync/wiki
 source_code_url: https://github.com/AkashRajpurohit/git-sync
-description: 数据备份和恢复工具。
+description: 备份和同步 Git 仓库的简易工具。
 licenses:
   - GPL-3.0
 platforms:

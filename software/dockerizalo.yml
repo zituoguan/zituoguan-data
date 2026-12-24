@@ -1,7 +1,7 @@
 name: Dockerizalo
 website_url: https://github.com/undernightcore/dockerizalo
 source_code_url: https://github.com/undernightcore/dockerizalo
-description: 容器化部署和管理工具。 AI 驱动的智能应用和智能体平台。
+description: 面向自托管用户的简易 Docker 部署平台。
 licenses:
   - GPL-3.0
 platforms:

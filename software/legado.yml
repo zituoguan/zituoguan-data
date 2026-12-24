@@ -1,7 +1,7 @@
 name: Legado
 website_url: https://github.com/gedoor/legado
 source_code_url: https://github.com/gedoor/legado
-description: Legado 3.0 Book Reader with 强大 controls & full functions❤️阅读3.0, 阅读是一款可以自定义来源阅读网络内容的工具，为广大网络文学爱好者提供一种方便、快捷舒适的试读体验。
+description: 可自定义书源的网络内容阅读工具，支持丰富的阅读控制与功能。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: positive-intentions Chat
 website_url: https://github.com/positive-intentions/chat
 source_code_url: https://github.com/positive-intentions/chat
-description: 即时通讯和社交平台。
+description: 去中心化聊天应用。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: 13ft Ladder
 website_url: https://13ft-ladder.vercel.app/
 source_code_url: https://github.com/wasi-master/13ft
-description: HTTP 反向代理和流量管理工具。
+description: 自托管的付费墙绕过代理。
 licenses:
   - GPL-3.0
 platforms:

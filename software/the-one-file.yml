@@ -1,7 +1,7 @@
 name: The One File
 website_url: https://therecanonlybe.one/The-One-File/
 source_code_url: https://github.com/gelatinescreams/The-One-File
-description: 地图和地理位置服务平台。
+description: 单文件可视化规划与回放工具，适用于网络拓扑、智能家居等场景。
 licenses:
   - GPL-3.0
 platforms:

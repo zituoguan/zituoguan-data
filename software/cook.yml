@@ -1,7 +1,7 @@
 name: Cook
 website_url: https://github.com/YunYouJun/cook
 source_code_url: https://github.com/YunYouJun/cook
-description: 食谱管理和餐食规划工具。
+description: 食谱分享与烹饪指南网站。
 licenses:
   - MIT
 platforms:

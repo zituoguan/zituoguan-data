@@ -1,7 +1,7 @@
 name: BunkerM
 website_url: https://github.com/bunkeriot/BunkerM
 source_code_url: https://github.com/bunkeriot/BunkerM
-description: 物联网设备和智能家居管理平台。
+description: Eclipse Mosquitto MQTT 管理平台，支持动态安全与 ACL 管理。
 licenses:
   - GPL-3.0
 platforms:

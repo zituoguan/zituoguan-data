@@ -1,7 +1,7 @@
 name: Comics Reader
 website_url: https://github.com/onigoetz/Comics-Reader
 source_code_url: https://github.com/onigoetz/Comics-Reader
-description: 在平板上阅读漫画扫描件！
+description: 在平板上阅读漫画扫描件。
 licenses:
   - MIT
 platforms:

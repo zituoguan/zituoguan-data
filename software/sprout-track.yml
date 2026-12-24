@@ -1,7 +1,7 @@
 name: Sprout Track
 website_url: https://www.sprout-track.com
 source_code_url: https://github.com/Oak-and-Sprout/sprout-track
-description: RSS 订阅和新闻阅读器。
+description: 记录婴儿喂养、睡眠、换尿布等活动的自托管工具。
 licenses:
   - GPL-3.0
 platforms:

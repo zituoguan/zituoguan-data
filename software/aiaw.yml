@@ -1,7 +1,7 @@
 name: Aiaw
 website_url: https://github.com/NitroRCr/AIaW
 source_code_url: https://github.com/NitroRCr/AIaW
-description: AI as Workspace - An elegant AI 聊天 客户端. Full-featured, 轻量级. 支持 multiple workspaces, 插件 system, 跨平台, local first + 实时 云 同步, Artifacts, MCP | 更好的 AI 客户端。
+description: 功能完整的 AI 聊天客户端，支持多工作区、插件、跨平台、本地优先与云同步。
 licenses:
   - MIT
 platforms:

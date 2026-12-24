@@ -1,7 +1,7 @@
 name: MediKeep
 website_url: https://github.com/afairgiant/MediKeep
 source_code_url: https://github.com/afairgiant/MediKeep
-description: 健康和健身追踪管理工具。
+description: 轻量自托管的个人医疗信息管理应用。
 licenses:
   - GPL-3.0
 platforms:

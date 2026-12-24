@@ -1,7 +1,7 @@
 name: Laudspeaker
 website_url: https://laudspeaker.com/?ref=github
 source_code_url: https://github.com/laudspeaker/laudspeaker
-description: 客户关系和销售管理平台。
+description: 开源客户互动与产品引导平台。
 licenses:
   - GPL-3.0
 platforms:

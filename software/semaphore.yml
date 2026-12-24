@@ -1,7 +1,7 @@
 name: Semaphore
 website_url: https://semaphoreui.com
 source_code_url: https://github.com/semaphoreui/semaphore
-description: 面向 Ansible、Terraform、OpenTofu、PowerShell 等 DevOps 工具的现代界面与 API。
+description: 面向 Ansible、Terraform/OpenTofu、PowerShell 等 DevOps 工具的现代化界面与 API。
 licenses:
   - MIT
 platforms:

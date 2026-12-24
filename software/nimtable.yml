@@ -1,7 +1,7 @@
 name: Nimtable
 website_url: https://github.com/nimtable/nimtable
 source_code_url: https://github.com/nimtable/nimtable
-description: 数据库管理和 Web 管理界面。
+description: 面向 Iceberg 数据湖的可观测性平台。
 licenses:
   - Apache-2.0
 platforms:

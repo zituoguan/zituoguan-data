@@ -1,7 +1,7 @@
 name: LANCommander
 website_url: https://lancommander.app
 source_code_url: https://github.com/LANCommander/LANCommander
-description: 游戏服务器托管和管理平台。
+description: 局域网游戏库与游戏服务器管理平台。
 licenses:
   - GPL-3.0
 platforms:

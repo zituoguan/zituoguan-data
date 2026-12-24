@@ -1,7 +1,7 @@
 name: Sqlite Web
 website_url: https://github.com/coleifer/sqlite-web
 source_code_url: https://github.com/coleifer/sqlite-web
-description: 数据库管理和 Web 管理界面。
+description: 基于 Web 的 SQLite 数据库浏览器。
 licenses:
   - MIT
 platforms:

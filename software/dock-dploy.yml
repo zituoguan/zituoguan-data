@@ -1,7 +1,7 @@
 name: Dock-Dploy
 website_url: https://docker-compose.hhf.technology
 source_code_url: https://github.com/hhftechnology/Dock-Dploy
-description: 容器化部署和管理工具。
+description: 用于构建、管理和转换 Docker Compose 配置的 Web 工具。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Nextcloud Talk
 website_url: https://nextcloud.com/talk
 source_code_url: https://github.com/nextcloud/spreed
-description: 即时通讯和社交平台。
+description: Nextcloud 的聊天、音视频通话与屏幕共享应用。
 licenses:
   - GPL-3.0
 platforms:

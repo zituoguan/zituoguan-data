@@ -1,7 +1,7 @@
 name: Lib Jitsi Meet
 website_url: https://github.com/jitsi/lib-jitsi-meet
 source_code_url: https://github.com/jitsi/lib-jitsi-meet
-description: 视频会议和远程协作平台。
+description: 用于在 Web 应用中集成 Jitsi 视频能力的底层 JS API 库。
 licenses:
   - MIT
 platforms:

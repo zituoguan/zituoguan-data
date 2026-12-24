@@ -1,7 +1,7 @@
 name: Compose Craft
 website_url: https://composecraft.com
 source_code_url: https://github.com/composecraft/composecraft
-description: 容器化部署和管理工具。
+description: 可视化编写和管理 Docker Compose 文件的工具。
 licenses:
   - Apache-2.0
 platforms:

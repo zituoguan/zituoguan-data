@@ -1,7 +1,7 @@
 name: traefik-kop
 website_url: https://github.com/jittering/traefik-kop
 source_code_url: https://github.com/jittering/traefik-kop
-description: 容器化部署和管理工具。
+description: 将 Docker 容器服务发现信息同步到 Traefik 的代理工具。
 licenses:
   - GPL-3.0
 platforms:

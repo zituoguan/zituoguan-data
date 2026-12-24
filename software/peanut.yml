@@ -1,7 +1,7 @@
 name: PeaNUT
 website_url: https://github.com/Brandawg93/PeaNUT
 source_code_url: https://github.com/Brandawg93/PeaNUT
-description: VPN 和网络安全连接工具。
+description: 面向 Network UPS Tools 的轻量 UPS 状态仪表板。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Rgallery
 website_url: https://github.com/robbymilo/rgallery
 source_code_url: https://github.com/robbymilo/rgallery
-description: 照片管理和相册展示平台。
+description: 从文件系统同步的离线照片/视频时间线相册。
 licenses:
   - MIT
 platforms:

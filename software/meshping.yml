@@ -1,7 +1,7 @@
 name: Meshping
 website_url: https://github.com/Svedrin/meshping
 source_code_url: https://github.com/Svedrin/meshping
-description: 智能家居和物联网设备管理平台。
+description: 同时 Ping 多个目标并以直方图展示延迟的网络监控工具。
 licenses:
   - GPL-3.0
 platforms:

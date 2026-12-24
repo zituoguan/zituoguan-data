@@ -1,7 +1,7 @@
 name: Seatable Plugin Map
 website_url: https://github.com/seatable/seatable-plugin-map
 source_code_url: https://github.com/seatable/seatable-plugin-map
-description: 地图和地理信息服务平台。
+description: SeaTable 的地图插件。
 licenses:
   - MIT
 platforms:

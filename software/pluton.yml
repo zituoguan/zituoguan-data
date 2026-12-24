@@ -1,7 +1,7 @@
 name: Pluton
 website_url: https://usepluton.com
 source_code_url: https://github.com/plutonhq/pluton
-description: 数据备份和恢复工具。
+description: 现代自托管备份方案，支持本地与云存储的加密备份。
 licenses:
   - GPL-3.0
 platforms:

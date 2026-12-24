@@ -1,7 +1,7 @@
 name: XPipe
 website_url: https://xpipe.io
 source_code_url: https://github.com/xpipe-io/xpipe
-description: 远程桌面和服务器访问工具。
+description: 从本地桌面统一访问和管理服务器基础设施的工具。
 licenses:
   - GPL-3.0
 platforms:

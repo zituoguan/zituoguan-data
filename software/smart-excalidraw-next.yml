@@ -1,7 +1,7 @@
 name: Smart Excalidraw Next
 website_url: https://github.com/liujuntao123/smart-excalidraw-next
 source_code_url: https://github.com/liujuntao123/smart-excalidraw-next
-description: 图表、流程图和白板绘制工具。
+description: 通过自然语言生成专业图表的 Excalidraw 智能绘图工具。
 licenses:
   - MIT
 platforms:

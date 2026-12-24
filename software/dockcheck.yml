@@ -1,7 +1,7 @@
 name: Dockcheck
 website_url: https://github.com/mag37/dockcheck
 source_code_url: https://github.com/mag37/dockcheck
-description: 容器化部署和管理工具。 AI 驱动的智能应用和智能体平台。
+description: 自动检查并更新 Docker 镜像的命令行工具，支持通知与备份。
 licenses:
   - GPL-3.0
 platforms:

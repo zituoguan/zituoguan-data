@@ -1,7 +1,7 @@
 name: Awesome
 website_url: https://github.com/YOURLS/awesome
 source_code_url: https://github.com/YOURLS/awesome
-description: 网址缩短和链接管理服务。
+description: 与 YOURLS 相关的精选资源列表。
 licenses:
   - MIT
 platforms:

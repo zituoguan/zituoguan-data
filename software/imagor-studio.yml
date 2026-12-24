@@ -1,7 +1,7 @@
 name: Imagor Studio
 website_url: https://imagor.net
 source_code_url: https://github.com/cshum/imagor-studio
-description: 照片管理和相册展示平台。
+description: 自托管图片库与分层编辑工具。
 licenses:
   - GPL-3.0
 platforms:

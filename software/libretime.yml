@@ -1,6 +1,6 @@
 name: LibreTime
 website_url: https://libretime.org
-description: 网络广播流媒体电台（[Airtime](https://github.com/sourcefabric/Airtime) 的分支）。
+description: 面向网络广播的电台节目编排与流媒体平台（Airtime 的分支）。
 licenses:
   - AGPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: ZTNET
 website_url: https://ztnet.network
 source_code_url: https://github.com/sinamics/ztnet
-description: VPN 和网络安全连接工具。
+description: ZeroTier 私有控制器的 Web 管理界面，支持多用户与组织。
 licenses:
   - GPL-3.0
 platforms:

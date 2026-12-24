@@ -1,6 +1,6 @@
 name: Tracks
 website_url: https://www.getontracks.org/
-description: "基于Web的应用，帮助您实施David Allen的[Getting Things Done™](https://en.wikipedia.org/wiki/Getting_Things_Done)方法论。"
+description: 帮助实践 Getting Things Done 方法的 Web 待办管理应用。
 licenses:
   - GPL-2.0
 platforms:

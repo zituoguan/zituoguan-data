@@ -1,7 +1,7 @@
 name: UniFi Voucher Site
 website_url: https://github.com/glenndehaan/unifi-voucher-site
 source_code_url: https://github.com/glenndehaan/unifi-voucher-site
-description: VPN 和网络安全连接工具。
+description: 为 UniFi 网络生成和管理访客凭证码的 Web 平台。
 licenses:
   - GPL-3.0
 platforms:

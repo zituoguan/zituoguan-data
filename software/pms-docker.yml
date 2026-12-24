@@ -1,7 +1,7 @@
 name: Pms Docker
 website_url: https://github.com/plexinc/pms-docker
 source_code_url: https://github.com/plexinc/pms-docker
-description: Plex Media Server 的 Docker 镜像仓库。
+description: Plex Media Server 的 Docker 镜像。
 licenses:
   - MIT
 platforms:

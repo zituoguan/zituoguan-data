@@ -1,7 +1,7 @@
 name: Einvault
 website_url: https://github.com/davefatkin/EinVault
 source_code_url: https://github.com/davefatkin/EinVault
-description: 密码和敏感凭据的安全管理工具。
+description: 自托管的宠物健康与护理记录应用。
 licenses:
   - MIT
 platforms:

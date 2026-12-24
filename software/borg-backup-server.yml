@@ -1,7 +1,7 @@
 name: Borg Backup Server
 website_url: https://www.borgbackupserver.com
 source_code_url: https://github.com/marcpope/borgbackupserver
-description: 数据备份和恢复工具。
+description: 管理多个 Borg 备份端点的 Web 界面，支持计划、恢复等操作。
 licenses:
   - GPL-3.0
 platforms:

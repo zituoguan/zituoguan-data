@@ -1,7 +1,7 @@
 name: TypeType
 website_url: https://typetype.video
 source_code_url: https://github.com/TypeType-Video/TypeType
-description: 智能家居和物联网设备管理平台。
+description: 注重隐私的视频平台，可观看 YouTube、BiliBili 和 NicoNico 内容。
 licenses:
   - GPL-3.0
 platforms:

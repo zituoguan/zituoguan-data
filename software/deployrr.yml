@@ -1,7 +1,7 @@
 name: Deployrr
 website_url: https://www.deployrr.app
 source_code_url: https://github.com/SimpleHomelab/Deployrr
-description: 容器化部署和管理工具。
+description: 自动化搭建基于 Docker Compose 的家庭实验室环境。
 licenses:
   - GPL-3.0
 platforms:

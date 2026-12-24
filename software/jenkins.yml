@@ -1,6 +1,6 @@
 name: Jenkins
 website_url: https://jenkins-ci.org/
-description: 持续集成服务器。
+description: 可扩展的持续集成与自动化服务器。
 licenses:
   - MIT
 platforms:

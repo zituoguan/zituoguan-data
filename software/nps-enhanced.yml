@@ -1,7 +1,7 @@
 name: NPS Enhanced
 website_url: https://d-jy.net/docs/nps/
 source_code_url: https://github.com/djylb/nps
-description: HTTP 反向代理和流量管理工具。
+description: 带 Web 界面的轻量内网穿透与反向代理工具（NPS 增强版）。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Fireshare
 website_url: https://fireshare.net
 source_code_url: https://github.com/ShaneIsrael/fireshare
-description: 游戏服务器托管和管理平台。
+description: 自托管媒体分享服务，可生成唯一分享链接。
 licenses:
   - GPL-3.0
 platforms:

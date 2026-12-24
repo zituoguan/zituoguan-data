@@ -1,7 +1,7 @@
 name: Teamide
 website_url: https://github.com/team-ide/teamide
 source_code_url: https://github.com/team-ide/teamide
-description: 集成 MySQL、Oracle、SSH、FTP、Redis、Kafka、Elasticsearch 等工具的团队 IDE。
+description: 集成 MySQL、Oracle、SSH、FTP、Redis、Kafka、Elasticsearch 等工具的团队开发环境。
 licenses:
   - MIT
 platforms:

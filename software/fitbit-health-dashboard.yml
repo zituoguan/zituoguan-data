@@ -1,7 +1,7 @@
 name: Fitbit Health Dashboard
 website_url: https://github.com/arpanghosh8453/fitbit-grafana
 source_code_url: https://github.com/arpanghosh8453/fitbit-grafana
-description: 健康和健身追踪管理工具。
+description: 从 Fitbit 获取数据并在 Grafana/InfluxDB 中可视化的脚本。
 licenses:
   - GPL-3.0
 platforms:

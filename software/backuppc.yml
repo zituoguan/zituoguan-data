@@ -1,7 +1,7 @@
 name: BackupPC
 website_url: https://github.com/backuppc/backuppc
 source_code_url: https://github.com/backuppc/backuppc
-description: 数据备份和恢复工具。
+description: 面向企业的高性能磁盘备份系统。
 licenses:
   - GPL-3.0
 platforms:

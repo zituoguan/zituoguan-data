@@ -1,7 +1,7 @@
 name: NPMplus
 website_url: https://github.com/ZoeyVid/NPMplus
 source_code_url: https://github.com/ZoeyVid/NPMplus
-description: HTTP 反向代理和流量管理工具。
+description: Nginx Proxy Manager 的增强分支。
 licenses:
   - GPL-3.0
 platforms:

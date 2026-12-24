@@ -1,7 +1,7 @@
 name: Bitwarden Rs
 website_url: https://github.com/dani-garcia/bitwarden_rs
 source_code_url: https://github.com/dani-garcia/bitwarden_rs
-description: 密码和敏感凭据的安全管理工具。
+description: 兼容 Bitwarden 的自托管密码服务器（Vaultwarden 前身）。
 licenses:
   - MIT
 platforms:

@@ -1,7 +1,7 @@
 name: Atlantis
 website_url: https://github.com/Fantastic-Computing-Machine/atlantis
 source_code_url: https://github.com/Fantastic-Computing-Machine/atlantis
-description: 知识库和文档管理平台。
+description: 本地生成 Mermaid 图表与流程图的私密可视化工具。
 licenses:
   - MIT
 platforms:

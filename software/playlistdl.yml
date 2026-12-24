@@ -1,7 +1,7 @@
 name: Playlistdl
 website_url: https://github.com/TannerNelson16/playlistdl
 source_code_url: https://github.com/TannerNelson16/playlistdl
-description: 游戏服务器托管和管理工具。
+description: 根据链接使用 spotDL 或 yt-dlp 下载音乐/视频的 Web 工具。
 licenses:
   - MIT
 platforms:

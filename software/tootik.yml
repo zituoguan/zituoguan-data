@@ -1,7 +1,7 @@
 name: Tootik
 website_url: https://github.com/dimkr/tootik
 source_code_url: https://github.com/dimkr/tootik
-description: 集中式日志采集、分析和可视化平台。
+description: 基于 ActivityPub 与 Gemini 前端的联邦文本社交网络。
 licenses:
   - GPL-3.0
 platforms:

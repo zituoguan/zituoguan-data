@@ -1,7 +1,7 @@
 name: CoreControl
 website_url: https://github.com/crocofied/CoreObs
 source_code_url: https://github.com/crocofied/CoreObs
-description: 服务器和服务的实时监控与状态检测平台。
+description: 管理服务器基础设施的统一仪表板。
 licenses:
   - GPL-3.0
 platforms:

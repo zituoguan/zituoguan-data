@@ -1,7 +1,7 @@
 name: DockFlare
 website_url: https://dockflare.app
 source_code_url: https://github.com/ChrispyBacon-dev/DockFlare
-description: VPN 和网络安全连接工具。
+description: 通过 Docker 标签自动化管理 Cloudflare Tunnel 的工具。
 licenses:
   - GPL-3.0
 platforms:

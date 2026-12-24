@@ -1,7 +1,7 @@
 name: Nextcloud Social
 website_url: https://apps.nextcloud.com/apps/social
 source_code_url: https://github.com/nextcloud/social
-description: VPN 和网络安全连接工具。
+description: Nextcloud 的联邦宇宙社交应用，用于参与 Mastodon/ActivityPub 网络。
 licenses:
   - GPL-3.0
 platforms:

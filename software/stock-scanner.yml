@@ -1,7 +1,7 @@
 name: Stock Scanner
 website_url: https://github.com/DR-lin-eng/stock-scanner
 source_code_url: https://github.com/DR-lin-eng/stock-scanner
-description: IT 资产和库存管理平台。
+description: 开源 A 股量化分析工具，支持结合大模型进行分析。
 licenses:
   - MIT
 platforms:

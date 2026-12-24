@@ -1,7 +1,7 @@
 name: Faridoon
 website_url: https://jamesread.github.io/Faridoon/
 source_code_url: https://github.com/jamesread/Faridoon
-description: 即时通讯和社交平台。
+description: 发布和展示喜爱聊天语录的小工具。
 licenses:
   - GPL-3.0
 platforms:

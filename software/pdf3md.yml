@@ -1,7 +1,7 @@
 name: Pdf3md
 website_url: https://github.com/murtaza-nasir/pdf3md
 source_code_url: https://github.com/murtaza-nasir/pdf3md
-description: 文档管理和自动化处理平台。
+description: 将 PDF 文档转换为整洁 Markdown 的 Web 应用。
 licenses:
   - MIT
 platforms:
