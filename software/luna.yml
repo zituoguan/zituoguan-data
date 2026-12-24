@@ -1,7 +1,7 @@
 name: Luna
 website_url: https://github.com/Opisek/luna
 source_code_url: https://github.com/Opisek/luna
-description: 自托管的日历聚合与前端展示应用。
+description: 聚合多个日历源的自托管日历前端。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Photopea
 website_url: https://github.com/photopea/photopea
 source_code_url: https://github.com/photopea/photopea
-description: 在线图片编辑器。
+description: 兼容 PSD 等格式的在线图片编辑器。
 licenses:
   - MIT
 platforms:
