@@ -8,12 +8,12 @@ platforms:
 tags:
   - 监控和状态页面
 source_code_url: https://github.com/nicolargo/glances
-stargazers_count: 34130
-updated_at: '2026-12-23'
+stargazers_count: 34135
+updated_at: '2026-12-24'
 archived: false
 current_release:
-  tag: v5.0.0
-  published_at: '2026-12-05'
+  tag: v5.0.1
+  published_at: '2026-12-24'
 commit_history:
   2026-04: 69
   2026-05: 75
@@ -23,5 +23,5 @@ commit_history:
   2026-09: 223
   2026-10: 275
   2026-11: 137
-  2026-12: 150
+  2026-12: 197
 source: awesome-sysadmin

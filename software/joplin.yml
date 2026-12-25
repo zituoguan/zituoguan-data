@@ -9,8 +9,8 @@ tags:
   - 笔记工具
 source_code_url: https://github.com/laurent22/joplin
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/joplin.webp
-stargazers_count: 57795
-updated_at: '2026-12-23'
+stargazers_count: 57806
+updated_at: '2026-12-25'
 archived: false
 current_release:
   tag: v3.7.27
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 187
   2026-10: 135
   2026-11: 282
-  2026-12: 169
+  2026-12: 170

@@ -11,8 +11,8 @@ tags:
   - 软件开发 - 低代码
 source_code_url: https://github.com/appsmithorg/appsmith
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/appsmith.webp
-stargazers_count: 41401
-updated_at: '2026-12-23'
+stargazers_count: 41405
+updated_at: '2026-12-24'
 archived: false
 current_release:
   tag: v2.8.4
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 57
   2026-10: 124
   2026-11: 106
-  2026-12: 55
+  2026-12: 57

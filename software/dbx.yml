@@ -8,7 +8,7 @@ platforms:
   - Docker
 tags:
   - 数据库管理
-stargazers_count: 34423
+stargazers_count: 34538
 updated_at: '2026-12-24'
 archived: false
 current_release:
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 1759
   2026-10: 1672
   2026-11: 920
-  2026-12: 868
+  2026-12: 899

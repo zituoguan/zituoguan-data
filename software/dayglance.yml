@@ -12,8 +12,8 @@ tags:
   - 日历和联系人
 demo_url: https://dayglance.app
 related_software_url: https://github.com/glance-apps/glance-vault
-stargazers_count: 213
-updated_at: '2026-12-24'
+stargazers_count: 214
+updated_at: '2026-12-25'
 archived: false
 current_release:
   tag: v5.22.0
@@ -25,4 +25,4 @@ commit_history:
   2026-09: 942
   2026-10: 825
   2026-11: 425
-  2026-12: 452
+  2026-12: 481

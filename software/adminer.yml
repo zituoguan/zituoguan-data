@@ -10,8 +10,8 @@ tags:
   - 数据库管理
 source_code_url: https://github.com/vrana/adminer
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/adminer.webp
-stargazers_count: 7998
-updated_at: '2026-12-18'
+stargazers_count: 7999
+updated_at: '2026-12-24'
 archived: false
 current_release:
   tag: v6.3.3
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 249
   2026-10: 156
   2026-11: 77
-  2026-12: 38
+  2026-12: 41

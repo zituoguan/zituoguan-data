@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - DNS
-stargazers_count: 1931
-updated_at: '2026-12-23'
+stargazers_count: 1932
+updated_at: '2026-12-24'
 archived: false
 current_release:
-  tag: v0.10.3
-  published_at: '2026-12-13'
+  tag: v0.10.4
+  published_at: '2026-12-24'
 commit_history:
   2026-05: 26
   2026-06: 15
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 18
   2026-10: 28
   2026-11: 30
-  2026-12: 32
+  2026-12: 43

@@ -8,8 +8,8 @@ platforms:
   - Go
 tags:
   - 通信 - 电子邮件 - 完整解决方案
-stargazers_count: 6019
-updated_at: '2026-12-23'
+stargazers_count: 6020
+updated_at: '2026-12-24'
 archived: false
 current_release:
   tag: v0.0.18
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 16
   2026-10: 2
   2026-11: 0
-  2026-12: 35
+  2026-12: 36

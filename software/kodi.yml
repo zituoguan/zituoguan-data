@@ -10,8 +10,8 @@ tags:
   - 流媒体 - 多媒体流媒体
 source_code_url: https://github.com/xbmc/xbmc
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/kodi.webp
-stargazers_count: 21660
-updated_at: '2026-12-24'
+stargazers_count: 21665
+updated_at: '2026-12-25'
 archived: false
 current_release:
   tag: 21.3-Omega
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 652
   2026-10: 1017
   2026-11: 1132
-  2026-12: 968
+  2026-12: 1010
