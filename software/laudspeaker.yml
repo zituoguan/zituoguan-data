@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 客户关系管理（CRM）
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/laudspeaker.webp
 stargazers_count: 2640
 updated_at: '2026-07-10'
 archived: false

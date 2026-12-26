@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 流媒体 - 视频流媒体
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/m3u-editor.webp
 stargazers_count: 924
 updated_at: '2026-12-24'
 archived: false

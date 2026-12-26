@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 备份
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/borg-backup-server.webp
 stargazers_count: 417
 updated_at: '2026-12-23'
 archived: false

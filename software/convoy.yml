@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 自动化
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/convoy.webp
 stargazers_count: 2898
 updated_at: '2026-12-23'
 archived: false

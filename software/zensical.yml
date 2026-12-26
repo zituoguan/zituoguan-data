@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 日历和联系人
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/zensical.webp
 stargazers_count: 5257
 updated_at: '2026-07-17'
 archived: false

@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 知识管理
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/glass-keep.webp
 stargazers_count: 610
 updated_at: '2026-11-08'
 archived: false

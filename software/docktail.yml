@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 容器
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/docktail.webp
 stargazers_count: 1645
 updated_at: '2026-12-24'
 archived: false

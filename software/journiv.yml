@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 书签和链接分享
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/journiv.webp
 stargazers_count: 1296
 updated_at: '2026-12-26'
 archived: false

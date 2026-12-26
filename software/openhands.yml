@@ -9,6 +9,7 @@ platforms:
   - Docker
 tags:
   - AI 智能体
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/openhands.webp
 stargazers_count: 81432
 updated_at: '2026-07-20'
 archived: false

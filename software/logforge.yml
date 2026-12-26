@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 监控和状态页面
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/logforge.webp
 stargazers_count: 303
 updated_at: '2026-10-28'
 archived: false

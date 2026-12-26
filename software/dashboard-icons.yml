@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 个人仪表板
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/dashboard-icons.webp
 stargazers_count: 9329
 updated_at: '2026-12-02'
 archived: false

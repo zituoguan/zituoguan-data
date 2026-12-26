@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 客户关系管理（CRM）
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/twenty.webp
 stargazers_count: 62721
 updated_at: '2026-12-25'
 archived: false

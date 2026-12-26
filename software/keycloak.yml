@@ -8,6 +8,7 @@ platforms:
 tags:
   - 身份管理 - 单点登录（SSO）
 source_code_url: https://github.com/keycloak/keycloak
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/keycloak.webp
 stargazers_count: 38750
 updated_at: '2026-12-23'
 archived: false

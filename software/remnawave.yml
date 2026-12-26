@@ -9,6 +9,7 @@ platforms:
   - Docker
 tags:
   - 代理
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/remnawave.webp
 stargazers_count: 4640
 updated_at: '2026-07-17'
 archived: false

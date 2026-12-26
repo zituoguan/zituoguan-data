@@ -8,6 +8,7 @@ platforms:
 tags:
   - 监控和状态页面
 source_code_url: https://github.com/louislam/uptime-kuma
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/uptime-kuma.webp
 stargazers_count: 89325
 updated_at: '2026-07-18'
 archived: false

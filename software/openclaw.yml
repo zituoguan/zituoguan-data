@@ -10,6 +10,7 @@ platforms:
   - Docker
 tags:
   - AI 个人助手
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/openclaw.webp
 stargazers_count: 383602
 updated_at: '2026-07-21'
 archived: false

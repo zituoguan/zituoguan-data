@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 企业资源规划（ERP）
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/aureus.webp
 stargazers_count: 12480
 updated_at: '2026-12-17'
 archived: false

@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 身份管理 - 单点登录（SSO）
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/authgear.webp
 stargazers_count: 2176
 updated_at: '2026-12-17'
 archived: false

@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 投票和活动
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/tymeslot.webp
 stargazers_count: 145
 updated_at: '2026-07-20'
 archived: false

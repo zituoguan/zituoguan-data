@@ -8,6 +8,7 @@ platforms:
 tags:
   - 持续集成和持续部署
 source_code_url: https://github.com/harness/harness
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/drone.webp
 stargazers_count: 39170
 updated_at: '2026-12-25'
 archived: false

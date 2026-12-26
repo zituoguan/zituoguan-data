@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 物联网（IoT）
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/mosquitto.webp
 stargazers_count: 11599
 updated_at: '2026-12-10'
 archived: false

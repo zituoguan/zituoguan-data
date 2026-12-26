@@ -9,6 +9,7 @@ platforms:
   - Docker
 tags:
   - AI 智能体
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/astrbot.webp
 stargazers_count: 48358
 updated_at: '2026-12-13'
 archived: false

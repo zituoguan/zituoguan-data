@@ -8,6 +8,7 @@ platforms:
   - JavaScript
 tags:
   - 文档管理 - 电子书
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/biblioreads.webp
 stargazers_count: 365
 updated_at: '2026-12-24'
 archived: false

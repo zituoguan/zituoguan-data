@@ -8,4 +8,5 @@ platforms:
 tags:
   - 身份管理 - LDAP
 source_code_url: https://git.openldap.org/openldap/openldap
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/openldap.webp
 source: awesome-sysadmin

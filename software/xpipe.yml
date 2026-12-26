@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 远程访问
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/xpipe.webp
 stargazers_count: 14361
 updated_at: '2026-07-19'
 archived: false

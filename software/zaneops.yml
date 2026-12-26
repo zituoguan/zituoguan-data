@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 自动化
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/zaneops.webp
 stargazers_count: 1354
 updated_at: '2026-07-20'
 archived: false

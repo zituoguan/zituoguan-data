@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 监控和状态页面
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/fitbit-health-dashboard.webp
 stargazers_count: 932
 updated_at: '2026-12-15'
 archived: false

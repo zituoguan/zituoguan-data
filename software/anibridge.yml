@@ -9,6 +9,7 @@ platforms:
   - Docker
 tags:
   - 投票和活动
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/anibridge.webp
 stargazers_count: 215
 updated_at: '2026-12-16'
 archived: false

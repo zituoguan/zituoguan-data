@@ -10,6 +10,7 @@ tags:
   - 监控和状态页面
 source_code_url: https://github.com/TwiN/gatus
 demo_url: https://status.twin.sh
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/gatus.webp
 stargazers_count: 13220
 updated_at: '2026-12-23'
 archived: false

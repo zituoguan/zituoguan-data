@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 流媒体 - 音频流媒体
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/minuspod.webp
 stargazers_count: 650
 updated_at: '2026-12-25'
 archived: false

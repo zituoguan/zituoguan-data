@@ -9,6 +9,7 @@ platforms:
   - Docker
 tags:
   - 个人仪表板
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/dashlet.webp
 stargazers_count: 29
 updated_at: '2026-01-16'
 archived: false

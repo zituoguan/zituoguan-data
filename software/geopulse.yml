@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 地图和全球定位系统（GPS）
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/geopulse.webp
 stargazers_count: 1529
 updated_at: '2026-12-24'
 archived: false

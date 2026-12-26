@@ -9,6 +9,7 @@ platforms:
   - Docker
 tags:
   - 自动化
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/maxun.webp
 stargazers_count: 18686
 updated_at: '2026-12-21'
 archived: false

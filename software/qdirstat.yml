@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 故障排查
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/qdirstat.webp
 stargazers_count: 2700
 updated_at: '2026-12-10'
 archived: false

@@ -8,6 +8,7 @@ platforms:
 tags:
   - 备份
 source_code_url: https://github.com/Portabase/portabase
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/portabase.webp
 stargazers_count: 1485
 updated_at: '2026-07-20'
 archived: false

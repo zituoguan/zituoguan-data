@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 内容管理系统（CMS）
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/statamic.webp
 stargazers_count: 4849
 updated_at: '2026-07-20'
 archived: false

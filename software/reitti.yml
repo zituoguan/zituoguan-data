@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 地图和全球定位系统（GPS）
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/reitti.webp
 stargazers_count: 2370
 updated_at: '2026-07-19'
 archived: false

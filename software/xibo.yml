@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 内容管理系统（CMS）
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/xibo.webp
 stargazers_count: 720
 updated_at: '2026-07-13'
 archived: false

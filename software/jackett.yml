@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 媒体管理
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/jackett.webp
 stargazers_count: 16540
 updated_at: '2026-12-26'
 archived: false

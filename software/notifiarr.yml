@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 监控和状态页面
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/notifiarr.webp
 stargazers_count: 911
 updated_at: '2026-03-09'
 archived: false

@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 社区支持农业（CSA）
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/plant-it.webp
 stargazers_count: 1383
 updated_at: '2026-01-20'
 archived: false

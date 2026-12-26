@@ -9,6 +9,7 @@ platforms:
   - Docker
 tags:
   - 软件开发 - IDE 和工具
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/it-tools.webp
 stargazers_count: 41593
 updated_at: '2026-02-12'
 archived: false

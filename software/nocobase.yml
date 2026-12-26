@@ -9,6 +9,7 @@ platforms:
   - Docker
 tags:
   - 软件开发 - 低代码
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/nocobase.webp
 stargazers_count: 23387
 updated_at: '2026-07-21'
 archived: false

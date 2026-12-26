@@ -8,6 +8,7 @@ platforms:
   - TypeScript
 tags:
   - 任务管理和待办清单
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/kanba.webp
 stargazers_count: 669
 updated_at: '2026-08-08'
 archived: false

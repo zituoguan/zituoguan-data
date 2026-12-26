@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 自托管解决方案
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/honey.webp
 stargazers_count: 268
 updated_at: '2026-12-13'
 archived: false

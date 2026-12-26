@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 备份
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/backuppc.webp
 stargazers_count: 1633
 updated_at: '2026-05-31'
 archived: false

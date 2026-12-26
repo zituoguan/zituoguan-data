@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 通信 - 社交网络和论坛
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/spacebar.webp
 stargazers_count: 6690
 updated_at: '2026-04-09'
 archived: false

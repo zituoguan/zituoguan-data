@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 工单
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/mkcert-web-ui.webp
 stargazers_count: 229
 updated_at: '2026-12-18'
 archived: false

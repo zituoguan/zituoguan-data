@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 持续集成和持续部署
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/runson.webp
 stargazers_count: 1246
 updated_at: '2026-06-26'
 archived: false

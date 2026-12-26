@@ -8,4 +8,5 @@ platforms:
 tags:
   - 容器
 source_code_url: https://www.docker.com/community/open-source/
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/docker.webp
 source: awesome-sysadmin

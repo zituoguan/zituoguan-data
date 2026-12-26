@@ -8,6 +8,7 @@ platforms:
   - Lua
 tags:
   - RSS 阅读器
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/koreader.webp
 stargazers_count: 32043
 updated_at: '2026-12-25'
 archived: false

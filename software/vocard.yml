@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 流媒体 - 音频流媒体
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/vocard.webp
 stargazers_count: 577
 updated_at: '2026-05-09'
 archived: false

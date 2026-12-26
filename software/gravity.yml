@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 内容管理系统（CMS）
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/gravity.webp
 stargazers_count: 937
 updated_at: '2026-12-25'
 archived: false

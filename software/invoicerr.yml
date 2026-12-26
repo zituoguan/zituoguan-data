@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 自动化
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/invoicerr.webp
 stargazers_count: 738
 updated_at: '2026-12-25'
 archived: false

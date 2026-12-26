@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 任务管理和待办清单
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/tasktrove.webp
 stargazers_count: 1081
 updated_at: '2026-01-09'
 archived: false

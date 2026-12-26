@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - DNS
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/goaway.webp
 stargazers_count: 740
 updated_at: '2026-06-18'
 archived: false

@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 视频监控
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/scrypted.webp
 stargazers_count: 5810
 updated_at: '2026-07-16'
 archived: false

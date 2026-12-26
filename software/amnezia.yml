@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 虚拟专用网络（VPN）
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/amnezia.webp
 stargazers_count: 16641
 updated_at: '2026-12-22'
 archived: false

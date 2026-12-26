@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 笔记工具
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/md.webp
 stargazers_count: 13673
 updated_at: '2026-12-25'
 archived: false

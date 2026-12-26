@@ -9,6 +9,7 @@ platforms:
   - Docker
 tags:
   - 虚拟专用网络（VPN）
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/netbird.webp
 stargazers_count: 32101
 updated_at: '2026-12-24'
 archived: false

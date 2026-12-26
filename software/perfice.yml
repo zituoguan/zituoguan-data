@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 监控和状态页面
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/perfice.webp
 stargazers_count: 456
 updated_at: '2026-06-22'
 archived: false

@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 容器
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/dockpeek.webp
 stargazers_count: 2130
 updated_at: '2026-08-07'
 archived: false

@@ -8,4 +8,5 @@ platforms:
 tags:
   - 配置管理数据库
 source_code_url: https://sourceforge.net/projects/itop/files/
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/itop.webp
 source: awesome-sysadmin

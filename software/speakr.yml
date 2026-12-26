@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 知识管理
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/speakr.webp
 stargazers_count: 3528
 updated_at: '2026-07-15'
 archived: false

@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 自动化
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/decypharr.webp
 stargazers_count: 957
 updated_at: '2026-10-29'
 archived: false

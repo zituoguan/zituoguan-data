@@ -9,6 +9,7 @@ platforms:
   - Docker
 tags:
   - 身份管理 - 单点登录（SSO）
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/hanko.webp
 stargazers_count: 9106
 updated_at: '2026-12-17'
 archived: false

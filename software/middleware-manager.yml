@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 代理
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/middleware-manager.webp
 stargazers_count: 522
 updated_at: '2026-12-20'
 archived: false

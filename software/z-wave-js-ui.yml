@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 代理
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/z-wave-js-ui.webp
 stargazers_count: 1229
 updated_at: '2026-07-17'
 archived: false

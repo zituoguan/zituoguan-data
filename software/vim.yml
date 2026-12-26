@@ -8,6 +8,7 @@ platforms:
 tags:
   - 代码编辑器
 source_code_url: https://github.com/vim/vim
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/vim.webp
 stargazers_count: 40651
 updated_at: '2026-07-20'
 archived: false

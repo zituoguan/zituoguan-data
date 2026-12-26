@@ -9,6 +9,7 @@ platforms:
   - Docker
 tags:
   - AI 记忆与持久化
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/basic-memory.webp
 stargazers_count: 5093
 updated_at: '2026-12-23'
 archived: false

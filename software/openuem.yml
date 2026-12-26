@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - IT 资产管理
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/openuem.webp
 stargazers_count: 119
 updated_at: '2026-04-27'
 archived: false

@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 分析
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/serpbear.webp
 stargazers_count: 2000
 updated_at: '2026-05-14'
 archived: false

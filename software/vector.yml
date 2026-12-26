@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 日志管理
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/vector.webp
 stargazers_count: 22206
 updated_at: '2026-07-20'
 archived: false

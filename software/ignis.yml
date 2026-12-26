@@ -9,6 +9,7 @@ platforms:
   - Docker
 tags:
   - 笔记工具
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/ignis.webp
 stargazers_count: 1813
 updated_at: '2026-12-24'
 archived: false

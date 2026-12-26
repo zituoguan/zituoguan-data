@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 文件传输和同步
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/atuin.webp
 stargazers_count: 32969
 updated_at: '2026-12-15'
 archived: false

@@ -8,6 +8,7 @@ platforms:
   - TypeScript
 tags:
   - 知识管理
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/anchor.webp
 stargazers_count: 2023
 updated_at: '2026-12-25'
 archived: false

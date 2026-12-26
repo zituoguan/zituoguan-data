@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 协同办公
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/oikos.webp
 stargazers_count: 2714
 updated_at: '2026-12-26'
 archived: false

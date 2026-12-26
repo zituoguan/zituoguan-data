@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 通信 - 视频会议
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/spacepad.webp
 stargazers_count: 291
 updated_at: '2026-07-05'
 archived: false

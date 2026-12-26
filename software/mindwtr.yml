@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 笔记工具
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/mindwtr.webp
 stargazers_count: 2655
 updated_at: '2026-12-25'
 archived: false

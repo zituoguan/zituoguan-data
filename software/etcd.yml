@@ -8,6 +8,7 @@ platforms:
 tags:
   - 服务发现
 source_code_url: https://github.com/etcd-io/etcd
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/etcd.webp
 stargazers_count: 52860
 updated_at: '2026-12-22'
 archived: false

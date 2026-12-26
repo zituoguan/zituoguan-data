@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 身份管理 - 单点登录（SSO）
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/nforwardauth.webp
 stargazers_count: 157
 updated_at: '2026-07-10'
 archived: false

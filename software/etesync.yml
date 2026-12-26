@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 知识管理
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/etesync.webp
 stargazers_count: 1781
 updated_at: '2026-12-23'
 archived: false

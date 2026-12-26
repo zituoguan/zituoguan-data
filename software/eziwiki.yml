@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 知识管理
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/eziwiki.webp
 stargazers_count: 114
 updated_at: '2026-09-03'
 archived: false

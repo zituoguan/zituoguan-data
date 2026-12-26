@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 流媒体 - 视频流媒体
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/unpackerr.webp
 stargazers_count: 1441
 updated_at: '2026-06-15'
 archived: false

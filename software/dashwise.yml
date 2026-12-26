@@ -8,6 +8,7 @@ platforms:
   - TypeScript
 tags:
   - 监控和状态页面
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/dashwise.webp
 stargazers_count: 473
 updated_at: '2026-12-04'
 archived: false

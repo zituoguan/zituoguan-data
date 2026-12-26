@@ -9,6 +9,7 @@ platforms:
   - K8S
 tags:
   - 媒体管理
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/maintainerr.webp
 stargazers_count: 2511
 updated_at: '2026-12-25'
 archived: false

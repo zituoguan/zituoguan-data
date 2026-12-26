@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 流媒体 - 视频流媒体
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/youlag.webp
 stargazers_count: 597
 updated_at: '2026-05-21'
 archived: false

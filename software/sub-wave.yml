@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 流媒体 - 音频流媒体
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/sub-wave.webp
 stargazers_count: 707
 updated_at: '2026-07-19'
 archived: false

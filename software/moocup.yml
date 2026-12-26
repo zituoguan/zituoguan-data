@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 食谱管理
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/moocup.webp
 stargazers_count: 318
 updated_at: '2026-11-29'
 archived: false

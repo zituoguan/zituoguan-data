@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 相册
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/wud.webp
 stargazers_count: 3672
 updated_at: '2026-07-18'
 archived: false

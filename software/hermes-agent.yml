@@ -9,6 +9,7 @@ platforms:
   - Docker
 tags:
   - AI 智能体
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/hermes-agent.webp
 stargazers_count: 276256
 updated_at: '2026-12-26'
 archived: false

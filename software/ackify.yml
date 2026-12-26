@@ -8,6 +8,7 @@ platforms:
   - Go
 tags:
   - 知识管理
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/ackify.webp
 stargazers_count: 212
 updated_at: '2026-07-22'
 archived: false

@@ -8,6 +8,7 @@ platforms:
 tags:
   - 控制面板
 source_code_url: https://github.com/Froxlor/Froxlor/
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/froxlor.webp
 stargazers_count: 1756
 updated_at: '2026-11-29'
 archived: false

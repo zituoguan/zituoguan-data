@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 文件传输 - 单击和拖放上传
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/vert.webp
 stargazers_count: 15273
 updated_at: '2026-07-01'
 archived: false

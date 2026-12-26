@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 日志管理
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/live-blog.webp
 stargazers_count: 116
 updated_at: '2026-12-22'
 archived: false

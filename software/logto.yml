@@ -10,6 +10,7 @@ platforms:
   - Docker
 tags:
   - 身份管理 - 单点登录（SSO）
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/logto.webp
 stargazers_count: 15085
 updated_at: '2026-12-26'
 archived: false

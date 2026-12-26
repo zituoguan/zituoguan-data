@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 持续集成和持续部署
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/komodo.webp
 stargazers_count: 13320
 updated_at: '2026-12-11'
 archived: false

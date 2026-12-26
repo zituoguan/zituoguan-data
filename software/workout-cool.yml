@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 健康和健身
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/workout-cool.webp
 stargazers_count: 8189
 updated_at: '2026-04-11'
 archived: false

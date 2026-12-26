@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 生成式人工智能（GenAI）
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/unraid-guardian.webp
 stargazers_count: 171
 updated_at: '2026-03-16'
 archived: false

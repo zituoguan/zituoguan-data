@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 通信 - 社交网络和论坛
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/lobe-chat.webp
 stargazers_count: 86931
 updated_at: '2026-12-26'
 archived: false

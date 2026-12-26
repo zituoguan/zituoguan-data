@@ -9,6 +9,7 @@ platforms:
 tags:
   - 图表绘制
 source_code_url: https://github.com/mermaid-js/mermaid-live-editor
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/mermaid.webp
 stargazers_count: 6965
 updated_at: '2026-12-25'
 archived: false

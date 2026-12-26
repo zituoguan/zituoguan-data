@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 身份管理 - 单点登录（SSO）
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/melody-auth.webp
 stargazers_count: 666
 updated_at: '2026-12-21'
 archived: false

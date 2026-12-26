@@ -9,6 +9,7 @@ platforms:
   - Docker
 tags:
   - 部署自动化
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/dockge.webp
 stargazers_count: 25050
 updated_at: '2026-10-23'
 archived: false

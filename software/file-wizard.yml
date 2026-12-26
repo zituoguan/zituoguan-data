@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 文件传输 - 对象存储和文件服务器
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/file-wizard.webp
 stargazers_count: 1139
 updated_at: '2026-12-24'
 archived: false

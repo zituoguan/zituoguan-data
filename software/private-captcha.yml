@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 身份管理 - 工具和 Web 界面
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/private-captcha.webp
 stargazers_count: 184
 updated_at: '2026-07-19'
 archived: false

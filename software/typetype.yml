@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 物联网（IoT）
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/typetype.webp
 stargazers_count: 312
 updated_at: '2026-07-19'
 archived: false

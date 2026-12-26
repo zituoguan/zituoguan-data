@@ -11,6 +11,7 @@ platforms:
 tags:
   - 监控和状态页面
   - 指标采集
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/netdata.webp
 stargazers_count: 82038
 updated_at: '2026-12-26'
 archived: false

@@ -11,6 +11,7 @@ tags:
   - PaaS
 demo_url: https://demo.kubero.dev/
 source_code_url: https://github.com/kubero-dev/kubero
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/kubero.webp
 stargazers_count: 4505
 updated_at: '2026-10-13'
 archived: false

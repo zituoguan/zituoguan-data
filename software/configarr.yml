@@ -8,6 +8,7 @@ platforms:
   - TypeScript
 tags:
   - 媒体管理
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/configarr.webp
 stargazers_count: 690
 updated_at: '2026-12-25'
 archived: false

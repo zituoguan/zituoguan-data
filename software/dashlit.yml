@@ -8,6 +8,7 @@ platforms:
   - TypeScript
 tags:
   - 个人仪表板
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/dashlit.webp
 stargazers_count: 518
 updated_at: '2026-11-05'
 archived: false

@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - RSS 阅读器
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/sprout-track.webp
 stargazers_count: 324
 updated_at: '2026-07-20'
 archived: false

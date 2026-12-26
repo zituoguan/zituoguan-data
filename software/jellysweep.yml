@@ -8,6 +8,7 @@ platforms:
   - Go
 tags:
   - 流媒体 - 视频流媒体
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/jellysweep.webp
 stargazers_count: 264
 updated_at: '2026-11-13'
 archived: false

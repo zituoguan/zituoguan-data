@@ -9,6 +9,7 @@ platforms:
 tags:
   - 备份
 source_code_url: https://github.com/garethgeorge/backrest
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/backrest.webp
 stargazers_count: 8279
 updated_at: '2026-12-20'
 archived: false

@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 文件传输 - 基于 Web 的文件管理器
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/zerobyte.webp
 stargazers_count: 6718
 updated_at: '2026-07-14'
 archived: false

@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 文件传输 - 对象存储和文件服务器
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/openlist.webp
 stargazers_count: 23628
 updated_at: '2026-07-16'
 archived: false

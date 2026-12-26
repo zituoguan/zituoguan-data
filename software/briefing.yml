@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 流媒体 - 视频流媒体
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/briefing.webp
 stargazers_count: 1639
 updated_at: '2026-12-11'
 archived: false

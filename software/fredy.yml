@@ -11,6 +11,7 @@ depends_3rdparty: true
 tags:
   - 自动化
 demo_url: https://fredy-demo.orange-coding.net
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/fredy.webp
 stargazers_count: 1754
 updated_at: '2026-12-25'
 archived: false

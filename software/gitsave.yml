@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 书签和链接分享
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/gitsave.webp
 stargazers_count: 347
 updated_at: '2026-12-16'
 archived: false

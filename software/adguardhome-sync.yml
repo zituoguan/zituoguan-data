@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - DNS
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/adguardhome-sync.webp
 stargazers_count: 1934
 updated_at: '2026-12-25'
 archived: false

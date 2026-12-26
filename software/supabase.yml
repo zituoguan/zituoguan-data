@@ -9,6 +9,7 @@ platforms:
   - Docker
 tags:
   - 数据库管理
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/supabase.webp
 stargazers_count: 106685
 updated_at: '2026-07-20'
 archived: false

@@ -8,6 +8,7 @@ platforms:
 tags:
   - 路由器
 source_code_url: https://github.com/openwrt/openwrt
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/openwrt.webp
 stargazers_count: 27603
 updated_at: '2026-07-20'
 archived: false

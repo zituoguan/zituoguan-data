@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 媒体管理
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/recyclarr.webp
 stargazers_count: 2038
 updated_at: '2026-07-20'
 archived: false

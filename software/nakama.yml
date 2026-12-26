@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 游戏
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/nakama.webp
 stargazers_count: 13948
 updated_at: '2026-12-19'
 archived: false

@@ -8,6 +8,7 @@ platforms:
 tags:
   - 配置管理
 source_code_url: https://github.com/Normation/rudder
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/rudder.webp
 stargazers_count: 697
 updated_at: '2026-07-20'
 archived: false

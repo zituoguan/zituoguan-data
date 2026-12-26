@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 健康和健身
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/garmin-grafana.webp
 stargazers_count: 3589
 updated_at: '2026-12-07'
 archived: false

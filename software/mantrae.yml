@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 代理
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/mantrae.webp
 stargazers_count: 495
 updated_at: '2026-08-04'
 archived: false

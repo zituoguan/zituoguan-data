@@ -8,4 +8,5 @@ platforms:
 tags:
   - DNS - 服务器
 source_code_url: https://thekelleys.org.uk/gitweb/?p=dnsmasq.git;a=tree
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/dnsmasq.webp
 source: awesome-sysadmin

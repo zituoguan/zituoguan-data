@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 搜索引擎
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/diskover.webp
 stargazers_count: 1831
 updated_at: '2026-12-18'
 archived: false

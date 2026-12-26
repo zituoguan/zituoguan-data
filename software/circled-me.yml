@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 通信 - 社交网络和论坛
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/circled-me.webp
 stargazers_count: 214
 updated_at: '2026-12-03'
 archived: false

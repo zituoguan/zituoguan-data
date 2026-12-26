@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 通信 - 定制通信系统
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/fizzy.webp
 stargazers_count: 8350
 updated_at: '2026-12-26'
 archived: false

@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 虚拟专用网络（VPN）
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/frp.webp
 stargazers_count: 111298
 updated_at: '2026-12-26'
 archived: false

@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 文件传输 - 基于 Web 的文件管理器
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/filebrowser-quantum.webp
 stargazers_count: 9761
 updated_at: '2026-12-09'
 archived: false

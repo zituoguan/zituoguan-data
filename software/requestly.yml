@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 代理
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/requestly.webp
 stargazers_count: 6740
 updated_at: '2026-06-24'
 archived: false

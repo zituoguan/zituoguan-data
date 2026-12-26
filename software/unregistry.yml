@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 相册
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/unregistry.webp
 stargazers_count: 4834
 updated_at: '2026-07-14'
 archived: false

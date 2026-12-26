@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 客户关系管理（CRM）
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/atomic-crm.webp
 stargazers_count: 1528
 updated_at: '2026-12-23'
 archived: false

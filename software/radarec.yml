@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 流媒体 - 视频流媒体
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/radarec.webp
 stargazers_count: 65
 updated_at: '2026-05-18'
 archived: false

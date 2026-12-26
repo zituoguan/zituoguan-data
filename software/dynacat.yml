@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 自动化
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/dynacat.webp
 stargazers_count: 1622
 updated_at: '2026-11-25'
 archived: false

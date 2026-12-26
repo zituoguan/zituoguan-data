@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 日志管理
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/smokeping.webp
 stargazers_count: 1923
 updated_at: '2026-05-13'
 archived: false

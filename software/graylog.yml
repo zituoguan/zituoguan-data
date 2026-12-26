@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 日志管理
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/graylog.webp
 stargazers_count: 8201
 updated_at: '2026-12-25'
 archived: false

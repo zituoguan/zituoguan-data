@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 通信 - 社交网络和论坛
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/chatto.webp
 stargazers_count: 3044
 updated_at: '2026-12-25'
 archived: false

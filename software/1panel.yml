@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 控制面板
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/1panel.webp
 stargazers_count: 37701
 updated_at: '2026-12-25'
 archived: false

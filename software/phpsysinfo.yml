@@ -8,6 +8,7 @@ platforms:
 tags:
   - 监控和状态页面
 source_code_url: https://github.com/phpsysinfo/phpsysinfo
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/phpsysinfo.webp
 stargazers_count: 1419
 updated_at: '2026-07-14'
 archived: false

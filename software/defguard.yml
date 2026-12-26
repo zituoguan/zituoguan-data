@@ -8,4 +8,5 @@ platforms:
 tags:
   - 虚拟专用网络（VPN）
 source_code_url: https://github.com/DefGuard
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/defguard.webp
 source: awesome-sysadmin

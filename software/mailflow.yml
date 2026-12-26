@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 通信 - 电子邮件 - 完整解决方案
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/mailflow.webp
 stargazers_count: 866
 updated_at: '2026-12-22'
 archived: false

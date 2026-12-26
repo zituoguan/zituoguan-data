@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 客户关系管理（CRM）
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/meerkat-crm.webp
 stargazers_count: 304
 updated_at: '2026-11-03'
 archived: false

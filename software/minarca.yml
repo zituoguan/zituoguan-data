@@ -8,6 +8,7 @@ platforms:
 tags:
   - 备份
 source_code_url: https://gitlab.com/ikus-soft/minarca
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/minarca.webp
 stargazers_count: 29
 updated_at: '2026-12-17'
 archived: false

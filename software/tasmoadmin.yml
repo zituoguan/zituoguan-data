@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 投票和活动
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/tasmoadmin.webp
 stargazers_count: 970
 updated_at: '2026-07-14'
 archived: false

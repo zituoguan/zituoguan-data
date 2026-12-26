@@ -8,4 +8,5 @@ platforms:
 tags:
   - 监控和状态页面
 source_code_url: https://bitbucket.org/tildeslash/monit/src/master/
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/monit.webp
 source: awesome-sysadmin

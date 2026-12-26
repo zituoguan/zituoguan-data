@@ -9,6 +9,7 @@ platforms:
   - Docker
 tags:
   - 文档管理
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/papermark.webp
 stargazers_count: 9557
 updated_at: '2026-08-28'
 archived: false

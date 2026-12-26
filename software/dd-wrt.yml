@@ -8,4 +8,5 @@ platforms:
 tags:
   - 路由器
 source_code_url: https://svn.dd-wrt.com/
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/dd-wrt.webp
 source: awesome-sysadmin

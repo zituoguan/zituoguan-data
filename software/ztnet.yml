@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 虚拟专用网络（VPN）
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/ztnet.webp
 stargazers_count: 1196
 updated_at: '2026-07-14'
 archived: false

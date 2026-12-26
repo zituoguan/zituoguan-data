@@ -8,6 +8,7 @@ platforms:
   - Python
 tags:
   - 流媒体 - 音频流媒体
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/audiobookrequest.webp
 stargazers_count: 740
 updated_at: '2026-12-19'
 archived: false

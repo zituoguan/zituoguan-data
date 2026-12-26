@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 监控和状态页面
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/domain-watchdog.webp
 stargazers_count: 412
 updated_at: '2026-11-19'
 archived: false

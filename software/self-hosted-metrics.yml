@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 监控和状态页面
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/self-hosted-metrics.webp
 stargazers_count: 163
 updated_at: '2026-06-01'
 archived: false

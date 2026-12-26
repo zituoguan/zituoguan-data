@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 财务与预算管理
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/sparkybudget.webp
 stargazers_count: 111
 updated_at: '2026-07-18'
 archived: false

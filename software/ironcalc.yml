@@ -8,6 +8,7 @@ platforms:
   - Rust
 tags:
   - 文档管理 - 电子书
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/ironcalc.webp
 stargazers_count: 4345
 updated_at: '2026-12-23'
 archived: false

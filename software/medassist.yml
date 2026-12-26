@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 生成式人工智能（GenAI）
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/medassist.webp
 stargazers_count: 161
 updated_at: '2026-10-17'
 archived: false

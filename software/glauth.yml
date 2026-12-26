@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 身份管理 - LDAP
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/glauth.webp
 stargazers_count: 2870
 updated_at: '2026-11-21'
 archived: false

@@ -8,6 +8,7 @@ platforms:
 tags:
   - 监控和状态页面
 source_code_url: https://github.com/AnalogJ/scrutiny
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/scrutiny.webp
 stargazers_count: 8007
 updated_at: '2026-07-13'
 archived: false

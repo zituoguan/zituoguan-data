@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 地图和全球定位系统（GPS）
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/global-threat-map.webp
 stargazers_count: 1917
 updated_at: '2026-12-21'
 archived: false

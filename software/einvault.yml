@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 密码管理器
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/einvault.webp
 stargazers_count: 91
 updated_at: '2026-12-22'
 archived: false

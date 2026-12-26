@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 投票和活动
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/lunar.webp
 stargazers_count: 3792
 updated_at: '2026-12-21'
 archived: false

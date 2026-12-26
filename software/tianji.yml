@@ -10,6 +10,7 @@ platforms:
 tags:
   - 监控和状态页面
   - 指标采集
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/tianji.webp
 stargazers_count: 3068
 updated_at: '2026-07-19'
 archived: false

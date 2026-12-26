@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 相册
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/prunemate.webp
 stargazers_count: 464
 updated_at: '2026-02-15'
 archived: false

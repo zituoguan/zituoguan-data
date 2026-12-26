@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 数据库管理
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/phpmyadmin.webp
 stargazers_count: 7904
 updated_at: '2026-07-19'
 archived: false

@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 文件传输 - 对象存储和文件服务器
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/ftpgrab.webp
 stargazers_count: 570
 updated_at: '2026-12-09'
 archived: false

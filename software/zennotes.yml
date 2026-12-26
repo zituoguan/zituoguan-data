@@ -8,6 +8,7 @@ platforms:
   - Docker
 tags:
   - 知识管理
+icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/zennotes.webp
 stargazers_count: 2064
 updated_at: '2026-07-17'
 archived: false

@@ -9,6 +9,7 @@ platforms:
   - Docker
 tags:
   - AI 个性化
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/cura.webp
 stargazers_count: 56
 updated_at: '2026-01-27'
 archived: false

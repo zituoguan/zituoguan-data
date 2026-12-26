@@ -8,4 +8,5 @@ platforms:
 tags:
   - 控制面板
 source_code_url: https://git.ispconfig.org/ispconfig/ispconfig3
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/ispconfig.webp
 source: awesome-sysadmin

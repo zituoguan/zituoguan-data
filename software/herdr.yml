@@ -8,6 +8,7 @@ platforms:
   - Rust
 tags:
   - 软件开发 - IDE 和工具
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/herdr.webp
 stargazers_count: 21969
 updated_at: '2026-07-28'
 archived: false
