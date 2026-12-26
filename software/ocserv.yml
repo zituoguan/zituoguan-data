@@ -8,4 +8,10 @@ platforms:
 tags:
   - 虚拟专用网络（VPN）
 source_code_url: https://gitlab.com/ocserv/ocserv
+stargazers_count: 373
+updated_at: '2026-12-26'
+archived: false
+current_release:
+  tag: 1.6.1
+  published_at: '2026-12-05'
 source: awesome-sysadmin

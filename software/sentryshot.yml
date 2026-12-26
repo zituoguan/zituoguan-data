@@ -9,3 +9,9 @@ platforms:
   - Rust
 tags:
   - 视频监控
+stargazers_count: 36
+updated_at: '2026-04-27'
+archived: false
+current_release:
+  tag: v0.3.11
+  published_at: '2026-04-27'

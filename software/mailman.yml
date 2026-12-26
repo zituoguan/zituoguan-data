@@ -7,4 +7,10 @@ platforms:
   - Python
 tags:
   - 通信 - 电子邮件 - 邮件列表和通讯
-source_code_url: https://gitlab.com/mailman/
+source_code_url: https://gitlab.com/mailman/mailman
+stargazers_count: 298
+updated_at: '2026-12-26'
+archived: false
+current_release:
+  tag: v3.3.10
+  published_at: '2024-10-02'

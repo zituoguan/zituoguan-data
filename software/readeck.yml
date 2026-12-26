@@ -12,3 +12,9 @@ tags:
   - 档案和数字保存
 related_software_url: "https://codeberg.org/readeck/browser-extension"
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/readeck.webp
+stargazers_count: 1235
+updated_at: '2026-12-13'
+archived: false
+current_release:
+  tag: 0.23.6
+  published_at: '2026-11-21'

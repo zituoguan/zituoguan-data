@@ -10,3 +10,9 @@ tags:
   - URL 缩短服务
 demo_url: "https://flink.is"
 icon_url: "https://cdn.jsdelivr.net/gh/selfhst/icons/webp/flink.webp"
+stargazers_count: 20
+updated_at: '2026-12-20'
+archived: false
+current_release:
+  tag: 2.6.0-rc02
+  published_at: '2026-01-05'

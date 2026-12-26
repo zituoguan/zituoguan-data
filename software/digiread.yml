@@ -10,3 +10,9 @@ tags:
   - 文档管理 - 电子书
 source_code_url: https://codeberg.org/ladigitale/digiread
 depends_3rdparty: true
+stargazers_count: 0
+updated_at: '2026-12-19'
+archived: false
+current_release:
+  tag: 0.5.6
+  published_at: '2026-11-25'

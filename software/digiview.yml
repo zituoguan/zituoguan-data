@@ -11,3 +11,9 @@ tags:
 source_code_url: https://codeberg.org/ladigitale/digiview
 demo_url: https://ladigitale.dev/digiview/
 depends_3rdparty: true
+stargazers_count: 3
+updated_at: '2026-12-19'
+archived: false
+current_release:
+  tag: 1.4.4
+  published_at: '2026-11-25'

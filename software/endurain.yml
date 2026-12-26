@@ -1,6 +1,6 @@
 name: Endurain
 website_url: https://docs.endurain.com/
-source_code_url: https://codeberg.org/endurain-project/endurain
+source_code_url: https://github.com/endurain-project/endurain
 description: 健身追踪服务，旨在让用户完全控制他们的数据和托管环境。
 licenses:
   - AGPL-3.0
@@ -9,3 +9,13 @@ platforms:
 tags:
   - 健康和健身
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/endurain.webp
+stargazers_count: 2480
+updated_at: '2026-12-25'
+archived: false
+current_release:
+  tag: v0.22.4
+  published_at: '2026-12-23'
+commit_history:
+  2026-10: 40
+  2026-11: 13
+  2026-12: 16

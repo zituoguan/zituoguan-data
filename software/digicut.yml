@@ -8,3 +8,9 @@ platforms:
 tags:
   - 流媒体 - 视频流媒体
 source_code_url: https://codeberg.org/ladigitale/digicut
+stargazers_count: 1
+updated_at: '2026-11-25'
+archived: false
+current_release:
+  tag: 0.4.4
+  published_at: '2026-11-25'

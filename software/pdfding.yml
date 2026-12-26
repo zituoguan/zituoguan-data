@@ -11,3 +11,9 @@ platforms:
 tags:
   - 文档管理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/pdfding.webp
+stargazers_count: 29
+updated_at: '2026-12-13'
+archived: false
+current_release:
+  tag: v1.15.1
+  published_at: '2026-12-01'

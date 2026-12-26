@@ -9,3 +9,9 @@ platforms:
 tags:
   - 文件传输 - 单击和拖放上传
 source_code_url: https://codeberg.org/ladigitale/digirecord
+stargazers_count: 0
+updated_at: '2026-12-19'
+archived: false
+current_release:
+  tag: 0.7.3
+  published_at: '2026-11-15'

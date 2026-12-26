@@ -9,3 +9,9 @@ platforms:
 tags:
   - 在线学习与课程
 source_code_url: https://codeberg.org/ladigitale/digiflashcards
+stargazers_count: 3
+updated_at: '2026-12-19'
+archived: false
+current_release:
+  tag: 0.9.5
+  published_at: '2026-11-15'

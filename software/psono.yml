@@ -9,3 +9,9 @@ tags:
   - 密码管理器
 source_code_url: https://gitlab.com/esaqa/psono/psono-fileserver
 demo_url: https://www.psono.pw
+stargazers_count: 6
+updated_at: '2026-12-18'
+archived: false
+current_release:
+  tag: v7.0.34
+  published_at: '2026-12-16'

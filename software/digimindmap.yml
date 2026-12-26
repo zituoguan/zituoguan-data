@@ -10,3 +10,9 @@ tags:
   - 知识管理
 source_code_url: https://codeberg.org/ladigitale/digimindmap
 demo_url: https://ladigitale.dev/digimindmap/#/
+stargazers_count: 3
+updated_at: '2026-12-18'
+archived: false
+current_release:
+  tag: 0.8.5
+  published_at: '2026-11-25'

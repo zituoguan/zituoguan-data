@@ -11,3 +11,9 @@ tags:
 depends_3rdparty: false
 demo_url: "https://feather.wiki/?page=gallery#wikis"
 related_software_url: "https://feather.wiki/?page=gallery#extensions"
+stargazers_count: 99
+updated_at: '2026-08-02'
+archived: false
+current_release:
+  tag: 1.9.1
+  published_at: '2026-07-20'

@@ -10,3 +10,9 @@ tags:
   - 协同办公
 source_code_url: https://codeberg.org/ladigitale/digibuzzer
 demo_url: https://digibuzzer.app/
+stargazers_count: 3
+updated_at: '2026-12-18'
+archived: false
+current_release:
+  tag: 0.8.8
+  published_at: '2026-12-18'

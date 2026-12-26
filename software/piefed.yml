@@ -12,3 +12,9 @@ tags:
   - 书签和链接分享
 demo_url: "https://piefed.social"
 icon_url: "https://cdn.jsdelivr.net/gh/selfhst/icons/webp/piefed.webp"
+stargazers_count: 275
+updated_at: '2026-12-26'
+archived: false
+current_release:
+  tag: v1.9.9
+  published_at: '2026-12-22'

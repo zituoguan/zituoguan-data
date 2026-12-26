@@ -8,5 +8,8 @@ platforms:
   - Python
 tags:
   - 密码管理器
-source_code_url: https://gitlab.com/passit
+source_code_url: https://gitlab.com/passit/passit
 demo_url: https://app.passit.io/
+stargazers_count: 40
+updated_at: '2026-08-22'
+archived: false

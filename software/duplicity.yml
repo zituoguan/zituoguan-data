@@ -8,4 +8,10 @@ platforms:
 tags:
   - 备份
 source_code_url: https://gitlab.com/duplicity/duplicity
+stargazers_count: 288
+updated_at: '2026-12-25'
+archived: false
+current_release:
+  tag: rel.3.2.2
+  published_at: '2026-10-14'
 source: awesome-sysadmin
