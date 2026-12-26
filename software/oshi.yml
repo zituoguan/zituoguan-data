@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 监控和状态页面
+stargazers_count: 5289
+updated_at: '2026-12-26'
+archived: false
+current_release:
+  tag: oshi-parent-7.9.1
+  published_at: '2026-12-26'
+commit_history:
+  2026-10: 128
+  2026-11: 102
+  2026-12: 131

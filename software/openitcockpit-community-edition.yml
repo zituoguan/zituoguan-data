@@ -9,5 +9,15 @@ platforms:
 tags:
   - 监控和状态页面
 demo_url: https://demo.openitcockpit.io/
-source_code_url: https://github.com/it-novum/openITCOCKPIT
+source_code_url: https://github.com/openITCOCKPIT/openITCOCKPIT
+stargazers_count: 410
+updated_at: '2026-12-18'
+archived: false
+current_release:
+  tag: openITCOCKPIT-5.10.1
+  published_at: '2026-11-27'
+commit_history:
+  2026-10: 94
+  2026-11: 91
+  2026-12: 105
 source: awesome-sysadmin

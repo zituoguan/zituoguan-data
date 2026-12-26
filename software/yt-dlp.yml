@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 流媒体 - 视频流媒体
+stargazers_count: 218484
+updated_at: '2026-12-22'
+archived: false
+current_release:
+  tag: 2026.12.12
+  published_at: '2026-12-13'
+commit_history:
+  2026-10: 26
+  2026-11: 35
+  2026-12: 93

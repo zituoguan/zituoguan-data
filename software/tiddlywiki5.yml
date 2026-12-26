@@ -1,5 +1,5 @@
 name: Tiddlywiki5
-website_url: https://github.com/Jermolene/TiddlyWiki5
+website_url: https://github.com/TiddlyWiki/TiddlyWiki5
 source_code_url: https://github.com/Jermolene/TiddlyWiki5
 description: 可在浏览器、Node.js 等环境运行的单文件 JavaScript 维基。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 笔记工具
+stargazers_count: 8722
+updated_at: '2026-12-25'
+archived: false
+current_release:
+  tag: v5.4.1
+  published_at: '2026-07-10'
+commit_history:
+  2026-10: 5
+  2026-11: 26
+  2026-12: 86

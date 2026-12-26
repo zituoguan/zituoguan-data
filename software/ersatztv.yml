@@ -1,5 +1,5 @@
 name: Ersatztv
-website_url: https://github.com/jasongdove/ErsatzTV
+website_url: https://github.com/ErsatzTV/legacy
 source_code_url: https://github.com/jasongdove/ErsatzTV
 description: 将个人媒体库转换为自定义直播电视频道的开源平台。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 流媒体 - 音频流媒体
+stargazers_count: 3073
+updated_at: '2026-12-23'
+archived: false
+current_release:
+  tag: v26.17.0
+  published_at: '2026-12-23'
+commit_history:
+  2026-10: 90
+  2026-11: 42
+  2026-12: 29

@@ -1,5 +1,5 @@
 name: Pdfmathtranslate
-website_url: https://github.com/Byaidu/PDFMathTranslate
+website_url: https://github.com/PDFMathTranslate/PDFMathTranslate
 source_code_url: https://github.com/Byaidu/PDFMathTranslate
 description: 基于 AI 保留排版的 PDF 学术论文全文双语翻译工具。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 生成式人工智能（GenAI）
+stargazers_count: 39261
+updated_at: '2026-12-26'
+archived: false
+current_release:
+  tag: v1.9.11
+  published_at: '2025-07-11'
+commit_history:
+  2026-10: 890
+  2026-11: 800
+  2026-12: 552

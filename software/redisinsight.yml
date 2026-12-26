@@ -1,5 +1,5 @@
 name: Redisinsight
-website_url: https://github.com/RedisInsight/RedisInsight
+website_url: https://github.com/redis/RedisInsight
 source_code_url: https://github.com/RedisInsight/RedisInsight
 description: Redis 官方图形化管理工具。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 数据库管理
+stargazers_count: 8988
+updated_at: '2026-12-23'
+archived: false
+current_release:
+  tag: 3.12.0
+  published_at: '2026-12-14'
+commit_history:
+  2026-10: 0
+  2026-11: 69
+  2026-12: 32

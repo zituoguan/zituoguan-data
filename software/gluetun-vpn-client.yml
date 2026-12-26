@@ -1,5 +1,5 @@
 name: Gluetun VPN client
-website_url: https://github.com/qdm12/gluetun
+website_url: https://github.com/passteque/gluetun
 description: 多 VPN 提供商的 Docker VPN 客户端，支持 OpenVPN/WireGuard、DNS over TLS，内置代理。
 licenses:
   - MIT
@@ -8,4 +8,14 @@ platforms:
 tags:
   - 虚拟专用网络（VPN）
 source_code_url: https://github.com/qdm12/gluetun
+stargazers_count: 16531
+updated_at: '2026-12-26'
+archived: false
+current_release:
+  tag: v3.41.4
+  published_at: '2026-12-26'
+commit_history:
+  2026-10: 7
+  2026-11: 58
+  2026-12: 92
 source: awesome-sysadmin

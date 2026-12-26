@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 故障排查
+stargazers_count: 6365
+updated_at: '2026-05-14'
+archived: false
+current_release:
+  tag: 2.7.0
+  published_at: '2025-10-07'
+commit_history:
+  2026-10: 0
+  2026-11: 0
+  2026-12: 0

@@ -1,5 +1,5 @@
 name: Koodo Reader
-website_url: https://github.com/troyeguo/koodo-reader
+website_url: https://github.com/koodo-reader/koodo-reader
 source_code_url: https://github.com/troyeguo/koodo-reader
 description: 支持多平台同步与备份的现代电子书管理器与阅读器。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - RSS 阅读器
+stargazers_count: 29300
+updated_at: '2026-12-23'
+archived: false
+current_release:
+  tag: v2.5.1
+  published_at: '2026-12-23'
+commit_history:
+  2026-10: 224
+  2026-11: 297
+  2026-12: 176

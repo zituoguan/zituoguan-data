@@ -1,5 +1,5 @@
 name: Oikos
-website_url: https://github.com/ulsklyc/oikos
+website_url: https://github.com/ulsklyc/yuvomi
 source_code_url: https://github.com/ulsklyc/oikos
 description: 自托管的家庭规划中心，整合任务、日历、预算、餐食与健康管理。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 协同办公
+stargazers_count: 2714
+updated_at: '2026-12-26'
+archived: false
+current_release:
+  tag: v2.101.1
+  published_at: '2026-12-23'
+commit_history:
+  2026-10: 478
+  2026-11: 356
+  2026-12: 402

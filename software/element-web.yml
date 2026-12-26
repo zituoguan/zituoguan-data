@@ -1,5 +1,5 @@
 name: Element Web
-website_url: https://github.com/vector-im/element-web
+website_url: https://github.com/element-hq/element-web
 source_code_url: https://github.com/vector-im/element-web
 description: Matrix 协议的光滑 Web 协作客户端。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 通信 - 社交网络和论坛
+stargazers_count: 13727
+updated_at: '2026-12-25'
+archived: false
+current_release:
+  tag: v1.12.38
+  published_at: '2026-12-17'
+commit_history:
+  2026-10: 214
+  2026-11: 274
+  2026-12: 253

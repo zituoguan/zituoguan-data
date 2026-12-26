@@ -1,5 +1,5 @@
 name: Hertzbeat
-website_url: https://github.com/dromara/hertzbeat
+website_url: https://github.com/apache/hertzbeat
 source_code_url: https://github.com/dromara/hertzbeat
 description: AI 驱动的开源实时可观测性系统。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 监控和状态页面
+stargazers_count: 7593
+updated_at: '2026-12-26'
+archived: false
+current_release:
+  tag: v1.9.1
+  published_at: '2026-11-17'
+commit_history:
+  2026-10: 37
+  2026-11: 27
+  2026-12: 197

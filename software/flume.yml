@@ -7,5 +7,15 @@ platforms:
   - Java
 tags:
   - 日志管理
-source_code_url: https://github.com/apache/flume
+source_code_url: https://github.com/apache/logging-flume
+stargazers_count: 2570
+updated_at: '2026-12-25'
+archived: false
+current_release:
+  tag: rel/2.0.0
+  published_at: '2026-12-20'
+commit_history:
+  2026-10: 0
+  2026-11: 20
+  2026-12: 43
 source: awesome-sysadmin

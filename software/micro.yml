@@ -7,5 +7,15 @@ platforms:
   - Go
 tags:
   - 代码编辑器
-source_code_url: https://github.com/zyedidia/micro
+source_code_url: https://github.com/micro-editor/micro
+stargazers_count: 30154
+updated_at: '2026-12-26'
+archived: false
+current_release:
+  tag: v2.0.15
+  published_at: '2025-12-31'
+commit_history:
+  2026-10: 3
+  2026-11: 18
+  2026-12: 6
 source: awesome-sysadmin

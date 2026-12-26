@@ -1,5 +1,5 @@
 name: Magicmirror
-website_url: https://github.com/MichMich/MagicMirror
+website_url: https://github.com/MagicMirrorOrg/MagicMirror
 source_code_url: https://github.com/MichMich/MagicMirror
 description: 智能镜子平台，显示个性化信息。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 物联网（IoT）
+stargazers_count: 24321
+updated_at: '2026-12-26'
+archived: false
+current_release:
+  tag: v2.38.0
+  published_at: '2026-10-01'
+commit_history:
+  2026-10: 1
+  2026-11: 0
+  2026-12: 0

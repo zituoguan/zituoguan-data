@@ -7,5 +7,15 @@ platforms:
   - PHP
 tags:
   - IT 资产管理
-source_code_url: https://github.com/snipe/snipe-it
+source_code_url: https://github.com/grokability/snipe-it
+stargazers_count: 15431
+updated_at: '2026-12-25'
+archived: false
+current_release:
+  tag: v8.8.7
+  published_at: '2026-12-21'
+commit_history:
+  2026-10: 722
+  2026-11: 807
+  2026-12: 350
 source: awesome-sysadmin

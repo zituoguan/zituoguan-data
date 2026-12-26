@@ -1,5 +1,5 @@
 name: Iptv Speed Tester
-website_url: https://github.com/evecus/IPTV-Speed-Tester
+website_url: https://github.com/evecus/iptv-speedtest
 source_code_url: https://github.com/evecus/IPTV-Speed-Tester
 description: 自动聚合、测速、过滤 IPTV 源并输出 M3U8/TXT 播放列表的工具。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 媒体管理
+stargazers_count: 3
+updated_at: '2026-12-22'
+archived: false
+current_release:
+  tag: v1.0.8
+  published_at: '2026-12-22'
+commit_history:
+  2026-10: 2
+  2026-11: 1
+  2026-12: 5

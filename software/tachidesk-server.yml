@@ -1,5 +1,5 @@
 name: Tachidesk Server
-website_url: https://github.com/Suwayomi/Tachidesk-Server
+website_url: https://github.com/Suwayomi/Suwayomi-Server
 source_code_url: https://github.com/Suwayomi/Tachidesk-Server
 description: Tachiyomi 的桌面端重写版本。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 文档管理 - 电子书
+stargazers_count: 8249
+updated_at: '2026-12-22'
+archived: false
+current_release:
+  tag: v2.4.2373
+  published_at: '2026-11-21'
+commit_history:
+  2026-10: 66
+  2026-11: 77
+  2026-12: 27

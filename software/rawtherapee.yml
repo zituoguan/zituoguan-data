@@ -1,5 +1,5 @@
 name: Rawtherapee
-website_url: https://github.com/Beep6581/RawTherapee
+website_url: https://github.com/RawTherapee/RawTherapee
 source_code_url: https://github.com/Beep6581/RawTherapee
 description: 强大的跨平台 RAW 照片处理软件。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 媒体管理
+stargazers_count: 4359
+updated_at: '2026-11-29'
+archived: false
+current_release:
+  tag: 5.13
+  published_at: '2026-07-26'
+commit_history:
+  2026-10: 5
+  2026-11: 10
+  2026-12: 0

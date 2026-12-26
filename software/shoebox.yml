@@ -1,5 +1,5 @@
 name: Shoebox
-website_url: https://github.com/slackspace-io/shoebox
+website_url: https://github.com/devclef/shoebox
 source_code_url: https://github.com/slackspace-io/shoebox
 description: 用于长期整理与保存个人视频的数字摄影盒应用。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 通信 - 社交网络和论坛
+stargazers_count: 23
+updated_at: '2026-12-26'
+archived: false
+current_release:
+  tag: shoebox-helm-0.0.22
+  published_at: '2026-08-30'
+commit_history:
+  2026-10: 25
+  2026-11: 0
+  2026-12: 131

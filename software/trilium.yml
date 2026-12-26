@@ -1,5 +1,5 @@
 name: Trilium
-website_url: https://github.com/zadam/trilium
+website_url: https://github.com/TriliumNext/Trilium
 source_code_url: https://github.com/zadam/trilium
 description: Trilium Notes 个人知识库应用。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 笔记工具
+stargazers_count: 39674
+updated_at: '2026-12-26'
+archived: false
+current_release:
+  tag: v0.109.0
+  published_at: '2026-12-25'
+commit_history:
+  2026-10: 3803
+  2026-11: 2159
+  2026-12: 1693

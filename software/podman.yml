@@ -7,5 +7,15 @@ platforms:
   - Go
 tags:
   - 容器
-source_code_url: https://github.com/containers/podman
+source_code_url: https://github.com/podman-container-tools/podman
+stargazers_count: 33612
+updated_at: '2026-12-25'
+archived: false
+current_release:
+  tag: v6.2.1
+  published_at: '2026-11-24'
+commit_history:
+  2026-10: 267
+  2026-11: 309
+  2026-12: 193
 source: awesome-sysadmin

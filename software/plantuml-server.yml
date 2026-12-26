@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 图表绘制
+stargazers_count: 2237
+updated_at: '2026-12-18'
+archived: false
+current_release:
+  tag: v1.2026.10
+  published_at: '2026-11-11'
+commit_history:
+  2026-10: 2
+  2026-11: 3
+  2026-12: 1

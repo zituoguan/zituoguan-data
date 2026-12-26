@@ -1,5 +1,5 @@
 name: Chatgpt Next Web
-website_url: https://github.com/ChatGPTNextWeb/ChatGPT-Next-Web
+website_url: https://github.com/ChatGPTNextWeb/NextChat
 source_code_url: https://github.com/ChatGPTNextWeb/ChatGPT-Next-Web
 description: 零配置的 AI 聊天助手，支持 GPT、Claude、Gemini、DeepSeek 等百余种模型。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 通信 - 社交网络和论坛
+stargazers_count: 88981
+updated_at: '2026-10-20'
+archived: false
+current_release:
+  tag: v2.16.1
+  published_at: '2025-07-29'
+commit_history:
+  2026-10: 9
+  2026-11: 0
+  2026-12: 0

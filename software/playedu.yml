@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 游戏
+stargazers_count: 3338
+updated_at: '2026-10-12'
+archived: false
+current_release:
+  tag: 2.2
+  published_at: '2026-05-19'
+commit_history:
+  2026-10: 7
+  2026-11: 0
+  2026-12: 0

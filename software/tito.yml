@@ -1,5 +1,5 @@
 name: tito
-website_url: https://github.com/dgoodwin/tito
+website_url: https://github.com/rpm-software-management/tito
 description: 为基于 git 的项目构建 RPM 包。
 licenses:
   - GPL-2.0
@@ -8,4 +8,14 @@ platforms:
 tags:
   - 包管理
 source_code_url: https://github.com/dgoodwin/tito
+stargazers_count: 397
+updated_at: '2026-08-26'
+archived: false
+current_release:
+  tag: tito-0.6.28-1
+  published_at: '2026-08-26'
+commit_history:
+  2026-10: 0
+  2026-11: 0
+  2026-12: 0
 source: awesome-sysadmin

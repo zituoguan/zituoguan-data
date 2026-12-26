@@ -1,5 +1,5 @@
 name: Moltbot
-website_url: https://github.com/moltbot/moltbot
+website_url: https://github.com/openclaw/openclaw
 source_code_url: https://github.com/moltbot/moltbot
 description: 能真正执行任务的跨平台 AI 助手。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 通信 - 社交网络和论坛
+stargazers_count: 396825
+updated_at: '2026-12-26'
+archived: false
+current_release:
+  tag: v2026.12.21
+  published_at: '2026-12-25'
+commit_history:
+  2026-10: 20546
+  2026-11: 11606
+  2026-12: 14023

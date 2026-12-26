@@ -1,5 +1,5 @@
 name: Bibliotheca
-website_url: https://github.com/pickles4evaaaa/bibliotheca
+website_url: https://github.com/pickles4evaaaa/mybibliotheca
 source_code_url: https://github.com/pickles4evaaaa/bibliotheca
 description: 记录阅读习惯并可视化个人书库的自托管应用。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 相册
+stargazers_count: 606
+updated_at: '2026-11-21'
+archived: false
+current_release:
+  tag: v3.0.4
+  published_at: '2026-11-21'
+commit_history:
+  2026-10: 15
+  2026-11: 19
+  2026-12: 0

@@ -1,5 +1,5 @@
 name: Gemini Next Chat
-website_url: https://github.com/u14app/gemini-next-chat
+website_url: https://github.com/u14app/neo-chat
 source_code_url: https://github.com/u14app/gemini-next-chat
 description: 本地优先的 AI 聊天工作空间，支持模型、智能体、技能、插件、搜索、RAG、语音与记忆。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 通信 - 社交网络和论坛
+stargazers_count: 1890
+updated_at: '2026-12-20'
+archived: false
+current_release:
+  tag: v2.7.0
+  published_at: '2026-10-21'
+commit_history:
+  2026-10: 12
+  2026-11: 0
+  2026-12: 5

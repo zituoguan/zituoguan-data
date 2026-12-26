@@ -1,5 +1,5 @@
 name: Bililive Go
-website_url: https://github.com/hr3lxphr6j/bililive-go
+website_url: https://github.com/bililive-go/bililive-go
 source_code_url: https://github.com/hr3lxphr6j/bililive-go
 description: 直播录制工具，支持 Bilibili、斗鱼、Twitch 等平台。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 人力资源管理（HRM）
+stargazers_count: 5915
+updated_at: '2026-12-25'
+archived: false
+current_release:
+  tag: v0.8.4
+  published_at: '2026-11-16'
+commit_history:
+  2026-10: 19
+  2026-11: 130
+  2026-12: 67

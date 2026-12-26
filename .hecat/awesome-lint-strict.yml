@@ -40,3 +40,4 @@ steps:
         - https://github.com/alephdata/aleph # kept by upstream despite a stale last-update date
         - https://github.com/Litlyx/litlyx # kept by upstream despite a stale last-update date
         - https://github.com/TheNickOfTime/handbrake-web # kept by upstream despite a stale last-update date
+        - https://github.com/urania-dev/snapp # kept by upstream despite a stale last-update date

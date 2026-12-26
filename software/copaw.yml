@@ -1,5 +1,5 @@
 name: Copaw
-website_url: https://github.com/agentscope-ai/CoPaw
+website_url: https://github.com/agentscope-ai/QwenPaw
 source_code_url: https://github.com/agentscope-ai/CoPaw
 description: 易于安装部署的个人 AI 助手，支持多种聊天应用与可扩展能力。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 生成式人工智能（GenAI）
+stargazers_count: 38757
+updated_at: '2026-12-25'
+archived: false
+current_release:
+  tag: v2.3.1.post1
+  published_at: '2026-12-25'
+commit_history:
+  2026-10: 133
+  2026-11: 186
+  2026-12: 135

@@ -1,5 +1,5 @@
 name: Xiaoya Alist
-website_url: https://github.com/DDS-Derek/xiaoya-alist
+website_url: https://github.com/xiaoyaDev/xiaoya-alist
 source_code_url: https://github.com/DDS-Derek/xiaoya-alist
 description: 支持多种存储后端的文件列表程序。
 licenses:
@@ -8,3 +8,10 @@ platforms:
   - Docker
 tags:
   - 文件传输 - 对象存储和文件服务器
+stargazers_count: 8546
+updated_at: '2026-12-25'
+archived: false
+commit_history:
+  2026-10: 16
+  2026-11: 19
+  2026-12: 26

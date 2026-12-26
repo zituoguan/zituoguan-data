@@ -1,5 +1,5 @@
 name: Dashwise Next
-website_url: https://github.com/andreasmolnardev/dashwise-next
+website_url: https://github.com/andreasmolnardev/dashwise
 source_code_url: https://github.com/andreasmolnardev/dashwise-next
 description: 一体化的家庭实验室仪表板。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 个人仪表板
+stargazers_count: 473
+updated_at: '2026-12-25'
+archived: false
+current_release:
+  tag: v1.0-rc3
+  published_at: '2026-12-04'
+commit_history:
+  2026-10: 9
+  2026-11: 0
+  2026-12: 2

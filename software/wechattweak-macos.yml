@@ -1,5 +1,5 @@
 name: Wechattweak Macos
-website_url: https://github.com/Sunnyyoung/WeChatTweak-macOS
+website_url: https://github.com/sunnyyoung/WeChatTweak
 source_code_url: https://github.com/Sunnyyoung/WeChatTweak-macOS
 description: 用于调整微信 macOS 客户端的命令行工具，支持防撤回与多开。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 通信 - 社交网络和论坛
+stargazers_count: 13827
+updated_at: '2026-02-08'
+archived: false
+current_release:
+  tag: 2.0.1
+  published_at: '2025-12-09'
+commit_history:
+  2026-10: 0
+  2026-11: 0
+  2026-12: 0

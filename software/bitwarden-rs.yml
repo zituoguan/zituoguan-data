@@ -1,5 +1,5 @@
 name: Bitwarden Rs
-website_url: https://github.com/dani-garcia/bitwarden_rs
+website_url: https://github.com/dani-garcia/vaultwarden
 source_code_url: https://github.com/dani-garcia/bitwarden_rs
 description: 兼容 Bitwarden 的自托管密码服务器（Vaultwarden 前身）。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 密码管理器
+stargazers_count: 73320
+updated_at: '2026-12-24'
+archived: false
+current_release:
+  tag: 1.38.0
+  published_at: '2026-12-20'
+commit_history:
+  2026-10: 44
+  2026-11: 47
+  2026-12: 40

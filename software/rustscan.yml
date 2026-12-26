@@ -1,5 +1,5 @@
 name: Rustscan
-website_url: https://github.com/RustScan/RustScan
+website_url: https://github.com/bee-san/RustScan
 source_code_url: https://github.com/RustScan/RustScan
 description: 现代化的高速端口扫描工具。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 网络工具
+stargazers_count: 21022
+updated_at: '2026-12-26'
+archived: false
+current_release:
+  tag: 3.0.0
+  published_at: '2026-12-25'
+commit_history:
+  2026-10: 26
+  2026-11: 10
+  2026-12: 44

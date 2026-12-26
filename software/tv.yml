@@ -1,5 +1,5 @@
 name: Tv
-website_url: https://github.com/Guovin/TV
+website_url: https://github.com/Guovin/iptv-api
 source_code_url: https://github.com/Guovin/TV
 description: 自动采集、校验、测速并生成 IPTV 播放源的工具，支持 M3U/TXT/API 输出。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 流媒体 - 多媒体流媒体
+stargazers_count: 26764
+updated_at: '2026-10-14'
+archived: false
+current_release:
+  tag: 3.1.0
+  published_at: '2026-10-12'
+commit_history:
+  2026-10: 12
+  2026-11: 0
+  2026-12: 0

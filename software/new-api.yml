@@ -1,5 +1,5 @@
 name: New Api
-website_url: https://github.com/Calcium-Ion/new-api
+website_url: https://github.com/QuantumNous/new-api
 source_code_url: https://github.com/Calcium-Ion/new-api
 description: 开源的大模型 API 网关，兼容 OpenAI、Claude、Gemini 等接口。
 licenses:
@@ -8,3 +8,13 @@ platforms:
   - Docker
 tags:
   - 生成式人工智能（GenAI）
+stargazers_count: 54242
+updated_at: '2026-12-26'
+archived: false
+current_release:
+  tag: v1.0.0-rc.53
+  published_at: '2026-12-17'
+commit_history:
+  2026-10: 183
+  2026-11: 91
+  2026-12: 98

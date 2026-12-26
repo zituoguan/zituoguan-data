@@ -1,5 +1,5 @@
 name: Self Hosted
-website_url: https://github.com/revoltchat/self-hosted
+website_url: https://github.com/stoatchat/self-hosted
 source_code_url: https://github.com/revoltchat/self-hosted
 description: 在自己的基础设施上自托管部署 Stoat 的方案。
 licenses:
@@ -8,3 +8,10 @@ platforms:
   - Docker
 tags:
   - 通信 - 社交网络和论坛
+stargazers_count: 2717
+updated_at: '2026-12-12'
+archived: false
+commit_history:
+  2026-10: 1
+  2026-11: 5
+  2026-12: 1
