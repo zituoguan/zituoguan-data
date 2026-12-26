@@ -8,8 +8,8 @@ platforms:
 tags:
   - 自动化
 source_code_url: https://github.com/bazelbuild/bazel/
-stargazers_count: 26234
-updated_at: '2026-12-23'
+stargazers_count: 26246
+updated_at: '2026-12-24'
 archived: false
 current_release:
   tag: 9.4.0
@@ -23,5 +23,5 @@ commit_history:
   2026-09: 514
   2026-10: 486
   2026-11: 531
-  2026-12: 438
+  2026-12: 443
 source: awesome-sysadmin

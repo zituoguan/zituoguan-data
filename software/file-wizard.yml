@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 文件传输 - 对象存储和文件服务器
-stargazers_count: 1138
-updated_at: '2026-12-05'
+stargazers_count: 1139
+updated_at: '2026-12-24'
 archived: false
 current_release:
-  tag: 0.5.4
-  published_at: '2026-11-19'
+  tag: 0.6.0
+  published_at: '2026-12-24'
 commit_history:
   2026-05: 0
   2026-06: 0
@@ -21,5 +21,5 @@ commit_history:
   2026-08: 0
   2026-09: 28
   2026-10: 0
-  2026-11: 19
-  2026-12: 1
+  2026-11: 29
+  2026-12: 17

@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - 书签和链接分享
-stargazers_count: 619
-updated_at: '2026-11-11'
+stargazers_count: 623
+updated_at: '2026-12-23'
 archived: false
 current_release:
   tag: 1.8.0
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 1
   2026-10: 3
   2026-11: 5
-  2026-12: 0
+  2026-12: 1

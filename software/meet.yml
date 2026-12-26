@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 流媒体 - 视频流媒体
-stargazers_count: 2546
-updated_at: '2026-12-22'
+stargazers_count: 2548
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: v1.41.0
-  published_at: '2026-12-17'
+  tag: v1.42.0
+  published_at: '2026-12-23'
 commit_history:
   2026-05: 102
   2026-06: 92
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 114
   2026-10: 100
   2026-11: 128
-  2026-12: 96
+  2026-12: 106

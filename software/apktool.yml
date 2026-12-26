@@ -8,8 +8,8 @@ platforms:
   - Java
 tags:
   - 软件开发 - IDE 和工具
-stargazers_count: 27682
-updated_at: '2026-12-14'
+stargazers_count: 27705
+updated_at: '2026-12-23'
 archived: false
 current_release:
   tag: v3.0.3
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 8
   2026-10: 10
   2026-11: 2
-  2026-12: 3
+  2026-12: 4

@@ -8,12 +8,12 @@ platforms:
 tags:
   - 监控和状态页面
 source_code_url: https://github.com/google/cadvisor
-stargazers_count: 19610
-updated_at: '2026-12-14'
+stargazers_count: 19616
+updated_at: '2026-12-24'
 archived: false
 current_release:
-  tag: v0.61.1
-  published_at: '2026-11-18'
+  tag: v0.62.0
+  published_at: '2026-12-24'
 commit_history:
   2026-04: 7
   2026-05: 4
@@ -23,5 +23,5 @@ commit_history:
   2026-09: 1
   2026-10: 2
   2026-11: 5
-  2026-12: 3
+  2026-12: 6
 source: awesome-sysadmin

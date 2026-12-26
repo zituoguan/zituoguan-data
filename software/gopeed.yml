@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - 文件传输 - 点对点文件共享
-stargazers_count: 30343
-updated_at: '2026-12-22'
+stargazers_count: 30494
+updated_at: '2026-12-26'
 archived: false
 current_release:
   tag: v2.0.0
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 59
   2026-10: 26
   2026-11: 37
-  2026-12: 69
+  2026-12: 87
