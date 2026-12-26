@@ -1,7 +1,7 @@
 name: Uncloud
 website_url: https://uncloud.run
 source_code_url: https://github.com/psviderski/uncloud
-description: 服务器备份和管理平台。
+description: 跨多台 Docker 主机部署和管理容器应用的轻量工具。
 licenses:
   - GPL-3.0
 platforms:

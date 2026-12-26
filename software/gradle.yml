@@ -1,6 +1,6 @@
 name: Gradle
 website_url: https://gradle.org/
-description: 另一种构建自动化系统。
+description: 现代化的多语言项目构建自动化系统。
 licenses:
   - Apache-2.0
 platforms:

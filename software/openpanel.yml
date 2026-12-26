@@ -1,7 +1,7 @@
 name: OpenPanel
 website_url: https://openpanel.com
 source_code_url: https://github.com/stefanpejcic/OpenPanel
-description: 服务器管理和运维控制面板。
+description: 基于容器的开源 Web 主机控制面板。
 licenses:
   - GPL-3.0
 platforms:

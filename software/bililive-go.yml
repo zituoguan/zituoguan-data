@@ -1,7 +1,7 @@
 name: Bililive Go
 website_url: https://github.com/hr3lxphr6j/bililive-go
 source_code_url: https://github.com/hr3lxphr6j/bililive-go
-description: 人力资源和员工管理平台。
+description: 直播录制工具，支持 Bilibili、斗鱼、Twitch 等平台。
 licenses:
   - MIT
 platforms:

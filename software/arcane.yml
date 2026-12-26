@@ -1,7 +1,7 @@
 name: Arcane
 website_url: https://getarcane.app
 source_code_url: https://github.com/getarcaneapp/arcane
-description: 应用部署和基础设施管理平台。
+description: 现代化的 Docker 容器管理与部署工具。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,6 +1,6 @@
 name: Zulip
 website_url: https://zulip.org
-description: 强大的群组聊天应用。
+description: 面向团队的开源群组聊天服务器。
 licenses:
   - Apache-2.0
 platforms:

@@ -1,6 +1,6 @@
 name: Graphite
 website_url: https://graphite.readthedocs.org/en/latest/
-description: 可扩展的图形服务器。
+description: 可扩展的实时指标采集、存储与图表系统。
 licenses:
   - Apache-2.0
 platforms:

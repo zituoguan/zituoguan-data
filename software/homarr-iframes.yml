@@ -1,7 +1,7 @@
 name: Homarr iFrames
 website_url: https://github.com/diogovalentte/homarr-iframes
 source_code_url: https://github.com/diogovalentte/homarr-iframes
-description: 现代化自托管仪表板。
+description: 将其他自托管服务以 iFrame 形式嵌入仪表板的组件。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Herdr
 website_url: https://herdr.dev
 source_code_url: https://github.com/ogulcancelik/herdr
-description: 编码智能体运行时的运行环境。
+description: 在终端中运行和管理多个编码智能体会话的工具。
 licenses:
   - AGPL-3.0
 platforms:

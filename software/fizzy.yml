@@ -1,7 +1,7 @@
 name: Fizzy
 website_url: https://fizzy.do
 source_code_url: https://github.com/basecamp/fizzy
-description: 轻量级即时通讯平台。
+description: 以看板为核心的轻量项目管理工具。
 licenses:
   - GPL-3.0
 platforms:

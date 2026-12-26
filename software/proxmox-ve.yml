@@ -1,6 +1,6 @@
 name: Proxmox VE
 website_url: https://www.proxmox.com/proxmox-ve
-description: 虚拟化管理解决方案。
+description: 开源虚拟机与容器管理平台。
 licenses:
   - GPL-2.0
 platforms:

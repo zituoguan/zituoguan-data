@@ -1,7 +1,7 @@
 name: Riven
 website_url: https://riven.tv
 source_code_url: https://github.com/rivenmedia/riven
-description: 轻松管理你的媒体库。
+description: 集成 Debrid 与追踪器的媒体库自动化管理工具。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: VERT
 website_url: https://vert.sh
 source_code_url: https://github.com/VERT-sh/VERT
-description: 基于设备的文件格式转换工具。
+description: 完全在本地浏览器运行的文件格式转换工具。
 licenses:
   - GPL-3.0
 platforms:

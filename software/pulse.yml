@@ -1,7 +1,7 @@
 name: Pulse
 website_url: https://pulserelay.pro
 source_code_url: https://github.com/rcourtman/Pulse
-description: 服务器性能监控和告警平台。
+description: 实时监控 Proxmox、Docker、Kubernetes 等基础设施的仪表板。
 licenses:
   - GPL-3.0
 platforms:

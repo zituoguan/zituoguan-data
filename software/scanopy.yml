@@ -1,7 +1,7 @@
 name: Scanopy
 website_url: https://scanopy.net
 source_code_url: https://github.com/scanopy/scanopy
-description: Web 应用安全扫描平台。
+description: 自动发现并绘制家庭实验室网络拓扑图的工具。
 licenses:
   - GPL-3.0
 platforms:

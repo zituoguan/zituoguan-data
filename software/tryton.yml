@@ -1,6 +1,6 @@
 name: Tryton
 website_url: https://www.tryton.org/
-description: 免费的开源商业解决方案。
+description: 开源企业资源规划与业务管理框架。
 licenses:
   - GPL-3.0
 platforms:

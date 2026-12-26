@@ -1,7 +1,7 @@
 name: Mirofish
 website_url: https://github.com/666ghj/MiroFish
 source_code_url: https://github.com/666ghj/MiroFish
-description: 简洁通用的群体智能引擎。
+description: 基于多智能体仿真预测趋势的群体智能引擎。
 licenses:
   - MIT
 platforms:

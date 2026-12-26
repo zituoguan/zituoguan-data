@@ -1,7 +1,7 @@
 name: TaxHacker
 website_url: https://taxhacker.app
 source_code_url: https://github.com/vas3k/TaxHacker
-description: 个人所得税计算和规划工具。
+description: 基于 AI 的自托管记账应用，可分析票据与交易生成报告。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,7 +1,7 @@
 name: Cashbook
 website_url: https://github.com/DingDangDog/cashbook
 source_code_url: https://github.com/DingDangDog/cashbook
-description: 电子书管理和阅读平台。
+description: 适合家庭部署的私人记账本应用。
 licenses:
   - MIT
 platforms:

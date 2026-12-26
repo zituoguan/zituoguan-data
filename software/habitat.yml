@@ -1,7 +1,7 @@
 name: Habitat
 website_url: https://gethabitat.org/
 source_code_url: https://github.com/carlnewton/habitat
-description: 面向本地社区的平台。
+description: 面向本地社区的自托管社交平台。
 licenses:
   - AGPL-3.0
 platforms:

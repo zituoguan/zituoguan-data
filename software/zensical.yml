@@ -1,7 +1,7 @@
 name: Zensical
 website_url: https://zensical.org/docs/
 source_code_url: https://github.com/zensical/zensical
-description: 跨平台日历和联系人同步服务。
+description: Material for MkDocs 团队开发的现代静态站点生成器。
 licenses:
   - GPL-3.0
 platforms:

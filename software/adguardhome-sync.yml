@@ -1,7 +1,7 @@
 name: AdGuardHome Sync
 website_url: https://github.com/bakito/adguardhome-sync
 source_code_url: https://github.com/bakito/adguardhome-sync
-description: DNS 域名解析和管理服务。
+description: 将 AdGuard Home 配置同步到多个副本实例的工具。
 licenses:
   - GPL-3.0
 platforms:

@@ -1,6 +1,6 @@
 name: Pimcore
 website_url: http://www.pimcore.com/
-description: 多渠道体验与互动管理平台。
+description: 集产品信息、主数据与数字资产管理的开源平台。
 licenses:
   - GPL-3.0
 platforms:

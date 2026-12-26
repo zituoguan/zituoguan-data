@@ -1,6 +1,6 @@
 name: Thelia
 website_url: https://thelia.net/
-description: 灵活的电子商务解决方案。
+description: 基于 Symfony 的开源电子商务框架。
 licenses:
   - LGPL-3.0
 platforms:

@@ -1,6 +1,6 @@
 name: Ghost
 website_url: https://ghost.org/
-description: 仅仅是一个博客平台。
+description: 现代发布平台，支持内容创作、会员订阅与邮件通讯。
 licenses:
   - MIT
 platforms:
