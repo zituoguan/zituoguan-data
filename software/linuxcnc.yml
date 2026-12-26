@@ -10,7 +10,7 @@ platforms:
   - deb
 tags:
   - 制造设备管理
-stargazers_count: 2587
+stargazers_count: 2590
 updated_at: '2026-12-25'
 archived: false
 current_release:
@@ -23,5 +23,5 @@ commit_history:
   2026-08: 346
   2026-09: 365
   2026-10: 311
-  2026-11: 307
-  2026-12: 123
+  2026-11: 308
+  2026-12: 130

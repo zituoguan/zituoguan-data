@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - 持续集成和持续部署
-stargazers_count: 11263
-updated_at: '2026-12-25'
+stargazers_count: 11280
+updated_at: '2026-12-26'
 archived: false
 current_release:
   tag: v3.5.0
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 312
   2026-10: 302
   2026-11: 546
-  2026-12: 568
+  2026-12: 637

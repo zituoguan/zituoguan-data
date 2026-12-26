@@ -10,8 +10,8 @@ platforms:
   - Docker
 tags:
   - 分析
-stargazers_count: 21783
-updated_at: '2026-12-24'
+stargazers_count: 21793
+updated_at: '2026-12-25'
 archived: false
 current_release:
   tag: v1.8.47
@@ -24,4 +24,4 @@ commit_history:
   2026-09: 257
   2026-10: 337
   2026-11: 458
-  2026-12: 886
+  2026-12: 898

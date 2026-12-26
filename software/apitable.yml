@@ -8,12 +8,12 @@ platforms:
   - TypeScript
 tags:
   - 软件开发 - 低代码
-stargazers_count: 15694
-updated_at: '2026-09-06'
+stargazers_count: 15693
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: v1.14.0-beta
-  published_at: '2026-09-06'
+  tag: v1.14.0-beta.1
+  published_at: '2026-12-25'
 commit_history:
   2026-05: 0
   2026-06: 0
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 3
   2026-10: 0
   2026-11: 0
-  2026-12: 0
+  2026-12: 1

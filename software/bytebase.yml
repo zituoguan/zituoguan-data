@@ -11,7 +11,7 @@ tags:
   - 数据库管理
 source_code_url: https://github.com/bytebase/bytebase
 stargazers_count: 14816
-updated_at: '2026-12-25'
+updated_at: '2026-12-26'
 archived: false
 current_release:
   tag: 3.26.0
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 371
   2026-10: 161
   2026-11: 575
-  2026-12: 248
+  2026-12: 260
