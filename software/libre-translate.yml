@@ -1,6 +1,6 @@
 name: Libre Translate
 website_url: https://libretranslate.com/
-description: 机器翻译 API。
+description: 可离线运行的开源机器翻译 API 服务。
 licenses:
   - AGPL-3.0
 platforms:

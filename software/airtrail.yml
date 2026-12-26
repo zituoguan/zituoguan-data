@@ -1,7 +1,7 @@
 name: AirTrail
 website_url: https://airtrail.johan.ohly.dk
 source_code_url: https://github.com/johanohly/AirTrail
-description: 个人飞行跟踪系统。
+description: 现代化的开源个人飞行记录追踪系统。
 licenses:
   - GPL-3.0
 platforms:

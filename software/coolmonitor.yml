@@ -1,7 +1,7 @@
 name: Coolmonitor
 website_url: https://github.com/star7th/coolmonitor
 source_code_url: https://github.com/star7th/coolmonitor
-description: 监控系统。
+description: 界面美观的网站、API 与 HTTPS 证书到期监控工具。
 licenses:
   - MIT
 platforms:

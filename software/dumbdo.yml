@@ -1,7 +1,7 @@
 name: DumbDo
 website_url: https://github.com/DumbWareio/DumbDo
 source_code_url: https://github.com/DumbWareio/DumbDo
-description: 极简待办清单应用。
+description: 极简易用的待办清单应用。
 licenses:
   - Apache-2.0
 platforms:

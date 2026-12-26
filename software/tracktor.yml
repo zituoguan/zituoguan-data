@@ -1,7 +1,7 @@
 name: Tracktor
 website_url: https://tracktor.bytedge.in
 source_code_url: https://github.com/javedh-dev/tracktor
-description: 车辆追踪管理系统。
+description: 记录车辆油耗、保养、保险与年检提醒的自托管车辆管理系统。
 licenses:
   - GPL-3.0
 platforms:

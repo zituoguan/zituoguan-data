@@ -1,7 +1,7 @@
 name: Melody
 website_url: https://github.com/foamzou/melody
 source_code_url: https://github.com/foamzou/melody
-description: 个人音乐播放器。
+description: 在咪咕、网易云、QQ 音乐等平台检索下载歌曲并上传云盘的音乐管理工具。
 licenses:
   - MIT
 platforms:

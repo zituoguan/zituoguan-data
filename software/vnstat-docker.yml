@@ -1,7 +1,7 @@
 name: Vnstat Docker
 website_url: https://github.com/vergoh/vnstat-docker
 source_code_url: https://github.com/vergoh/vnstat-docker
-description: 网络流量监控工具。
+description: 将 vnStat 网络流量数据以图表形式通过 HTTP 展示的 Docker 镜像。
 licenses:
   - MIT
 platforms:

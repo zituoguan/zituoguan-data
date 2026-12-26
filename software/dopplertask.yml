@@ -1,7 +1,7 @@
 name: Dopplertask
 website_url: https://github.com/dopplertask/dopplertask
 source_code_url: https://github.com/dopplertask/dopplertask
-description: 开源自动化工具。
+description: 通过 AI 智能体搭建自动化工作流、由人工审批执行的开源控制层。
 licenses:
   - MIT
 platforms:

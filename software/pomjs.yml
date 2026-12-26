@@ -1,6 +1,6 @@
 name: POMjs
 website_url: https://password.oppetmoln.se/
-description: 随机密码生成器。
+description: 无 Cookie、无追踪的随机密码生成器，支持多语言界面。
 licenses:
   - GPL-2.0
 platforms:

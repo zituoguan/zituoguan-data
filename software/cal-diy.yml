@@ -1,6 +1,6 @@
 name: Cal.diy
 website_url: https://cal.diy/
-description: 在线预约调度系统。
+description: 面向团队与个人的开源预约调度基础设施。
 licenses:
   - MIT
 platforms:

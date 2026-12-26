@@ -1,7 +1,7 @@
 name: Sympa
 website_url: https://www.sympa.community/
 source_code_url: https://github.com/sympa-community/sympa
-description: 邮件列表管理器。
+description: 开源邮件列表管理软件，支持讨论列表与订阅管理。
 licenses:
   - GPL-2.0
 platforms:

@@ -1,6 +1,6 @@
 name: OpenCart
 website_url: https://www.opencart.com
-description: 购物车解决方案。
+description: 基于 PHP 的开源电子商务与购物车系统。
 licenses:
   - GPL-3.0
 platforms:

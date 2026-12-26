@@ -1,7 +1,7 @@
 name: Sidequests
 website_url: https://github.com/need4swede/SideQuests
 source_code_url: https://github.com/need4swede/SideQuests
-description: 待办事项应用。
+description: 以目标任务为核心的待办事项追踪应用。
 licenses:
   - MIT
 platforms:

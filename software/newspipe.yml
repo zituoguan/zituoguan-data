@@ -1,6 +1,6 @@
 name: Newspipe
 website_url: https://git.sr.ht/~cedric/newspipe
-description: 网页新闻阅读器。
+description: 支持多用户、OPML 导入导出的自托管 Web 新闻聚合阅读器。
 licenses:
   - AGPL-3.0
 platforms:

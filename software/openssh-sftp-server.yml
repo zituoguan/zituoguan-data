@@ -1,6 +1,6 @@
 name: OpenSSH SFTP server
 website_url: https://www.openssh.com/
-description: 安全文件传输程序。
+description: 提供 SSH 远程登录与 SFTP 安全文件传输的服务程序。
 licenses:
   - BSD-2-Clause
 platforms:

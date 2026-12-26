@@ -1,6 +1,6 @@
 name: Munin
 website_url: https://munin-monitoring.org/
-description: 网络资源监控工具。
+description: 网络与系统资源监控工具，支持插件扩展采集项。
 licenses:
   - GPL-2.0
 platforms:

@@ -1,6 +1,6 @@
 name: Pretix
 website_url: https://pretix.eu/
-description: 活动票务销售平台。
+description: 面向会议、节庆等活动的开源票务销售系统。
 licenses:
   - AGPL-3.0
 platforms:

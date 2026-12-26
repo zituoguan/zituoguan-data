@@ -1,7 +1,7 @@
 name: SentryShot
 website_url: https://codeberg.org/SentryShot/sentryshot
 source_code_url: https://codeberg.org/SentryShot/sentryshot
-description: 视频监控管理系统。
+description: 支持低延迟实时预览与全天候录像的视频管理系统。
 licenses:
   - GPL-2.0
 platforms:

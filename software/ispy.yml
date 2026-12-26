@@ -1,7 +1,7 @@
 name: Ispy
 website_url: https://github.com/ispysoftware/iSpy
 source_code_url: https://github.com/ispysoftware/iSpy
-description: 开源视频监控软件。
+description: 支持运动检测告警的开源视频监控软件。
 licenses:
   - MIT
 platforms:

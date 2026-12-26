@@ -1,6 +1,6 @@
 name: Alf.io
 website_url: https://alf.io/
-description: 门票预订系统。
+description: 面向会议与活动的开源票务预订系统，支持售票与签到管理。
 licenses:
   - GPL-3.0
 platforms:

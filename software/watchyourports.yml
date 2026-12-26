@@ -1,7 +1,7 @@
 name: Watchyourports
 website_url: https://github.com/aceberg/WatchYourPorts
 source_code_url: https://github.com/aceberg/WatchYourPorts
-description: 端口监控工具。
+description: 监控本地服务器开放端口并导出到 InfluxDB 与 Grafana 的工具。
 licenses:
   - MIT
 platforms:

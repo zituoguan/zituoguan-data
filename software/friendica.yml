@@ -1,6 +1,6 @@
 name: Friendica
 website_url: https://friendi.ca/
-description: 社交通讯服务器。
+description: 支持联邦宇宙互联的开源社交网络平台。
 licenses:
   - AGPL-3.0
 platforms:

@@ -1,6 +1,6 @@
 name: ZeroMQ
 website_url: https://zeromq.org/
-description: 轻量级队列系统。
+description: 高性能异步消息队列库，用于分布式应用间通信。
 licenses:
   - GPL-3.0
 platforms:

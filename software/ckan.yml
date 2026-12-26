@@ -1,6 +1,6 @@
 name: CKAN
 website_url: https://ckan.org
-description: 构建开放数据网站。
+description: 用于发布和分享开放数据的开源数据管理平台。
 licenses:
   - AGPL-3.0
 platforms:

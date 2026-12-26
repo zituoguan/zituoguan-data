@@ -1,7 +1,7 @@
 name: Qqbot
 website_url: https://github.com/sliverp/qqbot
 source_code_url: https://github.com/sliverp/qqbot
-description: QQ 机器人服务。
+description: 将 AI 助手接入 QQ 私聊与群聊的 OpenClaw 频道插件。
 licenses:
   - MIT
 platforms:

@@ -1,6 +1,6 @@
 name: Mastodon
 website_url: https://joinmastodon.org/
-description: 联合式微博服务。
+description: 基于 ActivityPub 的去中心化微博网络。
 licenses:
   - AGPL-3.0
 platforms:

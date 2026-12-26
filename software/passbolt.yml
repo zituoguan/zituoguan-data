@@ -1,6 +1,6 @@
 name: Passbolt
 website_url: https://www.passbolt.com/
-description: 协作式密码管理器。
+description: 面向团队的开源协作密码管理器。
 licenses:
   - AGPL-3.0
 platforms:

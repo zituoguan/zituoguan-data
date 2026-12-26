@@ -1,7 +1,7 @@
 name: Ties
 website_url: https://github.com/raffomania/ties
 source_code_url: https://github.com/raffomania/ties
-description: 联邦式网站聚合器。
+description: 联邦式的网站内容聚合器。
 licenses:
   - GPL-3.0
 platforms:

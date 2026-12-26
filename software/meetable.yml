@@ -1,6 +1,6 @@
 name: Meetable
 website_url: https://events.indieweb.org
-description: 极简活动聚合器。
+description: 聚合展示个人活动页面的极简活动列表工具。
 licenses:
   - MIT
 platforms:

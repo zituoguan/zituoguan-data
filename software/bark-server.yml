@@ -1,7 +1,7 @@
 name: Bark Server
 website_url: https://github.com/Finb/bark-server
 source_code_url: https://github.com/Finb/bark-server
-description: Bark 的后端。
+description: Bark 推送通知服务的自托管后端。
 licenses:
   - MIT
 platforms:

@@ -1,6 +1,6 @@
 name: Miniflux
 website_url: https://miniflux.app/
-description: 极简新闻阅读器。
+description: 极简取向的订阅源阅读器，支持 Atom 与 JSON Feed。
 licenses:
   - Apache-2.0
 platforms:

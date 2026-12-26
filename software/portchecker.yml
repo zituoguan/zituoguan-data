@@ -1,7 +1,7 @@
 name: PortChecker
 website_url: https://portchecker.io
 source_code_url: https://github.com/dsgnr/portchecker.io
-description: 端口检查工具。
+description: 通过 REST API 与 Web 界面检查 TCP 端口开放状态的工具。
 licenses:
   - GPL-3.0
 platforms:

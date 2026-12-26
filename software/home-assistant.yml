@@ -1,6 +1,6 @@
 name: Home Assistant
 website_url: https://home-assistant.io/
-description: 家庭自动化平台。
+description: 注重本地控制与隐私的开源家庭自动化平台。
 licenses:
   - Apache-2.0
 platforms:

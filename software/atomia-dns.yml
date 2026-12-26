@@ -1,6 +1,6 @@
 name: Atomia DNS
 website_url: https://github.com/atomia/atomiadns/
-description: DNS 管理系统。
+description: 支持多租户、通过 API 管理海量 DNS 数据并同步到多台名称服务器的系统。
 licenses:
   - ISC
 platforms:

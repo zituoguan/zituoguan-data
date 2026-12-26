@@ -1,6 +1,6 @@
 name: Kresus
 website_url: https://kresus.org/
-description: 个人财务管理工具。
+description: 追踪银行账户余额与支出分类的开源个人财务管理器。
 licenses:
   - AGPL-3.0
 platforms:
