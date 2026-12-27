@@ -8,13 +8,16 @@ platforms:
   - Docker
 tags:
   - 知识管理
-stargazers_count: 723
-updated_at: '2026-07-20'
+stargazers_count: 1085
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: 6.35.1
-  published_at: '2026-07-20'
+  tag: 7.8.4
+  published_at: '2026-12-26'
 commit_history:
   2026-05: 138
   2026-06: 239
   2026-07: 98
+  2026-10: 372
+  2026-11: 352
+  2026-12: 196

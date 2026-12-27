@@ -10,8 +10,8 @@ platforms:
 tags:
   - 文件传输 - 对象存储和文件服务器
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/cloud-commander.webp
-stargazers_count: 2046
-updated_at: '2026-12-25'
+stargazers_count: 2045
+updated_at: '2026-12-26'
 archived: false
 current_release:
   tag: v20.0.2
@@ -24,4 +24,4 @@ commit_history:
   2026-09: 61
   2026-10: 10
   2026-11: 72
-  2026-12: 86
+  2026-12: 87

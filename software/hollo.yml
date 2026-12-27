@@ -10,7 +10,7 @@ tags:
   - 日志管理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/hollo.webp
 stargazers_count: 500
-updated_at: '2026-12-25'
+updated_at: '2026-12-26'
 archived: false
 current_release:
   tag: 0.9.27
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 59
   2026-10: 130
   2026-11: 87
-  2026-12: 16
+  2026-12: 17

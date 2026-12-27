@@ -9,13 +9,16 @@ platforms:
 tags:
   - 任务管理和待办清单
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/taskview.webp
-stargazers_count: 340
-updated_at: '2026-07-18'
+stargazers_count: 1865
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v1.50.2
-  published_at: '2026-07-12'
+  tag: v1.58.2
+  published_at: '2026-11-13'
 commit_history:
   2026-05: 42
   2026-06: 20
   2026-07: 38
+  2026-10: 40
+  2026-11: 55
+  2026-12: 34

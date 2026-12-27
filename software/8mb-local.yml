@@ -9,8 +9,8 @@ platforms:
 tags:
   - 身份管理 - 单点登录（SSO）
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/8mb-local.webp
-stargazers_count: 957
-updated_at: '2026-12-25'
+stargazers_count: 973
+updated_at: '2026-12-26'
 archived: false
 current_release:
   tag: v144.0.1
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 13
   2026-10: 0
   2026-11: 0
-  2026-12: 12
+  2026-12: 18

@@ -9,13 +9,16 @@ platforms:
 tags:
   - 流媒体 - 音频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/octo-fiesta.webp
-stargazers_count: 589
-updated_at: '2026-07-20'
+stargazers_count: 1016
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: v0.10
-  published_at: '2026-06-20'
+  tag: v0.12
+  published_at: '2026-12-19'
 commit_history:
   2026-05: 28
   2026-06: 21
   2026-07: 18
+  2026-10: 9
+  2026-11: 14
+  2026-12: 53

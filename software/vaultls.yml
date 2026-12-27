@@ -9,13 +9,16 @@ platforms:
 tags:
   - 密码管理器
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/vaultls.webp
-stargazers_count: 656
-updated_at: '2026-07-10'
+stargazers_count: 1232
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: v1.3.0
-  published_at: '2026-07-10'
+  tag: v1.5.0
+  published_at: '2026-12-23'
 commit_history:
   2026-05: 33
   2026-06: 8
   2026-07: 6
+  2026-10: 11
+  2026-11: 18
+  2026-12: 56

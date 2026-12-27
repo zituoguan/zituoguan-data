@@ -10,11 +10,11 @@ tags:
   - 流媒体 - 视频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/m3u-editor.webp
 stargazers_count: 924
-updated_at: '2026-12-24'
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v0.14.13
-  published_at: '2026-12-24'
+  tag: v0.14.14
+  published_at: '2026-12-26'
 commit_history:
   2026-05: 133
   2026-06: 348
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 144
   2026-10: 219
   2026-11: 143
-  2026-12: 36
+  2026-12: 40

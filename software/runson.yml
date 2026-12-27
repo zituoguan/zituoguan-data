@@ -9,13 +9,16 @@ platforms:
 tags:
   - 持续集成和持续部署
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/runson.webp
-stargazers_count: 1246
-updated_at: '2026-06-26'
+stargazers_count: 1470
+updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: v2.12.9
-  published_at: '2026-07-02'
+  tag: v3.8.1
+  published_at: '2026-12-18'
 commit_history:
   2026-05: 6
   2026-06: 4
   2026-07: 0
+  2026-10: 3
+  2026-11: 4
+  2026-12: 3

@@ -10,8 +10,8 @@ tags:
   - 文件传输 - 对象存储和文件服务器
   - 文件传输和同步
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/hoodik.webp
-stargazers_count: 1591
-updated_at: '2026-12-19'
+stargazers_count: 1592
+updated_at: '2026-12-26'
 archived: false
 current_release:
   tag: v2.6.5
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 2
   2026-10: 11
   2026-11: 8
-  2026-12: 46
+  2026-12: 47

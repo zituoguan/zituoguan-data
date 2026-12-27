@@ -9,13 +9,16 @@ platforms:
 tags:
   - 监控和状态页面
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/notifiarr.webp
-stargazers_count: 911
-updated_at: '2026-03-09'
+stargazers_count: 955
+updated_at: '2026-12-24'
 archived: false
 current_release:
-  tag: v0.9.5
-  published_at: '2026-03-08'
+  tag: v0.11.0
+  published_at: '2026-12-24'
 commit_history:
   2026-05: 0
   2026-06: 0
   2026-07: 0
+  2026-10: 48
+  2026-11: 176
+  2026-12: 166

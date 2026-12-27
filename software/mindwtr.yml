@@ -9,12 +9,12 @@ platforms:
 tags:
   - 笔记工具
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/mindwtr.webp
-stargazers_count: 2655
-updated_at: '2026-12-25'
+stargazers_count: 2659
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v1.4.0
-  published_at: '2026-12-13'
+  tag: v1.4.1
+  published_at: '2026-12-26'
 commit_history:
   2026-05: 527
   2026-06: 744
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 1461
   2026-10: 2049
   2026-11: 1490
-  2026-12: 1225
+  2026-12: 1349

@@ -9,7 +9,7 @@ platforms:
 tags:
   - 流媒体 - 视频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/radarec.webp
-stargazers_count: 65
+stargazers_count: 66
 updated_at: '2026-05-18'
 archived: false
 current_release:
@@ -19,3 +19,6 @@ commit_history:
   2026-05: 1
   2026-06: 0
   2026-07: 0
+  2026-10: 0
+  2026-11: 0
+  2026-12: 0

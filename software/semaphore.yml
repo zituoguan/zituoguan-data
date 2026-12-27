@@ -10,13 +10,16 @@ platforms:
 tags:
   - 部署自动化
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/semaphore.webp
-stargazers_count: 13892
-updated_at: '2026-07-20'
+stargazers_count: 14650
+updated_at: '2026-12-24'
 archived: false
 current_release:
-  tag: v2.19.5-beta11
-  published_at: '2026-07-19'
+  tag: v2.20.26
+  published_at: '2026-12-16'
 commit_history:
   2026-05: 110
   2026-06: 124
   2026-07: 142
+  2026-10: 513
+  2026-11: 395
+  2026-12: 200

@@ -8,15 +8,18 @@ platforms:
 tags:
   - 日志管理
 source_code_url: https://github.com/rsyslog/rsyslog
-stargazers_count: 2320
-updated_at: '2026-07-20'
+stargazers_count: 2361
+updated_at: '2026-12-27'
 archived: false
 current_release:
-  tag: v8.2606.0
-  published_at: '2026-06-25'
+  tag: v8.2612.1
+  published_at: '2026-12-08'
 commit_history:
   2026-04: 216
   2026-05: 762
   2026-06: 364
   2026-07: 155
+  2026-10: 342
+  2026-11: 566
+  2026-12: 562
 source: awesome-sysadmin

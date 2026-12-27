@@ -9,13 +9,16 @@ platforms:
 tags:
   - 身份管理 - 单点登录（SSO）
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/rauthy.webp
-stargazers_count: 1225
-updated_at: '2026-07-20'
+stargazers_count: 1579
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v0.36.0
-  published_at: '2026-07-06'
+  tag: v0.38.5
+  published_at: '2026-12-23'
 commit_history:
   2026-05: 24
   2026-06: 20
   2026-07: 10
+  2026-10: 59
+  2026-11: 151
+  2026-12: 80

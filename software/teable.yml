@@ -9,13 +9,16 @@ platforms:
 tags:
   - 数据库管理
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/teable.webp
-stargazers_count: 21511
-updated_at: '2026-07-18'
+stargazers_count: 22134
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: release.2026-07-20T11-53-25Z.2296
-  published_at: '2026-07-20'
+  tag: release.2026-12-23T13-42-39Z.4470
+  published_at: '2026-12-24'
 commit_history:
   2026-05: 3
   2026-06: 0
   2026-07: 10
+  2026-10: 10
+  2026-11: 11
+  2026-12: 19

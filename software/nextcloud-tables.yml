@@ -9,13 +9,16 @@ platforms:
 tags:
   - 文件传输 - 对象存储和文件服务器
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/nextcloud-tables.webp
-stargazers_count: 210
-updated_at: '2026-07-20'
+stargazers_count: 222
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v2.2.0
-  published_at: '2026-06-02'
+  tag: v2.5.0
+  published_at: '2026-11-24'
 commit_history:
   2026-05: 171
   2026-06: 149
   2026-07: 82
+  2026-10: 219
+  2026-11: 295
+  2026-12: 181

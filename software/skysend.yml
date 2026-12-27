@@ -9,13 +9,16 @@ platforms:
 tags:
   - 知识管理
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/skysend.webp
-stargazers_count: 283
-updated_at: '2026-07-15'
+stargazers_count: 486
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v2.11.3
-  published_at: '2026-06-21'
+  tag: v3.6.0
+  published_at: '2026-12-27'
 commit_history:
   2026-05: 152
   2026-06: 16
   2026-07: 7
+  2026-10: 175
+  2026-11: 41
+  2026-12: 116

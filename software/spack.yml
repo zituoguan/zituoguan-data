@@ -9,15 +9,18 @@ platforms:
 tags:
   - 构建工具
 source_code_url: https://github.com/spack/spack
-stargazers_count: 5095
-updated_at: '2026-07-20'
+stargazers_count: 5199
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: v1.2.2
-  published_at: '2026-07-20'
+  tag: v1.2.3
+  published_at: '2026-12-17'
 commit_history:
   2026-04: 112
   2026-05: 56
   2026-06: 107
   2026-07: 78
+  2026-10: 39
+  2026-11: 63
+  2026-12: 55
 source: awesome-sysadmin

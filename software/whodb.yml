@@ -9,13 +9,16 @@ platforms:
 tags:
   - 数据库管理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/whodb.webp
-stargazers_count: 4931
-updated_at: '2026-07-20'
+stargazers_count: 5088
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: 0.121.0
-  published_at: '2026-07-16'
+  tag: 0.145.0
+  published_at: '2026-12-25'
 commit_history:
   2026-05: 278
   2026-06: 350
   2026-07: 158
+  2026-10: 317
+  2026-11: 164
+  2026-12: 168

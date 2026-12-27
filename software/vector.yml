@@ -9,13 +9,16 @@ platforms:
 tags:
   - 日志管理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/vector.webp
-stargazers_count: 22206
-updated_at: '2026-07-20'
+stargazers_count: 23227
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: vdev-v0.3.8
-  published_at: '2026-07-20'
+  tag: v0.64.0
+  published_at: '2026-12-14'
 commit_history:
   2026-05: 109
   2026-06: 101
   2026-07: 89
+  2026-10: 291
+  2026-11: 235
+  2026-12: 155

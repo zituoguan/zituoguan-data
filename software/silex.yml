@@ -9,13 +9,16 @@ platforms:
 tags:
   - 内容管理系统（CMS）
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/silex.webp
-stargazers_count: 2898
-updated_at: '2026-07-20'
+stargazers_count: 3071
+updated_at: '2026-12-27'
 archived: false
 current_release:
-  tag: v3.9.0-canary.6
-  published_at: '2026-07-15'
+  tag: v3.10.1
+  published_at: '2026-12-04'
 commit_history:
   2026-05: 79
   2026-06: 158
   2026-07: 23
+  2026-10: 30
+  2026-11: 20
+  2026-12: 15

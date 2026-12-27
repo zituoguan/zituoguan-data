@@ -9,13 +9,16 @@ platforms:
 tags:
   - 地图和全球定位系统（GPS）
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/reitti.webp
-stargazers_count: 2370
-updated_at: '2026-07-19'
+stargazers_count: 2753
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v5.1.0
-  published_at: '2026-07-13'
+  tag: v5.14.4
+  published_at: '2026-12-26'
 commit_history:
   2026-05: 3
   2026-06: 19
   2026-07: 18
+  2026-10: 90
+  2026-11: 158
+  2026-12: 152

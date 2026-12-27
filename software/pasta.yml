@@ -9,13 +9,16 @@ platforms:
 tags:
   - 流媒体 - 视频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/pasta.webp
-stargazers_count: 440
-updated_at: '2026-07-07'
+stargazers_count: 462
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: 2.2.13
-  published_at: '2026-06-30'
+  tag: 3.1.0
+  published_at: '2026-12-09'
 commit_history:
   2026-05: 8
   2026-06: 13
   2026-07: 4
+  2026-10: 18
+  2026-11: 9
+  2026-12: 8

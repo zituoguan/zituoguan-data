@@ -9,8 +9,8 @@ tags:
   - DNS - 控制面板与域名管理
 demo_url: https://www.nsupdate.info/account/register/
 source_code_url: https://github.com/nsupdate-info/nsupdate.info
-stargazers_count: 1131
-updated_at: '2026-05-13'
+stargazers_count: 1139
+updated_at: '2026-12-24'
 archived: false
 current_release:
   tag: 0.13.0
@@ -20,4 +20,7 @@ commit_history:
   2026-05: 40
   2026-06: 0
   2026-07: 0
+  2026-10: 0
+  2026-11: 24
+  2026-12: 4
 source: awesome-sysadmin

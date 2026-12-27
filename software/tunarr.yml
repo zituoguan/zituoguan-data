@@ -9,13 +9,16 @@ platforms:
 tags:
   - 流媒体 - 视频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/tunarr.webp
-stargazers_count: 2470
-updated_at: '2026-07-19'
+stargazers_count: 2800
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v1.3.9
-  published_at: '2026-07-17'
+  tag: v2026.12.1
+  published_at: '2026-12-17'
 commit_history:
   2026-05: 55
   2026-06: 32
   2026-07: 11
+  2026-10: 151
+  2026-11: 133
+  2026-12: 177

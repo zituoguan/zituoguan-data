@@ -9,13 +9,16 @@ platforms:
 tags:
   - 工单
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/secrover.webp
-stargazers_count: 252
-updated_at: '2026-06-02'
+stargazers_count: 263
+updated_at: '2026-12-03'
 archived: false
 current_release:
-  tag: 0.11.0
-  published_at: '2026-06-02'
+  tag: 0.13.0
+  published_at: '2026-11-03'
 commit_history:
   2026-05: 6
   2026-06: 5
   2026-07: 0
+  2026-10: 7
+  2026-11: 16
+  2026-12: 1

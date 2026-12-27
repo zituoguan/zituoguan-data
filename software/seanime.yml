@@ -9,13 +9,16 @@ platforms:
 tags:
   - 流媒体 - 视频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/seanime.webp
-stargazers_count: 3910
-updated_at: '2026-07-17'
+stargazers_count: 4441
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v3.10.1
-  published_at: '2026-07-17'
+  tag: v3.10.6
+  published_at: '2026-12-26'
 commit_history:
   2026-05: 39
   2026-06: 45
   2026-07: 67
+  2026-10: 20
+  2026-11: 10
+  2026-12: 6

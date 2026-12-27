@@ -1,6 +1,6 @@
 name: OwnTracks Recorder
 website_url: https://github.com/owntracks/recorder
-description: "存储并访问由[OwnTracks](https://owntracks.org/)位置跟踪应用发布的数据。"
+description: 存储并访问由[OwnTracks](https://owntracks.org/)位置跟踪应用发布的数据。
 licenses:
   - GPL-2.0
 platforms:

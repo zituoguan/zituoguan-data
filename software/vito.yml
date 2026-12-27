@@ -9,13 +9,16 @@ platforms:
 tags:
   - 自动化
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/vito.webp
-stargazers_count: 3175
-updated_at: '2026-07-15'
+stargazers_count: 3291
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: 4.0.1
-  published_at: '2026-07-10'
+  tag: 4.3.0
+  published_at: '2026-11-16'
 commit_history:
   2026-05: 56
   2026-06: 52
   2026-07: 8
+  2026-10: 18
+  2026-11: 38
+  2026-12: 38

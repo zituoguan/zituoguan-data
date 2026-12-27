@@ -9,11 +9,11 @@ platforms:
 tags:
   - 笔记工具
 stargazers_count: 7825
-updated_at: '2026-07-01'
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v2.2-beta.2
-  published_at: '2026-01-23'
+  tag: v2.3.0
+  published_at: '2026-12-26'
 commit_history:
   2026-05: 0
   2026-06: 2
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 0
-  2026-12: 0
+  2026-12: 4

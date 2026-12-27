@@ -9,13 +9,16 @@ platforms:
 tags:
   - 媒体管理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/recyclarr.webp
-stargazers_count: 2038
-updated_at: '2026-07-20'
+stargazers_count: 2207
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v8.7.0
-  published_at: '2026-07-15'
+  tag: v9.2.0
+  published_at: '2026-12-19'
 commit_history:
   2026-05: 41
   2026-06: 37
   2026-07: 26
+  2026-10: 51
+  2026-11: 326
+  2026-12: 402

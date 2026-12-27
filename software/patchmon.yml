@@ -9,13 +9,16 @@ platforms:
 tags:
   - 监控和状态页面
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/patchmon.webp
-stargazers_count: 3139
-updated_at: '2026-05-01'
+stargazers_count: 3825
+updated_at: '2026-11-09'
 archived: false
 current_release:
-  tag: v2.0.2
-  published_at: '2026-04-28'
+  tag: v2.1.8
+  published_at: '2026-11-06'
 commit_history:
   2026-05: 1
   2026-06: 0
   2026-07: 0
+  2026-10: 577
+  2026-11: 55
+  2026-12: 0

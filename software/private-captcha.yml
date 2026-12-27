@@ -9,13 +9,16 @@ platforms:
 tags:
   - 身份管理 - 工具和 Web 界面
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/private-captcha.webp
-stargazers_count: 184
-updated_at: '2026-07-19'
+stargazers_count: 198
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v1.38.0
-  published_at: '2026-07-06'
+  tag: v1.48.0
+  published_at: '2026-12-08'
 commit_history:
   2026-05: 98
   2026-06: 101
   2026-07: 54
+  2026-10: 162
+  2026-11: 23
+  2026-12: 85

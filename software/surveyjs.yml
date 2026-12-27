@@ -9,13 +9,16 @@ platforms:
 tags:
   - 投票和活动
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/surveyjs.webp
-stargazers_count: 4809
-updated_at: '2026-07-20'
+stargazers_count: 4958
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v2.5.34
-  published_at: '2026-07-14'
+  tag: v3.5.0
+  published_at: '2026-12-23'
 commit_history:
   2026-05: 68
   2026-06: 61
   2026-07: 44
+  2026-10: 332
+  2026-11: 419
+  2026-12: 225

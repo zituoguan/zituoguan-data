@@ -9,8 +9,8 @@ tags:
   - 故障排查
 source_code_url: https://github.com/mitmproxy/mitmproxy
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/mitmproxy.webp
-stargazers_count: 48079
-updated_at: '2026-12-18'
+stargazers_count: 48118
+updated_at: '2026-12-26'
 archived: false
 current_release:
   tag: v12.3.2
@@ -24,5 +24,5 @@ commit_history:
   2026-09: 8
   2026-10: 43
   2026-11: 26
-  2026-12: 18
+  2026-12: 22
 source: awesome-sysadmin

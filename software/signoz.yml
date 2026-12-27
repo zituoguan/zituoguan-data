@@ -11,13 +11,16 @@ platforms:
 tags:
   - 监控和状态页面
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/signoz.webp
-stargazers_count: 31379
-updated_at: '2026-07-20'
+stargazers_count: 32904
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v0.133.0
-  published_at: '2026-07-15'
+  tag: v0.157.2
+  published_at: '2026-12-23'
 commit_history:
   2026-05: 214
   2026-06: 205
   2026-07: 171
+  2026-10: 157
+  2026-11: 237
+  2026-12: 175

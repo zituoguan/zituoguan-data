@@ -9,13 +9,16 @@ platforms:
 tags:
   - 文档管理 - 电子书
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/storybook.webp
-stargazers_count: 90634
-updated_at: '2026-07-20'
+stargazers_count: 92105
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v10.6.0-alpha.2
-  published_at: '2026-07-20'
+  tag: v11.1.0
+  published_at: '2026-12-22'
 commit_history:
   2026-05: 1030
   2026-06: 1159
   2026-07: 408
+  2026-10: 2493
+  2026-11: 2542
+  2026-12: 1189

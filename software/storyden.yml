@@ -9,13 +9,16 @@ platforms:
 tags:
   - 通信 - 社交网络和论坛
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/storyden.webp
-stargazers_count: 321
-updated_at: '2026-07-08'
+stargazers_count: 359
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: v1.26.13
-  published_at: '2026-07-06'
+  tag: v1.26.17
+  published_at: '2026-11-14'
 commit_history:
   2026-05: 48
   2026-06: 116
   2026-07: 38
+  2026-10: 174
+  2026-11: 96
+  2026-12: 24

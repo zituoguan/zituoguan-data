@@ -9,13 +9,16 @@ platforms:
 tags:
   - 任务管理和待办清单
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/operately.webp
-stargazers_count: 498
-updated_at: '2026-07-20'
+stargazers_count: 643
+updated_at: '2026-12-27'
 archived: false
 current_release:
-  tag: 1.8.0
-  published_at: '2026-07-17'
+  tag: 1.12.0
+  published_at: '2026-12-18'
 commit_history:
   2026-05: 142
   2026-06: 153
   2026-07: 94
+  2026-10: 136
+  2026-11: 219
+  2026-12: 239

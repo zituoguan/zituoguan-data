@@ -9,13 +9,16 @@ platforms:
 tags:
   - 媒体管理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/posterizarr.webp
-stargazers_count: 911
-updated_at: '2026-07-19'
+stargazers_count: 1013
+updated_at: '2026-12-22'
 archived: false
 current_release:
-  tag: 3.0.4
-  published_at: '2026-07-19'
+  tag: 4.0.13
+  published_at: '2026-12-22'
 commit_history:
   2026-05: 103
   2026-06: 221
   2026-07: 198
+  2026-10: 299
+  2026-11: 377
+  2026-12: 144

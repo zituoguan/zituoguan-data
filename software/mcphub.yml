@@ -9,7 +9,7 @@ platforms:
 tags:
   - 生成式人工智能（GenAI）
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/mcphub.webp
-stargazers_count: 2947
+stargazers_count: 2950
 updated_at: '2026-12-26'
 archived: false
 current_release:
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 104
   2026-10: 126
   2026-11: 94
-  2026-12: 328
+  2026-12: 347

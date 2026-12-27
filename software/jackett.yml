@@ -9,12 +9,12 @@ platforms:
 tags:
   - 媒体管理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/jackett.webp
-stargazers_count: 16540
+stargazers_count: 16544
 updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v0.25.273
-  published_at: '2026-12-25'
+  tag: v0.25.282
+  published_at: '2026-12-26'
 commit_history:
   2026-05: 147
   2026-06: 137
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 222
   2026-10: 231
   2026-11: 198
-  2026-12: 192
+  2026-12: 200

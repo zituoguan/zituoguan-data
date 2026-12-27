@@ -9,13 +9,16 @@ platforms:
 tags:
   - 远程访问
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/nexterm.webp
-stargazers_count: 4856
-updated_at: '2026-07-20'
+stargazers_count: 5204
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: v1.2.2-BETA
-  published_at: '2026-07-19'
+  tag: v1.2.3-BETA
+  published_at: '2026-11-27'
 commit_history:
   2026-05: 229
   2026-06: 131
   2026-07: 360
+  2026-10: 119
+  2026-11: 683
+  2026-12: 206

@@ -8,15 +8,18 @@ platforms:
 tags:
   - 虚拟专用网络（VPN）
 source_code_url: https://github.com/strongswan/strongswan
-stargazers_count: 2918
-updated_at: '2026-07-06'
+stargazers_count: 3098
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: 6.0.7
-  published_at: '2026-06-08'
+  tag: 6.2.0
+  published_at: '2026-12-07'
 commit_history:
   2026-04: 59
   2026-05: 54
   2026-06: 17
   2026-07: 2
+  2026-10: 70
+  2026-11: 119
+  2026-12: 44
 source: awesome-sysadmin

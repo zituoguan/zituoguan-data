@@ -9,13 +9,16 @@ platforms:
 tags:
   - 代理
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/nps-enhanced.webp
-stargazers_count: 1027
-updated_at: '2026-06-10'
+stargazers_count: 1169
+updated_at: '2026-12-06'
 archived: false
 current_release:
-  tag: v0.34.7
-  published_at: '2026-03-12'
+  tag: v0.35.8
+  published_at: '2026-12-06'
 commit_history:
   2026-05: 0
   2026-06: 1
   2026-07: 0
+  2026-10: 50
+  2026-11: 358
+  2026-12: 3

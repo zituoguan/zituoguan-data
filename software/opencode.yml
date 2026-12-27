@@ -11,13 +11,16 @@ platforms:
 tags:
   - 软件开发 - IDE 和工具
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/opencode.webp
-stargazers_count: 187896
-updated_at: '2026-07-20'
+stargazers_count: 236638
+updated_at: '2026-12-27'
 archived: false
 current_release:
-  tag: v1.18.4
-  published_at: '2026-07-20'
+  tag: v2.6.7
+  published_at: '2026-12-22'
 commit_history:
   2026-05: 1572
   2026-06: 1049
   2026-07: 423
+  2026-10: 2413
+  2026-11: 4697
+  2026-12: 5498

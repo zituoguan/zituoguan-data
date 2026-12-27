@@ -9,13 +9,16 @@ platforms:
 tags:
   - 容器
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/sablier.webp
-stargazers_count: 2814
-updated_at: '2026-07-17'
+stargazers_count: 3215
+updated_at: '2026-12-24'
 archived: false
 current_release:
-  tag: v1.15.0
-  published_at: '2026-07-09'
+  tag: v1.22.2
+  published_at: '2026-12-24'
 commit_history:
   2026-05: 71
   2026-06: 10
   2026-07: 42
+  2026-10: 92
+  2026-11: 53
+  2026-12: 33

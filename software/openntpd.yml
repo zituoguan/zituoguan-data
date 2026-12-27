@@ -8,12 +8,15 @@ platforms:
 tags:
   - 时间服务器
 source_code_url: https://github.com/openntpd-portable/openntpd-openbsd/
-stargazers_count: 23
-updated_at: '2026-04-22'
+stargazers_count: 24
+updated_at: '2026-09-18'
 archived: false
 commit_history:
   2026-04: 6
   2026-05: 0
   2026-06: 0
   2026-07: 0
+  2026-10: 0
+  2026-11: 0
+  2026-12: 0
 source: awesome-sysadmin

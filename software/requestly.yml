@@ -9,8 +9,8 @@ platforms:
 tags:
   - 代理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/requestly.webp
-stargazers_count: 6740
-updated_at: '2026-06-24'
+stargazers_count: 6773
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: changelog-2026.03.23
@@ -19,3 +19,6 @@ commit_history:
   2026-05: 10
   2026-06: 6
   2026-07: 0
+  2026-10: 0
+  2026-11: 0
+  2026-12: 1

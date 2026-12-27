@@ -9,15 +9,18 @@ tags:
   - 网络配置管理
 source_code_url: https://github.com/phpipam/phpipam
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/phpipam.webp
-stargazers_count: 2764
-updated_at: '2026-04-25'
+stargazers_count: 2847
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v1.8.1
-  published_at: '2026-04-27'
+  tag: v1.9.5
+  published_at: '2026-12-20'
 commit_history:
   2026-04: 20
   2026-05: 0
   2026-06: 0
   2026-07: 0
+  2026-10: 28
+  2026-11: 41
+  2026-12: 39
 source: awesome-sysadmin

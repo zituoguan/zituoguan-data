@@ -9,13 +9,16 @@ platforms:
 tags:
   - 网络工具
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/web-check.webp
-stargazers_count: 34226
-updated_at: '2026-07-11'
+stargazers_count: 35927
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: 2.1.0
-  published_at: '2026-05-07'
+  tag: 2.4.0
+  published_at: '2026-11-05'
 commit_history:
   2026-05: 82
   2026-06: 5
   2026-07: 8
+  2026-10: 92
+  2026-11: 28
+  2026-12: 27

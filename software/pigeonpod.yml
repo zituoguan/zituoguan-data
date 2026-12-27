@@ -9,13 +9,16 @@ platforms:
 tags:
   - 流媒体 - 音频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/pigeonpod.webp
-stargazers_count: 1151
-updated_at: '2026-06-05'
+stargazers_count: 1222
+updated_at: '2026-10-09'
 archived: false
 current_release:
-  tag: 1.30.0
-  published_at: '2026-06-05'
+  tag: 1.31.0
+  published_at: '2026-10-09'
 commit_history:
   2026-05: 13
   2026-06: 23
   2026-07: 0
+  2026-10: 16
+  2026-11: 0
+  2026-12: 0

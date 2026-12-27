@@ -9,13 +9,16 @@ platforms:
 tags:
   - 知识管理
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/speakr.webp
-stargazers_count: 3528
-updated_at: '2026-07-15'
+stargazers_count: 4298
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: v0.10.2-alpha
-  published_at: '2026-07-15'
+  tag: v0.12.17
+  published_at: '2026-12-24'
 commit_history:
   2026-05: 91
   2026-06: 385
   2026-07: 64
+  2026-10: 289
+  2026-11: 824
+  2026-12: 712

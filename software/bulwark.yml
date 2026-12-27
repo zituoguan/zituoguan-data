@@ -9,12 +9,12 @@ platforms:
 tags:
   - 通信 - 电子邮件 - 完整解决方案
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/bulwark.webp
-stargazers_count: 1782
-updated_at: '2026-12-26'
+stargazers_count: 1791
+updated_at: '2026-12-27'
 archived: false
 current_release:
-  tag: 1.25.2
-  published_at: '2026-12-25'
+  tag: 1.26.0
+  published_at: '2026-12-26'
 commit_history:
   2026-05: 349
   2026-06: 151
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 507
   2026-10: 1869
   2026-11: 2840
-  2026-12: 2967
+  2026-12: 3028

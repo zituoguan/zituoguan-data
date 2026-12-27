@@ -10,7 +10,7 @@ tags:
 source_code_url: https://github.com/buildbot/buildbot
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/buildbot.webp
 stargazers_count: 5496
-updated_at: '2026-12-24'
+updated_at: '2026-12-26'
 archived: false
 current_release:
   tag: v4.3.0
@@ -24,5 +24,5 @@ commit_history:
   2026-09: 27
   2026-10: 122
   2026-11: 180
-  2026-12: 216
+  2026-12: 311
 source: awesome-sysadmin

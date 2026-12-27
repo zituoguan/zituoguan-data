@@ -9,13 +9,16 @@ platforms:
 tags:
   - 自动化
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/xyops.webp
-stargazers_count: 4578
-updated_at: '2026-07-20'
+stargazers_count: 6412
+updated_at: '2026-12-27'
 archived: false
 current_release:
-  tag: v1.0.84
-  published_at: '2026-07-20'
+  tag: v1.1.27
+  published_at: '2026-12-27'
 commit_history:
   2026-05: 104
   2026-06: 145
   2026-07: 72
+  2026-10: 78
+  2026-11: 72
+  2026-12: 89

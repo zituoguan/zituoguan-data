@@ -8,12 +8,15 @@ platforms:
 tags:
   - 虚拟化
 source_code_url: https://github.com/OpenNebula/one
-stargazers_count: 1715
-updated_at: '2026-07-20'
+stargazers_count: 1785
+updated_at: '2026-12-22'
 archived: false
 commit_history:
   2026-04: 39
   2026-05: 63
   2026-06: 40
   2026-07: 43
+  2026-10: 88
+  2026-11: 75
+  2026-12: 86
 source: awesome-sysadmin

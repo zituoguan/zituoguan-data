@@ -9,13 +9,16 @@ platforms:
 tags:
   - RSS 阅读器
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/nextcloud-news.webp
-stargazers_count: 991
-updated_at: '2026-07-20'
+stargazers_count: 1022
+updated_at: '2026-12-27'
 archived: false
 current_release:
-  tag: 28.7.0-beta.1
-  published_at: '2026-07-19'
+  tag: 30.0.0
+  published_at: '2026-12-23'
 commit_history:
   2026-05: 76
   2026-06: 52
   2026-07: 36
+  2026-10: 57
+  2026-11: 45
+  2026-12: 107

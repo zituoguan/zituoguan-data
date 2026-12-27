@@ -9,13 +9,16 @@ platforms:
 tags:
   - URL 缩短服务
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/sink.webp
-stargazers_count: 6958
-updated_at: '2026-07-19'
+stargazers_count: 7359
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v0.3.0
-  published_at: '2026-07-18'
+  tag: v0.4.1
+  published_at: '2026-12-25'
 commit_history:
   2026-05: 44
   2026-06: 9
   2026-07: 61
+  2026-10: 4
+  2026-11: 9
+  2026-12: 93

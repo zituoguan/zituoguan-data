@@ -9,12 +9,15 @@ tags:
   - IT 资产管理
 demo_url: https://www.racktables.org/demo.php
 source_code_url: https://github.com/RackTables/racktables
-stargazers_count: 810
-updated_at: '2026-06-26'
+stargazers_count: 815
+updated_at: '2026-12-17'
 archived: false
 commit_history:
   2026-04: 0
   2026-05: 0
   2026-06: 3
   2026-07: 0
+  2026-10: 0
+  2026-11: 0
+  2026-12: 11
 source: awesome-sysadmin

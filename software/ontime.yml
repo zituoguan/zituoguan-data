@@ -9,13 +9,16 @@ platforms:
 tags:
   - 日历和联系人
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/ontime.webp
-stargazers_count: 914
-updated_at: '2026-07-19'
+stargazers_count: 997
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: v4.10.0
-  published_at: '2026-07-01'
+  tag: v4.16.1
+  published_at: '2026-12-12'
 commit_history:
   2026-05: 23
   2026-06: 12
   2026-07: 35
+  2026-10: 130
+  2026-11: 61
+  2026-12: 15

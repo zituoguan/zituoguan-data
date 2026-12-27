@@ -9,13 +9,16 @@ platforms:
 tags:
   - 流媒体 - 视频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/viniplay.webp
-stargazers_count: 552
-updated_at: '2026-01-05'
+stargazers_count: 574
+updated_at: '2026-12-10'
 archived: false
 current_release:
-  tag: v0.11.0
-  published_at: '2026-01-05'
+  tag: v0.12.0
+  published_at: '2026-12-10'
 commit_history:
   2026-05: 0
   2026-06: 0
   2026-07: 0
+  2026-10: 2
+  2026-11: 3
+  2026-12: 4

@@ -1,6 +1,6 @@
 name: Synapse
 website_url: https://element-hq.github.io/synapse/latest/index.html
-description: "用于 [Matrix](https://matrix.org/) 的服务器，Matrix 是一种用于分散式持久通信的开放标准。"
+description: 用于 [Matrix](https://matrix.org/) 的服务器，Matrix 是一种用于分散式持久通信的开放标准。
 licenses:
   - Apache-2.0
 platforms:
@@ -10,7 +10,7 @@ tags:
   - 通信 - 定制通信系统
 source_code_url: https://github.com/element-hq/synapse
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/synapse.webp
-stargazers_count: 4902
+stargazers_count: 4906
 updated_at: '2026-12-23'
 archived: false
 current_release:
