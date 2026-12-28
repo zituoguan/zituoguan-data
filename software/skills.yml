@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - AI 智能体
-stargazers_count: 358090
-updated_at: '2026-12-23'
+stargazers_count: 358662
+updated_at: '2026-12-27'
 archived: false
 current_release:
   tag: v1.3.2
@@ -20,4 +20,4 @@ commit_history:
   2026-07: 152
   2026-10: 58
   2026-11: 22
-  2026-12: 47
+  2026-12: 52

@@ -10,8 +10,8 @@ platforms:
 tags:
   - 笔记工具
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/affine.webp
-stargazers_count: 83347
-updated_at: '2026-12-26'
+stargazers_count: 83385
+updated_at: '2026-12-28'
 archived: false
 current_release:
   tag: v0.27.5
@@ -19,4 +19,4 @@ current_release:
 commit_history:
   2026-10: 36
   2026-11: 109
-  2026-12: 44
+  2026-12: 49

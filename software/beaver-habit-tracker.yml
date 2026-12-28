@@ -10,7 +10,7 @@ tags:
   - 工时记录
 demo_url: https://beaverhabits.com/demo
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/beaver-habit-tracker.webp
-stargazers_count: 1898
+stargazers_count: 1902
 updated_at: '2026-12-27'
 archived: false
 current_release:
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 1
   2026-10: 3
   2026-11: 4
-  2026-12: 8
+  2026-12: 9

@@ -10,8 +10,8 @@ platforms:
   - Nix
 tags:
   - DNS
-stargazers_count: 2072
-updated_at: '2026-12-26'
+stargazers_count: 2075
+updated_at: '2026-12-27'
 archived: false
 current_release:
   tag: v0.26.0
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 45
   2026-10: 51
   2026-11: 49
-  2026-12: 69
+  2026-12: 72

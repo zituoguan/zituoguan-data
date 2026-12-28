@@ -9,12 +9,12 @@ platforms:
 tags:
   - 流媒体 - 音频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/music-assistant.webp
-stargazers_count: 3512
-updated_at: '2026-12-27'
+stargazers_count: 3519
+updated_at: '2026-12-28'
 archived: false
 current_release:
-  tag: 2.11.2
-  published_at: '2026-12-24'
+  tag: 2.11.3
+  published_at: '2026-12-27'
 commit_history:
   2026-05: 196
   2026-06: 425
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 427
   2026-10: 608
   2026-11: 883
-  2026-12: 1051
+  2026-12: 1082

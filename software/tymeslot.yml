@@ -9,16 +9,16 @@ platforms:
 tags:
   - 投票和活动
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/tymeslot.webp
-stargazers_count: 354
-updated_at: '2026-12-26'
+stargazers_count: 357
+updated_at: '2026-12-27'
 archived: false
 current_release:
-  tag: v1.67.0
-  published_at: '2026-12-26'
+  tag: v1.67.1
+  published_at: '2026-12-27'
 commit_history:
   2026-05: 654
   2026-06: 423
   2026-07: 188
   2026-10: 3134
   2026-11: 1410
-  2026-12: 1804
+  2026-12: 1811

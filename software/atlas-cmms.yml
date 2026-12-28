@@ -10,8 +10,8 @@ platforms:
 tags:
   - 企业资源规划（ERP）
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/atlas-cmms.webp
-stargazers_count: 909
-updated_at: '2026-12-26'
+stargazers_count: 908
+updated_at: '2026-12-27'
 archived: false
 current_release:
   tag: v1.9.0
@@ -24,4 +24,4 @@ commit_history:
   2026-09: 129
   2026-10: 30
   2026-11: 33
-  2026-12: 60
+  2026-12: 145

@@ -14,7 +14,7 @@ tags:
   - 任务管理和待办清单
 demo_url: https://demo.gauzy.co
 stargazers_count: 8985
-updated_at: '2026-12-24'
+updated_at: '2026-12-27'
 archived: false
 current_release:
   tag: v111.348.2
@@ -31,4 +31,4 @@ commit_history:
   2026-09: 662
   2026-10: 3942
   2026-11: 4342
-  2026-12: 979
+  2026-12: 1045

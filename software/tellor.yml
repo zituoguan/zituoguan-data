@@ -11,7 +11,7 @@ tags:
   - 任务管理和待办清单
 demo_url: https://tellor.cc/demo/?b=18486f63be6bb5f2
 stargazers_count: 16
-updated_at: '2026-12-10'
+updated_at: '2026-12-27'
 archived: false
 current_release:
   tag: v1.3.0
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 3
-  2026-12: 1
+  2026-12: 2

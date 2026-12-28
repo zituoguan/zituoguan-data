@@ -9,7 +9,7 @@ platforms:
 tags:
   - 文件传输 - 点对点文件共享
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/gopeed.webp
-stargazers_count: 30536
+stargazers_count: 30580
 updated_at: '2026-12-27'
 archived: false
 current_release:
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 59
   2026-10: 26
   2026-11: 37
-  2026-12: 90
+  2026-12: 94

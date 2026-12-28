@@ -9,8 +9,8 @@ tags:
   - 监控和状态页面
 source_code_url: https://github.com/louislam/uptime-kuma
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/uptime-kuma.webp
-stargazers_count: 95957
-updated_at: '2026-12-24'
+stargazers_count: 95993
+updated_at: '2026-12-27'
 archived: false
 current_release:
   tag: 2.5.13
@@ -22,5 +22,5 @@ commit_history:
   2026-07: 10
   2026-10: 116
   2026-11: 108
-  2026-12: 57
+  2026-12: 58
 source: awesome-sysadmin

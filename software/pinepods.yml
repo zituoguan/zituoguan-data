@@ -10,7 +10,7 @@ tags:
   - 流媒体 - 音频流媒体
 demo_url: https://try.pinepods.online
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/pinepods.webp
-stargazers_count: 1156
+stargazers_count: 1159
 updated_at: '2026-12-27'
 archived: false
 current_release:
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 9
   2026-10: 202
   2026-11: 184
-  2026-12: 411
+  2026-12: 471

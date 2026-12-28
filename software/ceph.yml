@@ -9,8 +9,8 @@ tags:
   - 分布式文件系统
 source_code_url: https://github.com/ceph/ceph
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/ceph.webp
-stargazers_count: 17364
-updated_at: '2026-12-26'
+stargazers_count: 17367
+updated_at: '2026-12-27'
 archived: false
 commit_history:
   2026-04: 815
@@ -19,7 +19,7 @@ commit_history:
   2026-07: 1067
   2026-08: 1153
   2026-09: 1133
-  2026-10: 1471
+  2026-10: 1475
   2026-11: 1487
-  2026-12: 1160
+  2026-12: 1183
 source: awesome-sysadmin

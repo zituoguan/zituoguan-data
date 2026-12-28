@@ -9,8 +9,8 @@ platforms:
 tags:
   - 流媒体 - 音频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/minuspod.webp
-stargazers_count: 651
-updated_at: '2026-12-26'
+stargazers_count: 654
+updated_at: '2026-12-28'
 archived: false
 commit_history:
   2026-05: 72
@@ -20,7 +20,7 @@ commit_history:
   2026-09: 53
   2026-10: 51
   2026-11: 90
-  2026-12: 80
+  2026-12: 85
 current_release:
   tag: v2.105.8
   published_at: '2026-12-23'

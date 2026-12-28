@@ -10,7 +10,7 @@ tags:
   - 容器
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/docktail.webp
 stargazers_count: 1650
-updated_at: '2026-12-24'
+updated_at: '2026-12-27'
 archived: false
 current_release:
   tag: 1.9.4
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 18
   2026-10: 24
   2026-11: 20
-  2026-12: 12
+  2026-12: 13
