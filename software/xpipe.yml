@@ -9,16 +9,16 @@ platforms:
 tags:
   - 远程访问
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/xpipe.webp
-stargazers_count: 14716
-updated_at: '2026-12-14'
+stargazers_count: 14717
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: '25.4'
-  published_at: '2026-12-17'
+  tag: '25.5'
+  published_at: '2026-12-29'
 commit_history:
   2026-05: 24
   2026-06: 47
   2026-07: 19
   2026-10: 197
   2026-11: 15
-  2026-12: 18
+  2026-12: 95

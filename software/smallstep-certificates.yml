@@ -8,8 +8,8 @@ platforms:
 tags:
   - 身份管理 - 工具和 Web 界面
 source_code_url: https://github.com/smallstep/certificates
-stargazers_count: 9198
-updated_at: '2026-12-24'
+stargazers_count: 9199
+updated_at: '2026-12-28'
 archived: false
 current_release:
   tag: v0.31.0
@@ -21,5 +21,5 @@ commit_history:
   2026-07: 20
   2026-10: 27
   2026-11: 35
-  2026-12: 86
+  2026-12: 96
 source: awesome-sysadmin

@@ -9,8 +9,8 @@ tags:
   - 指标采集
 source_code_url: https://github.com/grafana/grafana
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/grafana.webp
-stargazers_count: 78617
-updated_at: '2026-12-25'
+stargazers_count: 78635
+updated_at: '2026-12-28'
 archived: false
 current_release:
   tag: v13.4.1
@@ -24,5 +24,5 @@ commit_history:
   2026-09: 1139
   2026-10: 1437
   2026-11: 1537
-  2026-12: 1054
+  2026-12: 1076
 source: awesome-sysadmin

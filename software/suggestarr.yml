@@ -10,15 +10,15 @@ tags:
   - 流媒体 - 视频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/suggestarr.webp
 stargazers_count: 1439
-updated_at: '2026-12-22'
+updated_at: '2026-12-28'
 archived: false
 current_release:
-  tag: v3.8.0
-  published_at: '2026-12-20'
+  tag: v3.9.0
+  published_at: '2026-12-28'
 commit_history:
   2026-05: 95
   2026-06: 45
   2026-07: 50
   2026-10: 163
   2026-11: 121
-  2026-12: 73
+  2026-12: 122

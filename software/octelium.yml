@@ -9,8 +9,8 @@ platforms:
 tags:
   - 投票和活动
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/octelium.webp
-stargazers_count: 4305
-updated_at: '2026-12-27'
+stargazers_count: 4307
+updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v0.55.0
@@ -21,4 +21,4 @@ commit_history:
   2026-07: 58
   2026-10: 190
   2026-11: 175
-  2026-12: 110
+  2026-12: 125

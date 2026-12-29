@@ -9,8 +9,8 @@ platforms:
 tags:
   - 日志管理
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/logdy.webp
-stargazers_count: 2331
-updated_at: '2026-12-27'
+stargazers_count: 2333
+updated_at: '2026-12-28'
 archived: false
 current_release:
   tag: v0.23.1
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 0
-  2026-12: 374
+  2026-12: 377

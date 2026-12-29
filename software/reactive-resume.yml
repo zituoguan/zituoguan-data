@@ -11,8 +11,8 @@ tags:
 source_code_url: https://github.com/reactive-resume/reactive-resume
 demo_url: https://rxresu.me/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/reactive-resume.webp
-stargazers_count: 47001
-updated_at: '2026-12-27'
+stargazers_count: 47026
+updated_at: '2026-12-28'
 archived: false
 current_release:
   tag: v6.1.4
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 330
   2026-10: 292
   2026-11: 975
-  2026-12: 131
+  2026-12: 132

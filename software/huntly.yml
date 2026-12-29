@@ -9,7 +9,7 @@ platforms:
 tags:
   - AI 第二大脑
 stargazers_count: 2352
-updated_at: '2026-12-27'
+updated_at: '2026-12-28'
 archived: false
 current_release:
   tag: v0.6.9
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 0
-  2026-12: 6
+  2026-12: 7

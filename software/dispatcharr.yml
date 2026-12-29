@@ -9,8 +9,8 @@ platforms:
 tags:
   - 流媒体 - 视频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/dispatcharr.webp
-stargazers_count: 4693
-updated_at: '2026-12-23'
+stargazers_count: 4700
+updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v0.35.1
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 180
   2026-10: 181
   2026-11: 100
-  2026-12: 84
+  2026-12: 85

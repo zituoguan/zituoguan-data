@@ -10,12 +10,12 @@ platforms:
 tags:
   - PaaS
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/dokploy.webp
-stargazers_count: 39241
-updated_at: '2026-12-25'
+stargazers_count: 39267
+updated_at: '2026-12-28'
 archived: false
 current_release:
-  tag: v0.32.0
-  published_at: '2026-12-24'
+  tag: v0.32.1
+  published_at: '2026-12-28'
 commit_history:
   2026-05: 81
   2026-06: 65
@@ -24,4 +24,4 @@ commit_history:
   2026-09: 249
   2026-10: 237
   2026-11: 429
-  2026-12: 534
+  2026-12: 553

@@ -8,10 +8,10 @@ platforms:
   - Docker
 tags:
   - 投票和活动
-stargazers_count: 5414
-updated_at: '2026-12-27'
+stargazers_count: 5416
+updated_at: '2026-12-29'
 archived: false
 commit_history:
   2026-10: 1099
   2026-11: 701
-  2026-12: 1597
+  2026-12: 1624

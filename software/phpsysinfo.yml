@@ -10,7 +10,7 @@ tags:
 source_code_url: https://github.com/phpsysinfo/phpsysinfo
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/phpsysinfo.webp
 stargazers_count: 1417
-updated_at: '2026-11-14'
+updated_at: '2026-12-28'
 archived: false
 current_release:
   tag: v3.4.7
@@ -21,6 +21,6 @@ commit_history:
   2026-06: 11
   2026-07: 4
   2026-10: 13
-  2026-11: 6
-  2026-12: 0
+  2026-11: 7
+  2026-12: 2
 source: awesome-sysadmin

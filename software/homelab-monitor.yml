@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 监控和状态页面
-stargazers_count: 257
-updated_at: '2026-12-27'
+stargazers_count: 259
+updated_at: '2026-12-28'
 archived: false
 current_release:
-  tag: v0.45.1
-  published_at: '2026-12-27'
+  tag: v0.45.2
+  published_at: '2026-12-28'
 commit_history:
   2026-05: 84
   2026-06: 329
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 114
   2026-10: 75
   2026-11: 55
-  2026-12: 72
+  2026-12: 76

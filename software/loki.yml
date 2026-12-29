@@ -9,8 +9,8 @@ tags:
   - 日志管理
 source_code_url: https://github.com/grafana/loki
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/loki.webp
-stargazers_count: 29691
-updated_at: '2026-12-24'
+stargazers_count: 29697
+updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v3.7.11
@@ -24,5 +24,5 @@ commit_history:
   2026-09: 355
   2026-10: 620
   2026-11: 447
-  2026-12: 265
+  2026-12: 269
 source: awesome-sysadmin

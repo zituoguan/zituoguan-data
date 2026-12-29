@@ -9,8 +9,8 @@ platforms:
 tags:
   - 流媒体 - 音频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/feishin.webp
-stargazers_count: 10752
-updated_at: '2026-12-27'
+stargazers_count: 10759
+updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v1.17.0
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 114
   2026-10: 27
   2026-11: 18
-  2026-12: 7
+  2026-12: 8

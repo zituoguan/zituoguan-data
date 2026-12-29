@@ -9,8 +9,8 @@ platforms:
 tags:
   - 分析
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/rotki.webp
-stargazers_count: 4119
-updated_at: '2026-12-26'
+stargazers_count: 4121
+updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v1.44.3
@@ -21,4 +21,4 @@ commit_history:
   2026-07: 260
   2026-10: 503
   2026-11: 730
-  2026-12: 1062
+  2026-12: 1332

@@ -12,8 +12,8 @@ tags:
   - 自动化
 demo_url: https://fredy-demo.orange-coding.net
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/fredy.webp
-stargazers_count: 1759
-updated_at: '2026-12-26'
+stargazers_count: 1760
+updated_at: '2026-12-28'
 archived: false
 current_release:
   tag: 32.3.1
@@ -30,4 +30,4 @@ commit_history:
   2026-09: 99
   2026-10: 49
   2026-11: 68
-  2026-12: 61
+  2026-12: 65

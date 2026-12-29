@@ -9,12 +9,12 @@ platforms:
 tags:
   - 物联网（IoT）
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/esphome.webp
-stargazers_count: 12366
-updated_at: '2026-12-28'
+stargazers_count: 12383
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: 2026.12.2
-  published_at: '2026-12-20'
+  tag: 2026.12.3
+  published_at: '2026-12-29'
 commit_history:
   2026-05: 467
   2026-06: 434
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 819
   2026-10: 1807
   2026-11: 1294
-  2026-12: 935
+  2026-12: 1001

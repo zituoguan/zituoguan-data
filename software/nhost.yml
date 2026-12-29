@@ -10,12 +10,12 @@ platforms:
 tags:
   - PaaS
 source_code_url: https://github.com/nhost/nhost
-stargazers_count: 9420
-updated_at: '2026-12-25'
+stargazers_count: 9421
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: constellation@0.9.1
-  published_at: '2026-12-25'
+  tag: '@nhost/dashboard@3.18.0'
+  published_at: '2026-12-28'
 commit_history:
   2026-04: 89
   2026-05: 137
@@ -23,5 +23,5 @@ commit_history:
   2026-07: 41
   2026-10: 131
   2026-11: 105
-  2026-12: 125
+  2026-12: 133
 source: awesome-sysadmin

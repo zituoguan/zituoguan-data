@@ -9,16 +9,16 @@ platforms:
 tags:
   - 监控和状态页面
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/peekaping.webp
-stargazers_count: 1248
-updated_at: '2026-12-26'
+stargazers_count: 1250
+updated_at: '2026-12-28'
 archived: false
 current_release:
-  tag: 0.2.1
-  published_at: '2026-12-26'
+  tag: 0.3.0
+  published_at: '2026-12-28'
 commit_history:
   2026-05: 3
   2026-06: 0
   2026-07: 0
   2026-10: 393
   2026-11: 13
-  2026-12: 68
+  2026-12: 70

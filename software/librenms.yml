@@ -9,8 +9,8 @@ tags:
   - 监控和状态页面
 source_code_url: https://github.com/librenms/librenms
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/librenms.webp
-stargazers_count: 5095
-updated_at: '2026-12-27'
+stargazers_count: 5099
+updated_at: '2026-12-28'
 archived: false
 current_release:
   tag: 26.12.2
@@ -24,5 +24,5 @@ commit_history:
   2026-09: 195
   2026-10: 302
   2026-11: 304
-  2026-12: 235
+  2026-12: 272
 source: awesome-sysadmin

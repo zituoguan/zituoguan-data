@@ -9,8 +9,8 @@ platforms:
 tags:
   - 监控和状态页面
 stargazers_count: 63
-updated_at: '2026-12-22'
-archived: false
+updated_at: '2026-12-28'
+archived: true
 commit_history:
   2026-05: 9
   2026-06: 9
@@ -19,4 +19,4 @@ commit_history:
   2026-09: 0
   2026-10: 6
   2026-11: 3
-  2026-12: 1
+  2026-12: 2

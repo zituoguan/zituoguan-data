@@ -9,8 +9,8 @@ platforms:
 tags:
   - 健康和健身
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/endurain.webp
-stargazers_count: 2489
-updated_at: '2026-12-24'
+stargazers_count: 2499
+updated_at: '2026-12-28'
 archived: false
 current_release:
   tag: v0.22.4
@@ -18,4 +18,4 @@ current_release:
 commit_history:
   2026-10: 40
   2026-11: 13
-  2026-12: 16
+  2026-12: 20

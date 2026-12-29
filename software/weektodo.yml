@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 任务管理和待办清单
-stargazers_count: 2212
+stargazers_count: 2219
 updated_at: '2026-12-27'
 archived: false
 current_release:
-  tag: v2.2.0
-  published_at: '2024-02-12'
+  tag: v3.0.0
+  published_at: '2026-12-28'
 commit_history:
   2026-10: 0
   2026-11: 64

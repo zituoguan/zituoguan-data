@@ -9,16 +9,16 @@ platforms:
 tags:
   - 代理
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/nginx-ui.webp
-stargazers_count: 11999
-updated_at: '2026-12-27'
+stargazers_count: 12001
+updated_at: '2026-12-28'
 archived: false
 current_release:
-  tag: v3.4.0
-  published_at: '2026-12-24'
+  tag: v3.5.0
+  published_at: '2026-12-28'
 commit_history:
   2026-05: 46
   2026-06: 21
   2026-07: 23
   2026-10: 169
   2026-11: 303
-  2026-12: 222
+  2026-12: 233

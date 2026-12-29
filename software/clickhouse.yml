@@ -10,18 +10,18 @@ platforms:
 tags:
   - 数据库管理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/clickhouse.webp
-stargazers_count: 51801
-updated_at: '2026-12-28'
+stargazers_count: 51819
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v26.8.78.4-lts
-  published_at: '2026-12-27'
+  tag: v26.8.79.8-lts
+  published_at: '2026-12-28'
 commit_history:
   2026-05: 7948
   2026-06: 10754
   2026-07: 14002
   2026-08: 17094
   2026-09: 17931
-  2026-10: 17092
-  2026-11: 19418
-  2026-12: 19806
+  2026-10: 17148
+  2026-11: 19494
+  2026-12: 20712
