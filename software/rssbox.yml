@@ -9,13 +9,16 @@ platforms:
 tags:
   - RSS 阅读器
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/rssbox.webp
-stargazers_count: 674
-updated_at: '2026-04-11'
+stargazers_count: 686
+updated_at: '2026-12-25'
 archived: false
 current_release:
-  tag: 2026.4.11
-  published_at: '2026-04-11'
+  tag: 2026.12.11
+  published_at: '2026-12-11'
 commit_history:
   2026-05: 0
   2026-06: 0
   2026-07: 0
+  2026-10: 16
+  2026-11: 52
+  2026-12: 12

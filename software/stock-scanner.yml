@@ -8,11 +8,11 @@ platforms:
   - Docker
 tags:
   - IT 资产管理
-stargazers_count: 1183
+stargazers_count: 1182
 updated_at: '2026-03-02'
 archived: false
 current_release:
-  tag: 2.6
+  tag: '2.6'
   published_at: '2025-06-23'
 commit_history:
   2026-10: 0

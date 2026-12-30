@@ -8,15 +8,18 @@ platforms:
 tags:
   - 持续集成和持续部署
 source_code_url: https://github.com/woodpecker-ci/woodpecker
-stargazers_count: 7480
-updated_at: '2026-07-20'
+stargazers_count: 8474
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v3.16.0
-  published_at: '2026-06-27'
+  tag: v3.21.0
+  published_at: '2026-11-25'
 commit_history:
   2026-04: 122
   2026-05: 143
   2026-06: 104
   2026-07: 60
+  2026-10: 217
+  2026-11: 156
+  2026-12: 104
 source: awesome-sysadmin

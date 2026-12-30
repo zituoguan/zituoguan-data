@@ -9,13 +9,16 @@ platforms:
 tags:
   - 虚拟专用网络（VPN）
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/tapmap.webp
-stargazers_count: 1161
-updated_at: '2026-07-20'
+stargazers_count: 1959
+updated_at: '2026-12-27'
 archived: false
 current_release:
-  tag: v1.8.1
-  published_at: '2026-06-29'
+  tag: v1.16.2
+  published_at: '2026-12-27'
 commit_history:
   2026-05: 34
   2026-06: 12
   2026-07: 9
+  2026-10: 0
+  2026-11: 23
+  2026-12: 14

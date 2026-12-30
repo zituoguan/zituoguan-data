@@ -9,15 +9,18 @@ tags:
   - 代码编辑器
 source_code_url: https://github.com/VSCodium/vscodium
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/vscodium.webp
-stargazers_count: 32430
-updated_at: '2026-07-10'
+stargazers_count: 34647
+updated_at: '2026-11-29'
 archived: false
 current_release:
-  tag: 1.126.04524
-  published_at: '2026-07-07'
+  tag: 1.143.17232
+  published_at: '2026-10-28'
 commit_history:
   2026-04: 33
   2026-05: 31
   2026-06: 0
   2026-07: 12
+  2026-10: 30
+  2026-11: 4
+  2026-12: 0
 source: awesome-sysadmin

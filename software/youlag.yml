@@ -9,13 +9,16 @@ platforms:
 tags:
   - 流媒体 - 视频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/youlag.webp
-stargazers_count: 597
-updated_at: '2026-05-21'
+stargazers_count: 628
+updated_at: '2026-10-31'
 archived: false
 current_release:
-  tag: v4.4.2
-  published_at: '2026-05-21'
+  tag: v4.6.0
+  published_at: '2026-11-01'
 commit_history:
   2026-05: 52
   2026-06: 0
   2026-07: 0
+  2026-10: 29
+  2026-11: 0
+  2026-12: 0

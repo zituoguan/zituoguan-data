@@ -9,13 +9,16 @@ platforms:
 tags:
   - 生成式人工智能（GenAI）
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/willow.webp
-stargazers_count: 3075
-updated_at: '2026-02-12'
+stargazers_count: 3153
+updated_at: '2026-08-04'
 archived: false
 current_release:
-  tag: 0.4.2
-  published_at: '2026-02-12'
+  tag: 0.4.3
+  published_at: '2026-07-21'
 commit_history:
   2026-05: 0
   2026-06: 0
   2026-07: 0
+  2026-10: 0
+  2026-11: 0
+  2026-12: 0

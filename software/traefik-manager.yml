@@ -9,13 +9,16 @@ platforms:
 tags:
   - 代理
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/traefik-manager.webp
-stargazers_count: 886
-updated_at: '2026-07-20'
+stargazers_count: 1775
+updated_at: '2026-12-28'
 archived: false
 current_release:
-  tag: v1.7.2
-  published_at: '2026-07-20'
+  tag: v1.17.3
+  published_at: '2026-12-28'
 commit_history:
   2026-05: 95
   2026-06: 104
   2026-07: 35
+  2026-10: 52
+  2026-11: 111
+  2026-12: 386

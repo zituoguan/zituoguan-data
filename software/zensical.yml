@@ -9,13 +9,16 @@ platforms:
 tags:
   - 日历和联系人
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/zensical.webp
-stargazers_count: 5257
-updated_at: '2026-07-17'
+stargazers_count: 6537
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v0.0.51
-  published_at: '2026-07-17'
+  tag: v0.1.8
+  published_at: '2026-12-24'
 commit_history:
   2026-05: 67
   2026-06: 23
   2026-07: 30
+  2026-10: 60
+  2026-11: 63
+  2026-12: 35

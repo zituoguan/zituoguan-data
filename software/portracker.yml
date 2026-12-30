@@ -9,13 +9,16 @@ platforms:
 tags:
   - 监控和状态页面
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/portracker.webp
-stargazers_count: 2250
-updated_at: '2026-05-05'
+stargazers_count: 2550
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v1.3.10
-  published_at: '2026-05-05'
+  tag: v1.3.20
+  published_at: '2026-12-26'
 commit_history:
   2026-05: 11
   2026-06: 0
   2026-07: 0
+  2026-10: 2
+  2026-11: 5
+  2026-12: 2

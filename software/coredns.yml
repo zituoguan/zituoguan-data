@@ -9,8 +9,8 @@ tags:
   - DNS - 服务器
 source_code_url: https://github.com/coredns/coredns
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/coredns.webp
-stargazers_count: 14540
-updated_at: '2026-12-23'
+stargazers_count: 14544
+updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v1.15.0
@@ -24,5 +24,5 @@ commit_history:
   2026-09: 82
   2026-10: 75
   2026-11: 57
-  2026-12: 67
+  2026-12: 82
 source: awesome-sysadmin

@@ -9,15 +9,18 @@ platforms:
 tags:
   - 配置管理
 source_code_url: https://github.com/OpenVoxProject/openvox
-stargazers_count: 177
-updated_at: '2026-07-20'
+stargazers_count: 225
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: 9.0.0-beta1
-  published_at: '2026-07-15'
+  tag: 9.5.0
+  published_at: '2026-11-19'
 commit_history:
   2026-04: 58
   2026-05: 42
   2026-06: 42
   2026-07: 86
+  2026-10: 65
+  2026-11: 97
+  2026-12: 63
 source: awesome-sysadmin

@@ -9,8 +9,8 @@ platforms:
 tags:
   - 备份
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/docker-volume-backup.webp
-stargazers_count: 4102
-updated_at: '2026-12-25'
+stargazers_count: 4106
+updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v2.52.0
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 31
   2026-10: 11
   2026-11: 23
-  2026-12: 18
+  2026-12: 21

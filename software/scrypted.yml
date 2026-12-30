@@ -9,13 +9,16 @@ platforms:
 tags:
   - 视频监控
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/scrypted.webp
-stargazers_count: 5810
-updated_at: '2026-07-16'
+stargazers_count: 6385
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v0.143.0
-  published_at: '2025-10-28'
+  tag: v0.149.1
+  published_at: '2026-12-07'
 commit_history:
   2026-05: 3
   2026-06: 10
   2026-07: 6
+  2026-10: 22
+  2026-11: 109
+  2026-12: 120

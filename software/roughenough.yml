@@ -9,15 +9,18 @@ platforms:
 tags:
   - 时间服务器
 source_code_url: https://github.com/int08h/roughenough
-stargazers_count: 147
-updated_at: '2026-07-14'
+stargazers_count: 154
+updated_at: '2026-12-30'
 archived: false
 current_release:
-  tag: 2.0.0-draft14
-  published_at: '2025-10-21'
+  tag: 2.2.0
+  published_at: '2026-10-12'
 commit_history:
   2026-04: 0
   2026-05: 26
   2026-06: 20
   2026-07: 9
+  2026-10: 91
+  2026-11: 0
+  2026-12: 30
 source: awesome-sysadmin

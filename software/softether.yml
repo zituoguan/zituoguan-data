@@ -8,15 +8,18 @@ platforms:
 tags:
   - 虚拟专用网络（VPN）
 source_code_url: https://github.com/SoftEtherVPN/SoftEtherVPN/
-stargazers_count: 13401
-updated_at: '2026-06-10'
+stargazers_count: 13954
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: 5.2.5188
-  published_at: '2025-07-18'
+  tag: 5.2.5192
+  published_at: '2026-11-23'
 commit_history:
   2026-04: 5
   2026-05: 7
   2026-06: 6
   2026-07: 0
+  2026-10: 19
+  2026-11: 56
+  2026-12: 16
 source: awesome-sysadmin

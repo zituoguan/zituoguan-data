@@ -9,13 +9,16 @@ platforms:
 tags:
   - 任务管理和待办清单
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/qbit-manage.webp
-stargazers_count: 1574
-updated_at: '2026-07-20'
+stargazers_count: 1688
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: latest-develop
-  published_at: '2026-07-20'
+  tag: v5.0.0
+  published_at: '2026-11-29'
 commit_history:
   2026-05: 3
   2026-06: 4
   2026-07: 77
+  2026-10: 112
+  2026-11: 144
+  2026-12: 55

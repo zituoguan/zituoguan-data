@@ -9,13 +9,16 @@ platforms:
 tags:
   - 监控和状态页面
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/wgdashboard.webp
-stargazers_count: 3657
-updated_at: '2026-06-05'
+stargazers_count: 3826
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: v4.3.3
-  published_at: '2026-04-10'
+  tag: v4.3.5
+  published_at: '2026-12-20'
 commit_history:
   2026-05: 0
   2026-06: 1
   2026-07: 0
+  2026-10: 8
+  2026-11: 8
+  2026-12: 9

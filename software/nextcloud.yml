@@ -1,6 +1,6 @@
 name: Nextcloud
 website_url: https://nextcloud.com/
-description: "从任何设备按照您的方式访问和共享您的文件、日历、联系人、邮件以及[更多](https://apps.nextcloud.com/)。"
+description: 从任何设备按照您的方式访问和共享您的文件、日历、联系人、邮件以及[更多](https://apps.nextcloud.com/)。
 licenses:
   - AGPL-3.0
 platforms:

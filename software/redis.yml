@@ -9,13 +9,16 @@ platforms:
 tags:
   - 数据库管理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/redis.webp
-stargazers_count: 75604
-updated_at: '2026-07-20'
+stargazers_count: 78190
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: 8.10-rc2
-  published_at: '2026-07-20'
+  tag: 8.12.2
+  published_at: '2026-12-08'
 commit_history:
   2026-05: 54
   2026-06: 44
   2026-07: 42
+  2026-10: 74
+  2026-11: 89
+  2026-12: 50

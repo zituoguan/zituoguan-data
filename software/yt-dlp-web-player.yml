@@ -9,13 +9,16 @@ platforms:
 tags:
   - 流媒体 - 视频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/yt-dlp-web-player.webp
-stargazers_count: 677
-updated_at: '2026-07-20'
+stargazers_count: 818
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: v1.0.1
-  published_at: '2026-07-08'
+  tag: v1.3.4
+  published_at: '2026-11-05'
 commit_history:
   2026-05: 38
   2026-06: 44
   2026-07: 61
+  2026-10: 80
+  2026-11: 21
+  2026-12: 20

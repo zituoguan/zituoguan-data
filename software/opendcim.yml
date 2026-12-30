@@ -10,15 +10,18 @@ tags:
   - IT 资产管理
 source_code_url: https://github.com/opendcim/openDCIM
 demo_url: https://opendcim.org/demo.html
-stargazers_count: 362
-updated_at: '2026-06-11'
+stargazers_count: 374
+updated_at: '2026-12-27'
 archived: false
 current_release:
-  tag: '23.04'
-  published_at: '2023-10-15'
+  tag: '26.02'
+  published_at: '2026-12-23'
 commit_history:
   2026-04: 1
   2026-05: 0
   2026-06: 8
   2026-07: 0
+  2026-10: 22
+  2026-11: 9
+  2026-12: 25
 source: awesome-sysadmin

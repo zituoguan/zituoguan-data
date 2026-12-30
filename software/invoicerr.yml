@@ -9,8 +9,8 @@ platforms:
 tags:
   - 自动化
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/invoicerr.webp
-stargazers_count: 738
-updated_at: '2026-12-25'
+stargazers_count: 739
+updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v1.4.5c
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 845
   2026-10: 599
   2026-11: 652
-  2026-12: 713
+  2026-12: 1302

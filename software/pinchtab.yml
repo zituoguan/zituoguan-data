@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - 软件开发 - IDE 和工具
-stargazers_count: 10672
-updated_at: '2026-12-22'
+stargazers_count: 10673
+updated_at: '2026-09-30'
 archived: false
 current_release:
   tag: v0.15.2

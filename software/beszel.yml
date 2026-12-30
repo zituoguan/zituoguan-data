@@ -9,12 +9,12 @@ tags:
   - 监控和状态页面
 source_code_url: https://github.com/henrygd/beszel
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/beszel.webp
-stargazers_count: 28412
-updated_at: '2026-12-24'
+stargazers_count: 28518
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v0.21.2
-  published_at: '2026-11-12'
+  tag: v0.22.0
+  published_at: '2026-12-29'
 commit_history:
   2026-04: 36
   2026-05: 4
@@ -24,5 +24,5 @@ commit_history:
   2026-09: 165
   2026-10: 117
   2026-11: 93
-  2026-12: 117
+  2026-12: 136
 source: awesome-sysadmin

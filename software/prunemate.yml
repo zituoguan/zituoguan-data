@@ -9,13 +9,16 @@ platforms:
 tags:
   - 相册
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/prunemate.webp
-stargazers_count: 464
-updated_at: '2026-02-15'
+stargazers_count: 469
+updated_at: '2026-11-21'
 archived: false
 current_release:
-  tag: V1.3.3
-  published_at: '2026-02-15'
+  tag: V2.0.0
+  published_at: '2026-11-21'
 commit_history:
   2026-05: 0
   2026-06: 0
   2026-07: 0
+  2026-10: 0
+  2026-11: 14
+  2026-12: 0

@@ -9,10 +9,16 @@ platforms:
 tags:
   - 投票和活动
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/obico.webp
-stargazers_count: 1875
-updated_at: '2026-07-11'
+stargazers_count: 1971
+updated_at: '2026-12-28'
 archived: false
 commit_history:
   2026-05: 6
   2026-06: 13
   2026-07: 17
+  2026-10: 18
+  2026-11: 74
+  2026-12: 33
+current_release:
+  tag: 2026.12.28
+  published_at: '2026-12-28'

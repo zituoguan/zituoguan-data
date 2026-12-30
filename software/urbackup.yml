@@ -10,15 +10,18 @@ tags:
   - 备份
 source_code_url: https://github.com/uroni/urbackup_backend
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/urbackup.webp
-stargazers_count: 887
-updated_at: '2026-01-15'
+stargazers_count: 977
+updated_at: '2026-11-09'
 archived: false
 current_release:
-  tag: 2.5.32client
-  published_at: '2026-06-17'
+  tag: 2.5.39
+  published_at: '2026-12-15'
 commit_history:
   2026-04: 0
   2026-05: 0
   2026-06: 0
   2026-07: 0
+  2026-10: 18
+  2026-11: 21
+  2026-12: 0
 source: awesome-sysadmin

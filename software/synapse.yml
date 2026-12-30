@@ -1,6 +1,6 @@
 name: Synapse
 website_url: https://element-hq.github.io/synapse/latest/index.html
-description: "用于 [Matrix](https://matrix.org/) 的服务器，Matrix 是一种用于分散式持久通信的开放标准。"
+description: 用于 [Matrix](https://matrix.org/) 的服务器，Matrix 是一种用于分散式持久通信的开放标准。
 licenses:
   - Apache-2.0
 platforms:

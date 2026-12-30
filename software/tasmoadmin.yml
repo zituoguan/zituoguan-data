@@ -9,13 +9,16 @@ platforms:
 tags:
   - 投票和活动
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/tasmoadmin.webp
-stargazers_count: 970
-updated_at: '2026-07-14'
+stargazers_count: 986
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v5.1.0-beta.2
-  published_at: '2026-06-22'
+  tag: v5.1.3
+  published_at: '2026-12-26'
 commit_history:
   2026-05: 0
   2026-06: 70
   2026-07: 3
+  2026-10: 13
+  2026-11: 47
+  2026-12: 26

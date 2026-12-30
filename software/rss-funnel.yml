@@ -9,12 +9,12 @@ platforms:
 tags:
   - RSS 阅读器
 stargazers_count: 161
-updated_at: '2026-02-28'
+updated_at: '2026-12-28'
 archived: false
 current_release:
-  tag: 0.1.4
-  published_at: '2024-08-06'
+  tag: 1.0.0
+  published_at: '2026-12-28'
 commit_history:
   2026-10: 0
   2026-11: 0
-  2026-12: 0
+  2026-12: 34

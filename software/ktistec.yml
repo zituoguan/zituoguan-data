@@ -10,11 +10,11 @@ tags:
   - 通信 - 社交网络和论坛
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/ktistec.webp
 stargazers_count: 436
-updated_at: '2026-12-19'
+updated_at: '2026-12-27'
 archived: false
 current_release:
-  tag: v3.16.3
-  published_at: '2026-12-14'
+  tag: v3.16.4
+  published_at: '2026-12-27'
 commit_history:
   2026-05: 161
   2026-06: 123
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 51
   2026-10: 88
   2026-11: 155
-  2026-12: 53
+  2026-12: 88

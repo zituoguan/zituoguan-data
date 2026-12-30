@@ -9,13 +9,16 @@ platforms:
 tags:
   - 容器
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/oxker.webp
-stargazers_count: 1765
-updated_at: '2026-05-13'
+stargazers_count: 2113
+updated_at: '2026-12-13'
 archived: false
 current_release:
-  tag: v0.13.2
-  published_at: '2026-05-13'
+  tag: v0.14.0
+  published_at: '2026-12-13'
 commit_history:
   2026-05: 9
   2026-06: 0
   2026-07: 0
+  2026-10: 0
+  2026-11: 2
+  2026-12: 66

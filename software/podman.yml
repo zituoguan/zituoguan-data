@@ -9,8 +9,8 @@ tags:
   - 容器
 source_code_url: https://github.com/podman-container-tools/podman
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/podman.webp
-stargazers_count: 33612
-updated_at: '2026-12-25'
+stargazers_count: 33636
+updated_at: '2026-12-26'
 archived: false
 current_release:
   tag: v6.2.1
@@ -18,5 +18,5 @@ current_release:
 commit_history:
   2026-10: 267
   2026-11: 309
-  2026-12: 193
+  2026-12: 196
 source: awesome-sysadmin

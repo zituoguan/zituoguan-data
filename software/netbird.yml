@@ -10,12 +10,12 @@ platforms:
 tags:
   - 虚拟专用网络（VPN）
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/netbird.webp
-stargazers_count: 32101
-updated_at: '2026-12-24'
+stargazers_count: 32342
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v0.86.0
-  published_at: '2026-12-24'
+  tag: v0.86.1
+  published_at: '2026-12-28'
 commit_history:
   2026-05: 74
   2026-06: 106
@@ -24,4 +24,4 @@ commit_history:
   2026-09: 126
   2026-10: 142
   2026-11: 113
-  2026-12: 94
+  2026-12: 104

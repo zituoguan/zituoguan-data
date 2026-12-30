@@ -9,13 +9,16 @@ platforms:
 tags:
   - 分析
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/onwatch.webp
-stargazers_count: 680
-updated_at: '2026-06-19'
+stargazers_count: 790
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v2.12.5
-  published_at: '2026-06-19'
+  tag: v2.15.0
+  published_at: '2026-12-07'
 commit_history:
   2026-05: 4
   2026-06: 13
   2026-07: 0
+  2026-10: 30
+  2026-11: 7
+  2026-12: 137

@@ -8,15 +8,18 @@ platforms:
 tags:
   - 容器
 source_code_url: https://github.com/systemd/systemd
-stargazers_count: 16514
-updated_at: '2026-07-20'
+stargazers_count: 17185
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v261.1
-  published_at: '2026-06-26'
+  tag: v263
+  published_at: '2026-12-17'
 commit_history:
   2026-04: 833
   2026-05: 1055
   2026-06: 748
   2026-07: 528
+  2026-10: 1441
+  2026-11: 1759
+  2026-12: 831
 source: awesome-sysadmin

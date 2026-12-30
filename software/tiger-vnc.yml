@@ -8,8 +8,8 @@ platforms:
 tags:
   - 远程桌面客户端
 source_code_url: https://github.com/TigerVNC/tigervnc
-stargazers_count: 7313
-updated_at: '2026-07-15'
+stargazers_count: 7903
+updated_at: '2026-12-14'
 archived: false
 current_release:
   tag: v1.16.2
@@ -19,4 +19,7 @@ commit_history:
   2026-05: 9
   2026-06: 71
   2026-07: 1
+  2026-10: 83
+  2026-11: 15
+  2026-12: 12
 source: awesome-sysadmin

@@ -9,13 +9,16 @@ platforms:
 tags:
   - 监控和状态页面
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/world-monitor.webp
-stargazers_count: 62768
-updated_at: '2026-07-20'
+stargazers_count: 96470
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v2.5.23
-  published_at: '2026-03-01'
+  tag: v2.11.12
+  published_at: '2026-12-27'
 commit_history:
   2026-05: 311
   2026-06: 421
   2026-07: 479
+  2026-10: 1160
+  2026-11: 2008
+  2026-12: 1164

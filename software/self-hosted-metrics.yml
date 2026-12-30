@@ -9,13 +9,16 @@ platforms:
 tags:
   - 监控和状态页面
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/self-hosted-metrics.webp
-stargazers_count: 163
-updated_at: '2026-06-01'
+stargazers_count: 167
+updated_at: '2026-11-18'
 archived: false
 current_release:
-  tag: v1.2.6
-  published_at: '2026-05-19'
+  tag: v1.3.0
+  published_at: '2026-11-18'
 commit_history:
   2026-05: 14
   2026-06: 1
   2026-07: 0
+  2026-10: 0
+  2026-11: 2
+  2026-12: 0

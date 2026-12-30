@@ -9,15 +9,18 @@ tags:
   - 虚拟专用网络（VPN）
 source_code_url: https://github.com/OpenVPN/openvpn
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/openvpn.webp
-stargazers_count: 14264
-updated_at: '2026-07-17'
+stargazers_count: 15050
+updated_at: '2026-12-28'
 archived: false
 current_release:
-  tag: v2.7.5
-  published_at: '2026-07-02'
+  tag: v2.7.10
+  published_at: '2026-12-02'
 commit_history:
   2026-04: 48
   2026-05: 14
   2026-06: 27
   2026-07: 16
+  2026-10: 67
+  2026-11: 192
+  2026-12: 87
 source: awesome-sysadmin

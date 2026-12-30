@@ -9,13 +9,16 @@ platforms:
 tags:
   - 自动化
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/stencilbox.webp
-stargazers_count: 68
-updated_at: '2026-07-17'
+stargazers_count: 65
+updated_at: '2026-12-27'
 archived: false
 current_release:
-  tag: 2.8.4
-  published_at: '2026-07-17'
+  tag: 2.16.1
+  published_at: '2026-12-27'
 commit_history:
   2026-05: 3
   2026-06: 5
   2026-07: 2
+  2026-10: 3
+  2026-11: 7
+  2026-12: 11

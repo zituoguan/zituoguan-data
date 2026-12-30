@@ -8,15 +8,18 @@ platforms:
 tags:
   - PaaS
 source_code_url: https://github.com/openfaas/faas
-stargazers_count: 26213
-updated_at: '2026-07-02'
+stargazers_count: 26289
+updated_at: '2026-12-17'
 archived: false
 current_release:
-  tag: 0.27.14
-  published_at: '2026-07-02'
+  tag: 0.27.15
+  published_at: '2026-12-17'
 commit_history:
   2026-04: 2
   2026-05: 0
   2026-06: 0
   2026-07: 2
+  2026-10: 2
+  2026-11: 0
+  2026-12: 1
 source: awesome-sysadmin

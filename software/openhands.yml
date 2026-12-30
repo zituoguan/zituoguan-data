@@ -10,13 +10,16 @@ platforms:
 tags:
   - AI 智能体
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/openhands.webp
-stargazers_count: 81432
-updated_at: '2026-07-20'
+stargazers_count: 96679
+updated_at: '2026-12-28'
 archived: false
 current_release:
-  tag: cloud-1.46.2
-  published_at: '2026-07-15'
+  tag: v1.60.0
+  published_at: '2026-12-24'
 commit_history:
   2026-05: 133
   2026-06: 178
   2026-07: 84
+  2026-10: 454
+  2026-11: 469
+  2026-12: 358

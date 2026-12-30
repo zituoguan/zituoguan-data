@@ -9,12 +9,12 @@ platforms:
 tags:
   - 身份管理 - 单点登录（SSO）
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/authgear.webp
-stargazers_count: 2176
-updated_at: '2026-12-17'
+stargazers_count: 2187
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: 2026-12-03.0
-  published_at: '2026-12-03'
+  tag: 2026-12-24.0
+  published_at: '2026-12-28'
 commit_history:
   2026-05: 213
   2026-06: 170
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 419
   2026-10: 242
   2026-11: 221
-  2026-12: 136
+  2026-12: 244

@@ -9,13 +9,16 @@ platforms:
 tags:
   - 虚拟专用网络（VPN）
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/wiredoor.webp
-stargazers_count: 1616
-updated_at: '2026-06-10'
+stargazers_count: 1628
+updated_at: '2026-12-20'
 archived: false
 current_release:
-  tag: v1.7.2
-  published_at: '2026-06-10'
+  tag: v1.8.3
+  published_at: '2026-12-12'
 commit_history:
   2026-05: 2
   2026-06: 4
   2026-07: 0
+  2026-10: 11
+  2026-11: 15
+  2026-12: 34

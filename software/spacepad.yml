@@ -9,13 +9,16 @@ platforms:
 tags:
   - 通信 - 视频会议
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/spacepad.webp
-stargazers_count: 291
-updated_at: '2026-07-05'
+stargazers_count: 296
+updated_at: '2026-12-15'
 archived: false
 current_release:
-  tag: v1.8.1
-  published_at: '2026-07-09'
+  tag: v2.0.0
+  published_at: '2026-12-13'
 commit_history:
   2026-05: 57
   2026-06: 1
   2026-07: 5
+  2026-10: 15
+  2026-11: 138
+  2026-12: 103

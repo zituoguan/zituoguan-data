@@ -9,13 +9,16 @@ platforms:
 tags:
   - 投票和活动
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/sharkord.webp
-stargazers_count: 1427
-updated_at: '2026-07-10'
+stargazers_count: 1660
+updated_at: '2026-12-27'
 archived: false
 current_release:
-  tag: v0.0.23
-  published_at: '2026-07-10'
+  tag: v0.0.35
+  published_at: '2026-12-20'
 commit_history:
   2026-05: 22
   2026-06: 0
   2026-07: 4
+  2026-10: 44
+  2026-11: 89
+  2026-12: 47

@@ -9,15 +9,18 @@ tags:
   - 监控和状态页面
 source_code_url: https://github.com/wazuh/wazuh
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/wazuh.webp
-stargazers_count: 16229
-updated_at: '2026-07-10'
+stargazers_count: 18516
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v4.14.7-rc1
-  published_at: '2026-07-09'
+  tag: v5.0.0
+  published_at: '2026-12-15'
 commit_history:
   2026-04: 641
   2026-05: 537
   2026-06: 658
   2026-07: 81
+  2026-10: 1661
+  2026-11: 1696
+  2026-12: 1216
 source: awesome-sysadmin

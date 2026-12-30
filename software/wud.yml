@@ -9,13 +9,16 @@ platforms:
 tags:
   - 相册
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/wud.webp
-stargazers_count: 3672
-updated_at: '2026-07-18'
+stargazers_count: 4388
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: 8.3.0
-  published_at: '2026-07-14'
+  tag: 9.12.0
+  published_at: '2026-12-26'
 commit_history:
   2026-05: 0
   2026-06: 0
   2026-07: 94
+  2026-10: 203
+  2026-11: 108
+  2026-12: 100
