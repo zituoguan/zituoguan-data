@@ -10,8 +10,8 @@ platforms:
 tags:
   - 媒体管理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/wizarr.webp
-stargazers_count: 3332
-updated_at: '2026-12-28'
+stargazers_count: 3333
+updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v2026.12.2
@@ -22,4 +22,4 @@ commit_history:
   2026-07: 67
   2026-10: 203
   2026-11: 72
-  2026-12: 188
+  2026-12: 193

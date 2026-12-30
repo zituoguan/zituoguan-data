@@ -9,14 +9,14 @@ tags:
   - 持续集成和持续部署
 source_code_url: https://github.com/harness/harness
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/drone.webp
-stargazers_count: 39183
-updated_at: '2026-12-28'
+stargazers_count: 39187
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v2.28.3
-  published_at: '2026-11-26'
+  tag: v2.28.4
+  published_at: '2026-12-29'
 commit_history:
   2026-10: 54
   2026-11: 71
-  2026-12: 39
+  2026-12: 40
 source: awesome-sysadmin

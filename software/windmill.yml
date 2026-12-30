@@ -11,11 +11,11 @@ platforms:
 tags:
   - 自动化
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/windmill.webp
-stargazers_count: 19290
-updated_at: '2026-12-29'
+stargazers_count: 19299
+updated_at: '2026-12-30'
 archived: false
 current_release:
-  tag: v1.922.0
+  tag: v1.922.2
   published_at: '2026-12-29'
 commit_history:
   2026-05: 336
@@ -23,4 +23,4 @@ commit_history:
   2026-07: 297
   2026-10: 551
   2026-11: 540
-  2026-12: 586
+  2026-12: 612

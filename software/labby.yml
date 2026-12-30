@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 个人仪表板
-stargazers_count: 96
+stargazers_count: 97
 updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v1.15.0
-  published_at: '2026-12-27'
+  tag: v1.15.1
+  published_at: '2026-12-29'
 commit_history:
   2026-05: 0
   2026-06: 141
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 8
   2026-10: 16
   2026-11: 14
-  2026-12: 73
+  2026-12: 84

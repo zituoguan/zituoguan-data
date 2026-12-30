@@ -9,8 +9,8 @@ platforms:
 tags:
   - 数据库管理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/valkey.webp
-stargazers_count: 28186
-updated_at: '2026-12-28'
+stargazers_count: 28194
+updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: 9.2.2
@@ -21,4 +21,4 @@ commit_history:
   2026-07: 41
   2026-10: 140
   2026-11: 161
-  2026-12: 156
+  2026-12: 171

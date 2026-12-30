@@ -9,8 +9,8 @@ platforms:
 tags:
   - 代理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/z-wave-js-ui.webp
-stargazers_count: 1277
-updated_at: '2026-12-28'
+stargazers_count: 1280
+updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v11.29.0
@@ -21,4 +21,4 @@ commit_history:
   2026-07: 8
   2026-10: 31
   2026-11: 31
-  2026-12: 40
+  2026-12: 46

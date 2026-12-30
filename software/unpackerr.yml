@@ -9,8 +9,8 @@ platforms:
 tags:
   - 流媒体 - 视频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/unpackerr.webp
-stargazers_count: 1555
-updated_at: '2026-12-26'
+stargazers_count: 1556
+updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: v1.1.1
@@ -21,4 +21,4 @@ commit_history:
   2026-07: 0
   2026-10: 102
   2026-11: 159
-  2026-12: 125
+  2026-12: 145

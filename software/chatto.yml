@@ -10,11 +10,11 @@ tags:
   - 通信 - 社交网络和论坛
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/chatto.webp
 stargazers_count: 3047
-updated_at: '2026-12-28'
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v0.6.2
-  published_at: '2026-12-23'
+  tag: v0.6.3
+  published_at: '2026-12-29'
 commit_history:
   2026-05: 320
   2026-06: 452
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 445
   2026-10: 488
   2026-11: 397
-  2026-12: 320
+  2026-12: 326

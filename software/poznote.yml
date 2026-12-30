@@ -9,15 +9,15 @@ platforms:
 tags:
   - 知识管理
 stargazers_count: 1085
-updated_at: '2026-12-28'
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: 7.8.7
-  published_at: '2026-12-28'
+  tag: 7.9.0
+  published_at: '2026-12-29'
 commit_history:
   2026-05: 138
   2026-06: 239
   2026-07: 98
   2026-10: 372
   2026-11: 352
-  2026-12: 219
+  2026-12: 234

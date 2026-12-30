@@ -9,8 +9,8 @@ platforms:
 tags:
   - 流媒体 - 音频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/droppedneedle.webp
-stargazers_count: 1680
-updated_at: '2026-12-28'
+stargazers_count: 1685
+updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v3.5.0
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 182
   2026-10: 1613
   2026-11: 851
-  2026-12: 736
+  2026-12: 784

@@ -10,7 +10,7 @@ tags:
   - 容器
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/proxcenter.webp
 stargazers_count: 1857
-updated_at: '2026-12-28'
+updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v1.6.1
@@ -21,4 +21,4 @@ commit_history:
   2026-07: 22
   2026-10: 159
   2026-11: 154
-  2026-12: 136
+  2026-12: 149

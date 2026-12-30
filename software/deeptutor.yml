@@ -8,18 +8,18 @@ platforms:
   - Docker
 tags:
   - 在线学习与课程
-stargazers_count: 69736
-updated_at: '2026-12-20'
+stargazers_count: 69892
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v1.7.7
-  published_at: '2026-12-13'
+  tag: v1.8.0
+  published_at: '2026-12-29'
 commit_history:
   2026-05: 245
   2026-06: 127
   2026-07: 157
   2026-08: 503
   2026-09: 771
-  2026-10: 1067
-  2026-11: 981
-  2026-12: 635
+  2026-10: 1068
+  2026-11: 1004
+  2026-12: 1120

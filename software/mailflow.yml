@@ -9,12 +9,12 @@ platforms:
 tags:
   - 通信 - 电子邮件 - 完整解决方案
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/mailflow.webp
-stargazers_count: 875
-updated_at: '2026-12-28'
+stargazers_count: 878
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v4.8.1
-  published_at: '2026-12-28'
+  tag: v4.8.2
+  published_at: '2026-12-29'
 commit_history:
   2026-05: 254
   2026-06: 143
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 193
   2026-10: 373
   2026-11: 150
-  2026-12: 120
+  2026-12: 130

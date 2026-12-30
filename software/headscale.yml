@@ -9,8 +9,8 @@ tags:
   - 虚拟专用网络（VPN）
 source_code_url: https://github.com/juanfont/headscale
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/headscale.webp
-stargazers_count: 47502
-updated_at: '2026-12-22'
+stargazers_count: 47534
+updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v0.29.9
@@ -24,5 +24,5 @@ commit_history:
   2026-09: 171
   2026-10: 216
   2026-11: 548
-  2026-12: 467
+  2026-12: 473
 source: awesome-sysadmin

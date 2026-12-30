@@ -9,8 +9,8 @@ tags:
   - 监控和状态页面
 source_code_url: https://github.com/nicolargo/glances
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/glances.webp
-stargazers_count: 34155
-updated_at: '2026-12-26'
+stargazers_count: 34163
+updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v5.0.1
@@ -24,5 +24,5 @@ commit_history:
   2026-09: 223
   2026-10: 275
   2026-11: 137
-  2026-12: 253
+  2026-12: 291
 source: awesome-sysadmin

@@ -9,8 +9,8 @@ platforms:
 tags:
   - 流媒体 - 视频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/jellyswarrm.webp
-stargazers_count: 1018
-updated_at: '2026-12-28'
+stargazers_count: 1019
+updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v1.0.0
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 37
   2026-10: 84
   2026-11: 55
-  2026-12: 91
+  2026-12: 94
