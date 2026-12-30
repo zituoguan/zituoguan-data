@@ -1,0 +1,17 @@
+name: Znuny
+website_url: https://www.znuny.org/
+description: 基于 Web 的工单系统，用于客户服务、帮助台与 IT 服务管理（OTRS 的分支）。
+licenses:
+  - GPL-3.0
+platforms:
+  - Perl
+tags:
+  - 工单
+source_code_url: https://github.com/znuny/Znuny
+stargazers_count: 627
+updated_at: '2026-12-09'
+archived: false
+commit_history:
+  2026-10: 46
+  2026-11: 97
+  2026-12: 17

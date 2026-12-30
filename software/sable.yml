@@ -1,0 +1,13 @@
+name: "Sable"
+website_url: "https://sable.moe/"
+source_code_url: "https://git.sable.moe/SableClient/sable-next/"
+description: 近乎稳定的 Matrix 客户端，支持端到端加密、空间、线程、多账号及语音视频通话。
+licenses:
+  - AGPL-3.0
+platforms:
+  - Rust
+  - Docker
+  - deb
+tags:
+  - 通信 - 定制通信系统
+icon_url: "https://cdn.jsdelivr.net/gh/selfhst/icons/webp/sable-matrix.webp"

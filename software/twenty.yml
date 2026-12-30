@@ -9,12 +9,12 @@ platforms:
 tags:
   - 客户关系管理（CRM）
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/twenty.webp
-stargazers_count: 62721
-updated_at: '2026-12-25'
+stargazers_count: 62942
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: sdk/v2.75.0
-  published_at: '2026-12-23'
+  tag: sdk/v2.76.0
+  published_at: '2026-12-29'
 commit_history:
   2026-01: 512
   2026-02: 503
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 1145
   2026-10: 1597
   2026-11: 1841
-  2026-12: 1856
+  2026-12: 2026
