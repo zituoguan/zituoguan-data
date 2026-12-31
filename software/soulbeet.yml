@@ -9,8 +9,8 @@ platforms:
 tags:
   - 流媒体 - 音频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/soulbeet.webp
-stargazers_count: 1102
-updated_at: '2026-12-29'
+stargazers_count: 1108
+updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: v1.0.1
@@ -21,4 +21,4 @@ commit_history:
   2026-07: 3
   2026-10: 10
   2026-11: 106
-  2026-12: 1807
+  2026-12: 1815

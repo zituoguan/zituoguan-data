@@ -10,12 +10,12 @@ tags:
   - 文件传输 - 单击和拖放上传
 source_code_url: https://github.com/SergiX44/XBackBone
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/xbackbone.webp
-stargazers_count: 1175
-updated_at: '2026-12-29'
+stargazers_count: 1176
+updated_at: '2026-12-31'
 archived: false
 current_release:
-  tag: 3.8.2
-  published_at: '2026-06-27'
+  tag: 3.8.4
+  published_at: '2026-12-30'
 commit_history:
   2026-01: 0
   2026-02: 1
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 1
   2026-10: 0
   2026-11: 3
-  2026-12: 22
+  2026-12: 39

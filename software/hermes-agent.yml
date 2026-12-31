@@ -10,8 +10,8 @@ platforms:
 tags:
   - AI 智能体
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/hermes-agent.webp
-stargazers_count: 277580
-updated_at: '2026-12-30'
+stargazers_count: 278286
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v1.1.2
@@ -24,4 +24,4 @@ commit_history:
   2026-09: 20527
   2026-10: 13326
   2026-11: 18851
-  2026-12: 20373
+  2026-12: 21910

@@ -9,12 +9,12 @@ tags:
   - 备份
 source_code_url: https://github.com/Portabase/portabase
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/portabase.webp
-stargazers_count: 2005
-updated_at: '2026-12-26'
+stargazers_count: 2006
+updated_at: '2026-12-30'
 archived: false
 current_release:
-  tag: 1.39.3
-  published_at: '2026-12-26'
+  tag: 1.39.4
+  published_at: '2026-12-30'
 commit_history:
   2026-04: 22
   2026-05: 99
@@ -22,5 +22,5 @@ commit_history:
   2026-07: 154
   2026-10: 188
   2026-11: 210
-  2026-12: 314
+  2026-12: 318
 source: awesome-sysadmin

@@ -9,12 +9,12 @@ platforms:
 tags:
   - 企业资源规划（ERP）
 source_code_url: https://github.com/frappe/erpnext
-stargazers_count: 42625
-updated_at: '2026-12-29'
+stargazers_count: 42668
+updated_at: '2026-12-30'
 archived: false
 current_release:
-  tag: v15.129.5
-  published_at: '2026-12-24'
+  tag: v16.64.2
+  published_at: '2026-12-30'
 commit_history:
   2026-01: 463
   2026-02: 571
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 465
   2026-10: 4333
   2026-11: 4651
-  2026-12: 2300
+  2026-12: 2310

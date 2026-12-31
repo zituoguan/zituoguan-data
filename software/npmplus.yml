@@ -9,7 +9,7 @@ platforms:
 tags:
   - 代理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/npmplus.webp
-stargazers_count: 2554
+stargazers_count: 2556
 updated_at: '2026-12-30'
 archived: false
 current_release:
@@ -21,4 +21,4 @@ commit_history:
   2026-07: 26
   2026-10: 118
   2026-11: 274
-  2026-12: 142
+  2026-12: 145

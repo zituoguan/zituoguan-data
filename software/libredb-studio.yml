@@ -10,12 +10,12 @@ platforms:
 tags:
   - 数据库管理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/libredb-studio.webp
-stargazers_count: 1440
-updated_at: '2026-12-29'
+stargazers_count: 1444
+updated_at: '2026-12-31'
 archived: false
 current_release:
-  tag: 2.8.0
-  published_at: '2026-12-28'
+  tag: 2.9.0
+  published_at: '2026-12-30'
 commit_history:
   2026-05: 0
   2026-06: 82
@@ -24,4 +24,4 @@ commit_history:
   2026-09: 653
   2026-10: 833
   2026-11: 536
-  2026-12: 838
+  2026-12: 853

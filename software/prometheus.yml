@@ -9,8 +9,8 @@ tags:
   - 监控和状态页面
 source_code_url: https://github.com/prometheus/prometheus
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/prometheus.webp
-stargazers_count: 68533
-updated_at: '2026-12-29'
+stargazers_count: 68560
+updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: v3.17.0
@@ -22,5 +22,5 @@ commit_history:
   2026-07: 154
   2026-10: 406
   2026-11: 206
-  2026-12: 288
+  2026-12: 294
 source: awesome-sysadmin

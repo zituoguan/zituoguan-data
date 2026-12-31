@@ -9,8 +9,8 @@ platforms:
 tags:
   - 文件传输 - 基于 Web 的文件管理器
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/zerobyte.webp
-stargazers_count: 7580
-updated_at: '2026-12-29'
+stargazers_count: 7581
+updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: v0.47.1
@@ -21,4 +21,4 @@ commit_history:
   2026-07: 36
   2026-10: 57
   2026-11: 52
-  2026-12: 69
+  2026-12: 80

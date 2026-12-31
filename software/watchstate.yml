@@ -10,7 +10,7 @@ tags:
   - 流媒体 - 视频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/watchstate.webp
 stargazers_count: 1635
-updated_at: '2026-12-23'
+updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: v1.11.3
@@ -21,4 +21,4 @@ commit_history:
   2026-07: 29
   2026-10: 25
   2026-11: 35
-  2026-12: 14
+  2026-12: 18

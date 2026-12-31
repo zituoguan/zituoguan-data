@@ -11,12 +11,12 @@ tags:
   - 软件开发 - 低代码
 source_code_url: https://github.com/ToolJet/ToolJet
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/tooljet.webp
-stargazers_count: 41442
-updated_at: '2026-12-28'
+stargazers_count: 41443
+updated_at: '2026-12-30'
 archived: false
 current_release:
-  tag: v4.0.18-lts
-  published_at: '2026-12-24'
+  tag: v4.0.20-lts
+  published_at: '2026-12-30'
 commit_history:
   2026-01: 127
   2026-02: 176
@@ -28,5 +28,5 @@ commit_history:
   2026-08: 527
   2026-09: 1162
   2026-10: 1198
-  2026-11: 1488
-  2026-12: 529
+  2026-11: 1518
+  2026-12: 656

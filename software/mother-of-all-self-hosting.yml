@@ -9,12 +9,12 @@ platforms:
   - Docker
 tags:
   - 自托管解决方案
-stargazers_count: 1197
-updated_at: '2026-12-30'
+stargazers_count: 1198
+updated_at: '2026-12-31'
 archived: false
 commit_history:
   2026-08: 296
   2026-09: 348
   2026-10: 977
-  2026-11: 1473
-  2026-12: 1803
+  2026-11: 1477
+  2026-12: 1880

@@ -10,8 +10,8 @@ tags:
   - 持续集成和持续部署
 source_code_url: https://github.com/gocd/gocd
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/gocd.webp
-stargazers_count: 7447
-updated_at: '2026-12-29'
+stargazers_count: 7448
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: 26.2.0
@@ -25,5 +25,5 @@ commit_history:
   2026-09: 66
   2026-10: 87
   2026-11: 112
-  2026-12: 325
+  2026-12: 329
 source: awesome-sysadmin

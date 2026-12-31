@@ -9,12 +9,12 @@ platforms:
 tags:
   - 流媒体 - 多媒体流媒体
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/meelo.webp
-stargazers_count: 1454
-updated_at: '2026-12-28'
+stargazers_count: 1451
+updated_at: '2026-12-30'
 archived: false
 current_release:
-  tag: v3.13.2
-  published_at: '2026-11-06'
+  tag: v3.13.3
+  published_at: '2026-12-30'
 commit_history:
   2026-01: 93
   2026-02: 66
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 65
   2026-10: 64
   2026-11: 46
-  2026-12: 79
+  2026-12: 82

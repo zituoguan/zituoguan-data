@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - 生成式人工智能（GenAI）
-stargazers_count: 8410
-updated_at: '2026-12-27'
+stargazers_count: 8413
+updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: v1.5.98
@@ -17,4 +17,4 @@ current_release:
 commit_history:
   2026-10: 32
   2026-11: 21
-  2026-12: 20
+  2026-12: 23

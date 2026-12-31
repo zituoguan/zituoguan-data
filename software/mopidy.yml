@@ -10,12 +10,12 @@ tags:
   - 流媒体 - 音频流媒体
 source_code_url: https://github.com/mopidy/mopidy
 depends_3rdparty: true
-stargazers_count: 8620
-updated_at: '2026-12-29'
+stargazers_count: 8621
+updated_at: '2026-12-31'
 archived: false
 current_release:
-  tag: v4.0.5
-  published_at: '2026-10-16'
+  tag: v4.0.6
+  published_at: '2026-12-31'
 commit_history:
   2026-01: 17
   2026-02: 24
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 82
   2026-10: 128
   2026-11: 54
-  2026-12: 84
+  2026-12: 86

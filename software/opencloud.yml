@@ -11,8 +11,8 @@ platforms:
 tags:
   - 文件传输和同步
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/open-cloud.webp
-stargazers_count: 6667
-updated_at: '2026-12-29'
+stargazers_count: 6674
+updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: v9.3.0
@@ -29,4 +29,4 @@ commit_history:
   2026-09: 223
   2026-10: 542
   2026-11: 703
-  2026-12: 785
+  2026-12: 817

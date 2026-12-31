@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - RSS 阅读器
-stargazers_count: 202
-updated_at: '2026-12-29'
+stargazers_count: 203
+updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: v1.23.1
@@ -22,4 +22,4 @@ commit_history:
   2026-09: 30
   2026-10: 47
   2026-11: 55
-  2026-12: 92
+  2026-12: 96

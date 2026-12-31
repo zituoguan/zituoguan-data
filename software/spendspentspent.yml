@@ -10,15 +10,15 @@ tags:
   - 任务管理和待办清单
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/spendspentspent.webp
 stargazers_count: 77
-updated_at: '2026-12-29'
+updated_at: '2026-12-31'
 archived: false
 current_release:
-  tag: 2.16.1
-  published_at: '2026-12-28'
+  tag: 2.16.2
+  published_at: '2026-12-31'
 commit_history:
   2026-05: 24
   2026-06: 0
   2026-07: 0
   2026-10: 0
   2026-11: 90
-  2026-12: 21
+  2026-12: 26

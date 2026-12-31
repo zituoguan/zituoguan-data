@@ -9,8 +9,8 @@ tags:
   - 持续集成和持续部署
 source_code_url: https://github.com/buildbot/buildbot
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/buildbot.webp
-stargazers_count: 5499
-updated_at: '2026-12-29'
+stargazers_count: 5498
+updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: v4.3.0
@@ -24,5 +24,5 @@ commit_history:
   2026-09: 27
   2026-10: 122
   2026-11: 180
-  2026-12: 377
+  2026-12: 399
 source: awesome-sysadmin

@@ -9,8 +9,8 @@ tags:
   - 配置管理
 source_code_url: https://github.com/Normation/rudder
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/rudder.webp
-stargazers_count: 750
-updated_at: '2026-12-29'
+stargazers_count: 751
+updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: 9.2.2
@@ -22,5 +22,5 @@ commit_history:
   2026-07: 220
   2026-10: 263
   2026-11: 263
-  2026-12: 302
+  2026-12: 331
 source: awesome-sysadmin

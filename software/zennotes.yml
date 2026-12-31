@@ -9,16 +9,16 @@ platforms:
 tags:
   - 知识管理
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/zennotes.webp
-stargazers_count: 2666
-updated_at: '2026-12-29'
+stargazers_count: 2671
+updated_at: '2026-12-31'
 archived: false
 current_release:
-  tag: v2.103.0
-  published_at: '2026-12-29'
+  tag: v2.104.0
+  published_at: '2026-12-30'
 commit_history:
   2026-05: 58
   2026-06: 152
   2026-07: 177
   2026-10: 457
   2026-11: 287
-  2026-12: 160
+  2026-12: 173

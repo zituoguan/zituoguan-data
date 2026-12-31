@@ -9,8 +9,8 @@ tags:
   - 文档管理 - 电子书
 source_code_url: https://github.com/stumpapp/stump
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/stump.webp
-stargazers_count: 2842
-updated_at: '2026-12-15'
+stargazers_count: 2843
+updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: v0.1.16
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 98
   2026-10: 61
   2026-11: 71
-  2026-12: 33
+  2026-12: 34
