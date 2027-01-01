@@ -8,7 +8,7 @@ platforms:
   - Docker
 tags:
   - 软件开发 - 测试
-stargazers_count: 22646
+stargazers_count: 22653
 updated_at: '2026-12-13'
 archived: false
 current_release:
@@ -23,3 +23,4 @@ commit_history:
   2026-10: 237
   2026-11: 113
   2026-12: 50
+  2027-01: 0

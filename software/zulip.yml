@@ -9,14 +9,13 @@ tags:
   - 通信 - 定制通信系统
 source_code_url: https://github.com/zulip/zulip
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/zulip.webp
-stargazers_count: 26584
-updated_at: '2026-12-30'
+stargazers_count: 26589
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: '13.5'
   published_at: '2026-12-11'
 commit_history:
-  2026-01: 576
   2026-02: 618
   2026-03: 619
   2026-04: 677
@@ -27,4 +26,5 @@ commit_history:
   2026-09: 280
   2026-10: 357
   2026-11: 198
-  2026-12: 371
+  2026-12: 373
+  2027-01: 0

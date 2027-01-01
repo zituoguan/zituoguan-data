@@ -11,14 +11,13 @@ tags:
   - 代码粘贴工具
 demo_url: https://try.karakeep.app/signin
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/karakeep.webp
-stargazers_count: 31624
+stargazers_count: 31642
 updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: v0.36.0
   published_at: '2026-12-06'
 commit_history:
-  2026-01: 53
   2026-02: 126
   2026-03: 68
   2026-04: 89
@@ -30,3 +29,4 @@ commit_history:
   2026-10: 122
   2026-11: 179
   2026-12: 214
+  2027-01: 0

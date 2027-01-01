@@ -10,14 +10,13 @@ tags:
   - 流媒体 - 音频流媒体
 source_code_url: https://github.com/agersant/polaris
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/polaris.webp
-stargazers_count: 2759
+stargazers_count: 2760
 updated_at: '2026-12-11'
 archived: false
 current_release:
   tag: 0.16.1
   published_at: '2026-05-08'
 commit_history:
-  2026-01: 3
   2026-02: 23
   2026-03: 20
   2026-04: 3
@@ -29,3 +28,4 @@ commit_history:
   2026-10: 8
   2026-11: 6
   2026-12: 3
+  2027-01: 0

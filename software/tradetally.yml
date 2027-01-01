@@ -9,7 +9,7 @@ platforms:
 tags:
   - 分析
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/tradetally.webp
-stargazers_count: 380
+stargazers_count: 381
 updated_at: '2026-12-25'
 archived: false
 current_release:
@@ -22,3 +22,4 @@ commit_history:
   2026-10: 58
   2026-11: 110
   2026-12: 344
+  2027-01: 0

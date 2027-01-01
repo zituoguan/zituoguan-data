@@ -8,14 +8,13 @@ platforms:
 tags:
   - 工时记录
 source_code_url: https://github.com/ActivityWatch/activitywatch
-stargazers_count: 20296
+stargazers_count: 20314
 updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: v0.14.6
   published_at: '2026-12-26'
 commit_history:
-  2026-01: 0
   2026-02: 3
   2026-03: 11
   2026-04: 26
@@ -27,3 +26,4 @@ commit_history:
   2026-10: 44
   2026-11: 16
   2026-12: 99
+  2027-01: 0

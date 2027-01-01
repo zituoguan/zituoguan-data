@@ -9,7 +9,7 @@ platforms:
 tags:
   - 部署自动化
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/nametag.webp
-stargazers_count: 1148
+stargazers_count: 1149
 updated_at: '2026-12-30'
 archived: false
 current_release:
@@ -24,3 +24,4 @@ commit_history:
   2026-10: 25
   2026-11: 10
   2026-12: 12
+  2027-01: 0

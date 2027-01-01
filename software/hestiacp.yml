@@ -12,7 +12,7 @@ tags:
 demo_url: https://demo.hestiacp.com:8083/login/
 source_code_url: https://github.com/hestiacp/hestiacp
 stargazers_count: 4636
-updated_at: '2026-12-29'
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: 1.10.11
@@ -26,5 +26,6 @@ commit_history:
   2026-09: 68
   2026-10: 112
   2026-11: 199
-  2026-12: 125
+  2026-12: 131
+  2027-01: 0
 source: awesome-sysadmin

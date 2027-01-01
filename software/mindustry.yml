@@ -8,14 +8,13 @@ platforms:
 tags:
   - 游戏
 source_code_url: https://github.com/Anuken/Mindustry
-stargazers_count: 30290
+stargazers_count: 30305
 updated_at: '2026-12-22'
 archived: false
 current_release:
   tag: v160.9
   published_at: '2026-12-21'
 commit_history:
-  2026-01: 97
   2026-02: 175
   2026-03: 183
   2026-04: 187
@@ -27,3 +26,4 @@ commit_history:
   2026-10: 30
   2026-11: 10
   2026-12: 13
+  2027-01: 0

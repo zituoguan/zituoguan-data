@@ -8,14 +8,13 @@ platforms:
 tags:
   - 软件开发 - 测试
 source_code_url: https://github.com/getsentry/sentry
-stargazers_count: 46075
+stargazers_count: 46080
 updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: 26.12.2
   published_at: '2026-12-23'
 commit_history:
-  2026-01: 1460
   2026-02: 1302
   2026-03: 1840
   2026-04: 2030
@@ -26,4 +25,5 @@ commit_history:
   2026-09: 2077
   2026-10: 2435
   2026-11: 2596
-  2026-12: 2422
+  2026-12: 2478
+  2027-01: 0

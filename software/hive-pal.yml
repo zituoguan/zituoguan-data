@@ -10,14 +10,13 @@ tags:
   - 社区支持农业（CSA）
 source_code_url: https://github.com/martinhrvn/hive-pal
 demo_url: https://hivepal.app
-stargazers_count: 41
-updated_at: '2026-12-30'
+stargazers_count: 42
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v0.21.1
   published_at: '2026-12-26'
 commit_history:
-  2026-01: 8
   2026-02: 58
   2026-03: 294
   2026-04: 162
@@ -28,4 +27,5 @@ commit_history:
   2026-09: 29
   2026-10: 98
   2026-11: 61
-  2026-12: 67
+  2026-12: 68
+  2027-01: 0

@@ -12,13 +12,12 @@ tags:
 source_code_url: https://github.com/gerbera/gerbera
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/gerbera.webp
 stargazers_count: 1420
-updated_at: '2026-12-29'
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v3.4.0
   published_at: '2026-12-29'
 commit_history:
-  2026-01: 28
   2026-02: 19
   2026-03: 31
   2026-04: 13
@@ -29,4 +28,5 @@ commit_history:
   2026-09: 21
   2026-10: 140
   2026-11: 63
-  2026-12: 79
+  2026-12: 80
+  2027-01: 1

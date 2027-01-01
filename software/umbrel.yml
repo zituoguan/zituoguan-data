@@ -10,14 +10,13 @@ tags:
   - 自托管解决方案
 source_code_url: https://github.com/getumbrel/umbrel
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/umbrel.webp
-stargazers_count: 12786
+stargazers_count: 12789
 updated_at: '2026-12-24'
 archived: false
 current_release:
   tag: 2.1.1
   published_at: '2026-12-18'
 commit_history:
-  2026-01: 96
   2026-02: 52
   2026-03: 22
   2026-04: 33
@@ -29,3 +28,4 @@ commit_history:
   2026-10: 86
   2026-11: 222
   2026-12: 85
+  2027-01: 0

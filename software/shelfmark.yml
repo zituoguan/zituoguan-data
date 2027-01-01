@@ -9,16 +9,17 @@ platforms:
 tags:
   - 搜索引擎
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/shelfmark.webp
-stargazers_count: 4397
-updated_at: '2026-12-28'
+stargazers_count: 4402
+updated_at: '2026-12-31'
 archived: false
 current_release:
-  tag: v1.9.1
-  published_at: '2026-12-24'
+  tag: v1.9.2
+  published_at: '2027-01-01'
 commit_history:
   2026-05: 37
   2026-06: 44
   2026-07: 21
   2026-10: 164
   2026-11: 97
-  2026-12: 82
+  2026-12: 84
+  2027-01: 0

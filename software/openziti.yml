@@ -9,14 +9,13 @@ tags:
   - 虚拟专用网络（VPN）
 source_code_url: https://github.com/openziti/ziti
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/openziti.webp
-stargazers_count: 4610
+stargazers_count: 4611
 updated_at: '2026-12-22'
 archived: false
 current_release:
   tag: v2.0.9
   published_at: '2026-11-17'
 commit_history:
-  2026-01: 48
   2026-02: 112
   2026-03: 110
   2026-04: 66
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 42
   2026-11: 86
   2026-12: 33
+  2027-01: 0

@@ -9,14 +9,13 @@ platforms:
 tags:
   - 通信 - 视频会议
 source_code_url: https://github.com/jitsi/jitsi-videobridge
-stargazers_count: 3118
+stargazers_count: 3119
 updated_at: '2026-12-23'
 archived: false
 current_release:
   tag: stable/jitsi-meet_11653
   published_at: '2026-12-21'
 commit_history:
-  2026-01: 3
   2026-02: 5
   2026-03: 10
   2026-04: 4
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 26
   2026-11: 26
   2026-12: 13
+  2027-01: 0

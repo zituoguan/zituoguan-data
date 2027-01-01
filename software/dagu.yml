@@ -10,14 +10,13 @@ platforms:
 tags:
   - 自动化
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/dagu.webp
-stargazers_count: 5002
-updated_at: '2026-12-31'
+stargazers_count: 5009
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v2.32.1
   published_at: '2026-12-27'
 commit_history:
-  2026-01: 71
   2026-02: 97
   2026-03: 207
   2026-04: 167
@@ -28,4 +27,5 @@ commit_history:
   2026-09: 175
   2026-10: 362
   2026-11: 926
-  2026-12: 1658
+  2026-12: 1714
+  2027-01: 6

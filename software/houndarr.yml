@@ -10,7 +10,7 @@ platforms:
 tags:
   - 媒体管理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/houndarr.webp
-stargazers_count: 327
+stargazers_count: 326
 updated_at: '2026-12-31'
 archived: false
 current_release:
@@ -23,3 +23,4 @@ commit_history:
   2026-10: 0
   2026-11: 58
   2026-12: 78
+  2027-01: 0

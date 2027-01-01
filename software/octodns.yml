@@ -9,7 +9,7 @@ tags:
   - DNS - 控制面板与域名管理
 source_code_url: https://github.com/octodns/octodns
 stargazers_count: 3802
-updated_at: '2026-12-31'
+updated_at: '2027-01-01'
 archived: false
 commit_history:
   2026-04: 56
@@ -18,5 +18,6 @@ commit_history:
   2026-07: 30
   2026-10: 26
   2026-11: 18
-  2026-12: 493
+  2026-12: 494
+  2027-01: 1
 source: awesome-sysadmin

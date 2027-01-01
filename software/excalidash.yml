@@ -9,7 +9,7 @@ platforms:
 tags:
   - 监控和状态页面
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/excalidash.webp
-stargazers_count: 2051
+stargazers_count: 2110
 updated_at: '2026-12-24'
 archived: false
 current_release:
@@ -24,3 +24,4 @@ commit_history:
   2026-10: 86
   2026-11: 73
   2026-12: 107
+  2027-01: 0

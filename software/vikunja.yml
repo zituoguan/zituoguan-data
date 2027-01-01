@@ -11,7 +11,7 @@ tags:
   - 任务管理和待办清单
 demo_url: https://try.vikunja.io/login
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/vikunja.webp
-stargazers_count: 6512
+stargazers_count: 6524
 updated_at: '2026-12-27'
 archived: false
 current_release:
@@ -27,3 +27,4 @@ commit_history:
   2026-10: 484
   2026-11: 491
   2026-12: 592
+  2027-01: 0

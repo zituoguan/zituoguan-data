@@ -9,7 +9,7 @@ tags:
   - IT 资产管理
 source_code_url: https://github.com/glpi-project/glpi
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/glpi.webp
-stargazers_count: 6793
+stargazers_count: 6796
 updated_at: '2026-12-30'
 archived: false
 current_release:
@@ -25,4 +25,5 @@ commit_history:
   2026-10: 259
   2026-11: 181
   2026-12: 163
+  2027-01: 0
 source: awesome-sysadmin

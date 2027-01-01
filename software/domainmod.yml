@@ -9,7 +9,7 @@ tags:
   - DNS - 控制面板与域名管理
 source_code_url: https://github.com/domainmod/domainmod
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/domainmod.webp
-stargazers_count: 658
+stargazers_count: 659
 updated_at: '2026-12-12'
 archived: false
 current_release:
@@ -25,4 +25,5 @@ commit_history:
   2026-10: 1
   2026-11: 447
   2026-12: 82
+  2027-01: 0
 source: awesome-sysadmin

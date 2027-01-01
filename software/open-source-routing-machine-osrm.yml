@@ -9,14 +9,13 @@ tags:
   - 地图和全球定位系统（GPS）
 source_code_url: https://github.com/Project-OSRM/osrm-backend
 demo_url: https://map.project-osrm.org/
-stargazers_count: 8333
-updated_at: '2026-12-30'
+stargazers_count: 8335
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v26.11.0
   published_at: '2026-11-01'
 commit_history:
-  2026-01: 36
   2026-02: 21
   2026-03: 29
   2026-04: 57
@@ -27,4 +26,5 @@ commit_history:
   2026-09: 16
   2026-10: 11
   2026-11: 53
-  2026-12: 39
+  2026-12: 52
+  2027-01: 1

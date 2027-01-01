@@ -16,7 +16,6 @@ current_release:
   tag: rel-29
   published_at: '2026-11-27'
 commit_history:
-  2026-01: 0
   2026-02: 0
   2026-03: 0
   2026-04: 5
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 5
   2026-11: 92
   2026-12: 45
+  2027-01: 0

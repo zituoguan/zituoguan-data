@@ -9,8 +9,8 @@ platforms:
 tags:
   - 企业资源规划（ERP）
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/aureus.webp
-stargazers_count: 12593
-updated_at: '2026-12-29'
+stargazers_count: 12597
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v1.8.1
@@ -21,5 +21,6 @@ commit_history:
   2026-07: 142
   2026-09: 181
   2026-10: 352
-  2026-11: 120
-  2026-12: 149
+  2026-11: 123
+  2026-12: 212
+  2027-01: 0

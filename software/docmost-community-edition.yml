@@ -9,14 +9,13 @@ platforms:
   - Node.js
 tags:
   - 维基
-stargazers_count: 22783
+stargazers_count: 22794
 updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: v0.99.0
   published_at: '2026-12-31'
 commit_history:
-  2026-01: 44
   2026-02: 64
   2026-03: 97
   2026-04: 32
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 52
   2026-11: 147
   2026-12: 128
+  2027-01: 0

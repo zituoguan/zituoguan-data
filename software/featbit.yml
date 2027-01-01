@@ -9,14 +9,13 @@ platforms:
 tags:
   - 软件开发 - 功能开关
 source_code_url: https://github.com/featbit/featbit
-stargazers_count: 2014
+stargazers_count: 2025
 updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: 6.1.6
   published_at: '2026-12-30'
 commit_history:
-  2026-01: 17
   2026-02: 12
   2026-03: 11
   2026-04: 8
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 21
   2026-11: 40
   2026-12: 45
+  2027-01: 0

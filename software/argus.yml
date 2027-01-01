@@ -9,7 +9,7 @@ platforms:
 tags:
   - 监控和状态页面
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/argus.webp
-stargazers_count: 930
+stargazers_count: 934
 updated_at: '2026-12-24'
 archived: false
 current_release:
@@ -24,3 +24,4 @@ commit_history:
   2026-10: 35
   2026-11: 69
   2026-12: 115
+  2027-01: 0

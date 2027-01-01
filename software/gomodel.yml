@@ -11,12 +11,12 @@ tags:
   - 生成式人工智能（GenAI）
   - 软件开发 - API 管理
   - 分析
-stargazers_count: 1508
-updated_at: '2026-12-30'
+stargazers_count: 1511
+updated_at: '2026-12-31'
 archived: false
 current_release:
-  tag: v0.2.15
-  published_at: '2026-12-23'
+  tag: v0.2.16
+  published_at: '2026-12-31'
 commit_history:
   2026-05: 53
   2026-06: 77
@@ -25,4 +25,5 @@ commit_history:
   2026-09: 221
   2026-10: 171
   2026-11: 191
-  2026-12: 199
+  2026-12: 202
+  2027-01: 0

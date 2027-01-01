@@ -9,12 +9,12 @@ platforms:
 tags:
   - 媒体管理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/kometa.webp
-stargazers_count: 3489
-updated_at: '2026-12-22'
+stargazers_count: 3491
+updated_at: '2026-12-31'
 archived: false
 current_release:
-  tag: v2.5.5
-  published_at: '2026-11-11'
+  tag: v3.0.0
+  published_at: '2026-12-31'
 commit_history:
   2026-05: 24
   2026-06: 106
@@ -22,5 +22,6 @@ commit_history:
   2026-08: 69
   2026-09: 138
   2026-10: 182
-  2026-11: 60
-  2026-12: 3
+  2026-11: 158
+  2026-12: 224
+  2027-01: 0

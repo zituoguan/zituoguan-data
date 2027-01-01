@@ -10,8 +10,8 @@ tags:
   - 文档管理
 related_software_url: https://simpledms.eu/en/product/integrations
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/simpledms.webp
-stargazers_count: 172
-updated_at: '2026-12-30'
+stargazers_count: 173
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v1.20.0
@@ -25,4 +25,5 @@ commit_history:
   2026-09: 36
   2026-10: 55
   2026-11: 9
-  2026-12: 52
+  2026-12: 53
+  2027-01: 8

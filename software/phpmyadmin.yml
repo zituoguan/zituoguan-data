@@ -10,7 +10,7 @@ tags:
   - 数据库管理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/phpmyadmin.webp
 stargazers_count: 8003
-updated_at: '2026-12-30'
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: RELEASE_5_2_3
@@ -22,3 +22,4 @@ commit_history:
   2026-10: 156
   2026-11: 197
   2026-12: 206
+  2027-01: 1

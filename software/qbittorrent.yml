@@ -9,11 +9,10 @@ tags:
   - 文件传输 - 点对点文件共享
 source_code_url: https://github.com/qbittorrent/qBittorrent
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/qbittorrent.webp
-stargazers_count: 43298
+stargazers_count: 43326
 updated_at: '2026-12-28'
 archived: false
 commit_history:
-  2026-01: 31
   2026-02: 35
   2026-03: 39
   2026-04: 36
@@ -25,6 +24,7 @@ commit_history:
   2026-10: 52
   2026-11: 76
   2026-12: 71
+  2027-01: 0
 current_release:
   tag: release-5.3.2
   published_at: '2026-12-24'

@@ -9,7 +9,7 @@ platforms:
 tags:
   - 流媒体 - 视频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/piped.webp
-stargazers_count: 10354
+stargazers_count: 10356
 updated_at: '2026-12-01'
 archived: false
 commit_history:
@@ -19,3 +19,4 @@ commit_history:
   2026-10: 6
   2026-11: 4
   2026-12: 2
+  2027-01: 0

@@ -9,7 +9,7 @@ tags:
   - 服务发现
 source_code_url: https://github.com/hashicorp/consul
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/consul.webp
-stargazers_count: 30168
+stargazers_count: 30171
 updated_at: '2026-12-07'
 archived: false
 current_release:
@@ -25,4 +25,5 @@ commit_history:
   2026-10: 35
   2026-11: 31
   2026-12: 9
+  2027-01: 0
 source: awesome-sysadmin

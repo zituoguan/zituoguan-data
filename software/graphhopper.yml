@@ -9,14 +9,13 @@ tags:
   - 地图和全球定位系统（GPS）
 source_code_url: https://github.com/graphhopper/graphhopper
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/graphhopper.webp
-stargazers_count: 6875
+stargazers_count: 6878
 updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: '11.2'
   published_at: '2026-12-29'
 commit_history:
-  2026-01: 16
   2026-02: 50
   2026-03: 39
   2026-04: 41
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 29
   2026-11: 28
   2026-12: 30
+  2027-01: 0

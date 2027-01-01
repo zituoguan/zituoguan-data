@@ -8,14 +8,13 @@ platforms:
 tags:
   - 预约与日程管理
 source_code_url: https://github.com/calcom/cal.diy
-stargazers_count: 51185
+stargazers_count: 51199
 updated_at: '2026-12-25'
 archived: false
 current_release:
   tag: v6.2.0
   published_at: '2026-03-01'
 commit_history:
-  2026-01: 618
   2026-02: 305
   2026-03: 91
   2026-04: 69
@@ -27,3 +26,4 @@ commit_history:
   2026-10: 9
   2026-11: 9
   2026-12: 1
+  2027-01: 0

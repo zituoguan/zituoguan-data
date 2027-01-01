@@ -10,14 +10,13 @@ tags:
   - 库存管理
 source_code_url: https://github.com/bigcapitalhq/bigcapital
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/bigcapital.webp
-stargazers_count: 4362
-updated_at: '2026-12-30'
+stargazers_count: 4363
+updated_at: '2026-12-31'
 archived: false
 current_release:
-  tag: v0.25.61
-  published_at: '2026-12-28'
+  tag: v0.25.62
+  published_at: '2026-12-31'
 commit_history:
-  2026-01: 67
   2026-02: 92
   2026-03: 106
   2026-04: 17
@@ -28,4 +27,5 @@ commit_history:
   2026-09: 185
   2026-10: 137
   2026-11: 352
-  2026-12: 421
+  2026-12: 440
+  2027-01: 0

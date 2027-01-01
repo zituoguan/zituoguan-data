@@ -10,14 +10,13 @@ tags:
   - 容器
 source_code_url: https://github.com/m1k1o/neko
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/neko.webp
-stargazers_count: 22877
-updated_at: '2026-12-25'
+stargazers_count: 22879
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v3.2.0
   published_at: '2026-10-15'
 commit_history:
-  2026-01: 3
   2026-02: 3
   2026-03: 2
   2026-04: 12
@@ -28,4 +27,5 @@ commit_history:
   2026-09: 17
   2026-10: 18
   2026-11: 19
-  2026-12: 10
+  2026-12: 12
+  2027-01: 0

@@ -9,14 +9,13 @@ platforms:
 tags:
   - 软件开发 - API 管理
 source_code_url: https://github.com/hoppscotch/hoppscotch
-stargazers_count: 81270
+stargazers_count: 81286
 updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: 2026.12.0
   published_at: '2026-12-30'
 commit_history:
-  2026-01: 32
   2026-02: 34
   2026-03: 34
   2026-04: 38
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 8
   2026-11: 11
   2026-12: 8
+  2027-01: 0

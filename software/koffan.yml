@@ -9,7 +9,7 @@ platforms:
 tags:
   - 电子商务
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/koffan.webp
-stargazers_count: 846
+stargazers_count: 850
 updated_at: '2026-12-17'
 archived: false
 current_release:
@@ -24,3 +24,4 @@ commit_history:
   2026-10: 6
   2026-11: 3
   2026-12: 10
+  2027-01: 0

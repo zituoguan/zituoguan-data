@@ -9,7 +9,7 @@ platforms:
 tags:
   - 代理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/immich-public-proxy.webp
-stargazers_count: 2565
+stargazers_count: 2570
 updated_at: '2026-12-30'
 archived: false
 current_release:
@@ -24,3 +24,4 @@ commit_history:
   2026-10: 108
   2026-11: 6
   2026-12: 27
+  2027-01: 0

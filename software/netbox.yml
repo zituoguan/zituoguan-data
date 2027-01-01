@@ -10,8 +10,8 @@ tags:
 demo_url: https://demo.netbox.dev/
 source_code_url: https://github.com/netbox-community/netbox
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/netbox.webp
-stargazers_count: 22234
-updated_at: '2026-12-30'
+stargazers_count: 22243
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v4.7.8
@@ -25,5 +25,6 @@ commit_history:
   2026-09: 71
   2026-10: 144
   2026-11: 130
-  2026-12: 88
+  2026-12: 89
+  2027-01: 0
 source: awesome-sysadmin

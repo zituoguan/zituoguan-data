@@ -10,14 +10,13 @@ tags:
   - 软件开发 - IDE 和工具
 source_code_url: https://github.com/jupyterlab/jupyterlab/
 demo_url: https://mybinder.org/v2/gh/jupyterlab/jupyterlab-demo/try.jupyter.org?urlpath=lab
-stargazers_count: 15479
+stargazers_count: 15480
 updated_at: '2026-12-23'
 archived: false
 current_release:
   tag: v4.7.0
   published_at: '2026-12-14'
 commit_history:
-  2026-01: 43
   2026-02: 63
   2026-03: 59
   2026-04: 64
@@ -29,3 +28,4 @@ commit_history:
   2026-10: 89
   2026-11: 180
   2026-12: 71
+  2027-01: 0

@@ -9,7 +9,7 @@ platforms:
 tags:
   - 文件传输 - 基于 Web 的文件管理器
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/filebrowser-quantum.webp
-stargazers_count: 9811
+stargazers_count: 9813
 updated_at: '2026-12-26'
 archived: false
 current_release:
@@ -24,3 +24,4 @@ commit_history:
   2026-10: 153
   2026-11: 110
   2026-12: 244
+  2027-01: 0

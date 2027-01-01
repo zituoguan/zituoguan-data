@@ -9,8 +9,8 @@ platforms:
 tags:
   - AI 个人助手
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/nanoclaw.webp
-stargazers_count: 31375
-updated_at: '2026-12-30'
+stargazers_count: 31386
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v2026.11.0
@@ -23,4 +23,5 @@ commit_history:
   2026-09: 163
   2026-10: 175
   2026-11: 160
-  2026-12: 60
+  2026-12: 69
+  2027-01: 0

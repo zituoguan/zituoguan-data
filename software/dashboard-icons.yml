@@ -9,10 +9,11 @@ platforms:
 tags:
   - 个人仪表板
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/dashboard-icons.webp
-stargazers_count: 9365
+stargazers_count: 9377
 updated_at: '2026-12-30'
 archived: false
 commit_history:
   2026-10: 153
   2026-11: 149
   2026-12: 14
+  2027-01: 0

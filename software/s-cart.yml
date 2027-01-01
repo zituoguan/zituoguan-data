@@ -10,13 +10,12 @@ tags:
 source_code_url: https://github.com/gp247-official/s-cart
 demo_url: https://demo.s-cart.org/
 stargazers_count: 737
-updated_at: '2026-12-28'
+updated_at: '2027-01-01'
 archived: false
 current_release:
-  tag: 3.19.0
-  published_at: '2026-12-28'
+  tag: 3.19.2
+  published_at: '2027-01-01'
 commit_history:
-  2026-01: 0
   2026-02: 0
   2026-03: 0
   2026-04: 0
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 11
   2026-11: 42
   2026-12: 12
+  2027-01: 2

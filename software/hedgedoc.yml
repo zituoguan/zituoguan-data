@@ -11,14 +11,13 @@ tags:
 source_code_url: https://github.com/hedgedoc/hedgedoc
 demo_url: https://demo.hedgedoc.org/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/hedgedoc.webp
-stargazers_count: 7639
+stargazers_count: 7642
 updated_at: '2026-12-19'
 archived: false
 current_release:
   tag: 1.12.3
   published_at: '2026-11-27'
 commit_history:
-  2026-01: 75
   2026-02: 13
   2026-03: 60
   2026-04: 19
@@ -30,3 +29,4 @@ commit_history:
   2026-10: 7
   2026-11: 3
   2026-12: 36
+  2027-01: 0

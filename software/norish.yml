@@ -9,7 +9,7 @@ platforms:
 tags:
   - 自动化
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/norish.webp
-stargazers_count: 1699
+stargazers_count: 1701
 updated_at: '2026-12-06'
 archived: false
 current_release:
@@ -22,3 +22,4 @@ commit_history:
   2026-10: 239
   2026-11: 2865
   2026-12: 2
+  2027-01: 0

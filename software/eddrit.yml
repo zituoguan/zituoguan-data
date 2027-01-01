@@ -9,7 +9,7 @@ platforms:
 tags:
   - 健康和健身
 stargazers_count: 199
-updated_at: '2026-12-13'
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v0.20.0
@@ -22,4 +22,5 @@ commit_history:
   2026-09: 5
   2026-10: 1
   2026-11: 0
-  2026-12: 38
+  2026-12: 42
+  2027-01: 0

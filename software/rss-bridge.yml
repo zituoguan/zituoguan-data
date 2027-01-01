@@ -10,14 +10,13 @@ tags:
   - RSS 阅读器
 source_code_url: https://github.com/RSS-Bridge/rss-bridge
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/rss-bridge.webp
-stargazers_count: 9426
+stargazers_count: 9428
 updated_at: '2026-12-27'
 archived: false
 current_release:
   tag: '2026-12-19'
   published_at: '2026-12-19'
 commit_history:
-  2026-01: 24
   2026-02: 17
   2026-03: 22
   2026-04: 10
@@ -29,3 +28,4 @@ commit_history:
   2026-10: 49
   2026-11: 27
   2026-12: 114
+  2027-01: 0

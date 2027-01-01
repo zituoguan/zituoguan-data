@@ -9,7 +9,7 @@ platforms:
 tags:
   - 备份
 source_code_url: https://github.com/FOGProject/fogproject
-stargazers_count: 1737
+stargazers_count: 1740
 updated_at: '2026-12-29'
 archived: false
 current_release:
@@ -25,4 +25,5 @@ commit_history:
   2026-10: 249
   2026-11: 651
   2026-12: 3364
+  2027-01: 0
 source: awesome-sysadmin

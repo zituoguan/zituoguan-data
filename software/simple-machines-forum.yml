@@ -9,13 +9,12 @@ tags:
   - 通信 - 社交网络和论坛
 source_code_url: https://github.com/SimpleMachines/SMF
 stargazers_count: 765
-updated_at: '2026-12-30'
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v2.1.8
   published_at: '2026-10-11'
 commit_history:
-  2026-01: 68
   2026-02: 62
   2026-03: 34
   2026-04: 39
@@ -26,4 +25,5 @@ commit_history:
   2026-09: 293
   2026-10: 150
   2026-11: 136
-  2026-12: 20
+  2026-12: 43
+  2027-01: 17

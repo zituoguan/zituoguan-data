@@ -8,7 +8,7 @@ platforms:
   - C++
 tags:
   - 游戏
-stargazers_count: 889
+stargazers_count: 891
 updated_at: '2026-12-31'
 archived: false
 commit_history:
@@ -21,4 +21,5 @@ commit_history:
   2026-09: 229
   2026-10: 193
   2026-11: 156
-  2026-12: 141
+  2026-12: 150
+  2027-01: 0

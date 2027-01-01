@@ -11,7 +11,7 @@ tags:
   - 身份管理 - 工具和 Web 界面
 source_code_url: https://github.com/zitadel/zitadel
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/zitadel.webp
-stargazers_count: 15940
+stargazers_count: 15944
 updated_at: '2026-12-30'
 archived: false
 current_release:
@@ -25,4 +25,5 @@ commit_history:
   2026-10: 29
   2026-11: 49
   2026-12: 49
+  2027-01: 0
 source: awesome-sysadmin

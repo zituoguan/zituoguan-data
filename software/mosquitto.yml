@@ -9,7 +9,7 @@ platforms:
 tags:
   - 物联网（IoT）
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/mosquitto.webp
-stargazers_count: 11619
+stargazers_count: 11624
 updated_at: '2026-12-10'
 archived: false
 commit_history:
@@ -21,3 +21,4 @@ commit_history:
   2026-10: 1
   2026-11: 25
   2026-12: 13
+  2027-01: 0

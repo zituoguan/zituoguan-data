@@ -9,7 +9,7 @@ platforms:
 tags:
   - 监控和状态页面
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/peanut.webp
-stargazers_count: 1782
+stargazers_count: 1784
 updated_at: '2026-12-28'
 archived: false
 current_release:
@@ -22,3 +22,4 @@ commit_history:
   2026-10: 25
   2026-11: 34
   2026-12: 41
+  2027-01: 0

@@ -9,14 +9,13 @@ tags:
   - 文件传输 - 基于 Web 的文件管理器
 source_code_url: https://github.com/svenstaro/miniserve
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/miniserve.webp
-stargazers_count: 8286
+stargazers_count: 8287
 updated_at: '2026-12-23'
 archived: false
 current_release:
   tag: v0.35.0
   published_at: '2026-04-08'
 commit_history:
-  2026-01: 41
   2026-02: 25
   2026-03: 3
   2026-04: 18
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 2
   2026-11: 11
   2026-12: 6
+  2027-01: 0

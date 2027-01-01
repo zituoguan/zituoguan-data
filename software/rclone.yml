@@ -9,8 +9,8 @@ tags:
   - 备份
 source_code_url: https://github.com/rclone/rclone
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/rclone.webp
-stargazers_count: 62060
-updated_at: '2026-12-30'
+stargazers_count: 62089
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v1.76.1
@@ -22,5 +22,6 @@ commit_history:
   2026-07: 119
   2026-10: 251
   2026-11: 149
-  2026-12: 104
+  2026-12: 123
+  2027-01: 0
 source: awesome-sysadmin

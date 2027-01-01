@@ -9,11 +9,10 @@ tags:
   - 数据库管理
 source_code_url: https://github.com/dbeaver/cloudbeaver
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/cloudbeaver.webp
-stargazers_count: 5283
+stargazers_count: 5282
 updated_at: '2026-12-30'
 archived: false
 commit_history:
-  2026-01: 58
   2026-02: 55
   2026-03: 65
   2026-04: 55
@@ -25,3 +24,4 @@ commit_history:
   2026-10: 84
   2026-11: 108
   2026-12: 91
+  2027-01: 0

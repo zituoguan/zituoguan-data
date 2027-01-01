@@ -14,14 +14,13 @@ tags:
   - 相册
 related_software_url: https://github.com/bewcloud
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/bewcloud.webp
-stargazers_count: 1270
+stargazers_count: 1271
 updated_at: '2026-12-26'
 archived: false
 current_release:
   tag: v4.27.0
   published_at: '2026-12-23'
 commit_history:
-  2026-01: 5
   2026-02: 13
   2026-03: 4
   2026-04: 8
@@ -33,3 +32,4 @@ commit_history:
   2026-10: 15
   2026-11: 6
   2026-12: 6
+  2027-01: 0

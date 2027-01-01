@@ -11,11 +11,10 @@ tags:
 source_code_url: https://github.com/searxng/searxng/
 depends_3rdparty: true
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/searxng.webp
-stargazers_count: 40994
+stargazers_count: 41023
 updated_at: '2026-12-29'
 archived: false
 commit_history:
-  2026-01: 47
   2026-02: 44
   2026-03: 74
   2026-04: 44
@@ -27,3 +26,4 @@ commit_history:
   2026-10: 51
   2026-11: 63
   2026-12: 55
+  2027-01: 0

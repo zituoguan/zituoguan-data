@@ -12,13 +12,12 @@ tags:
   - 内容管理系统（CMS）
 depends_3rdparty: true
 stargazers_count: 765
-updated_at: '2026-12-30'
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v3.6
   published_at: '2026-12-02'
 commit_history:
-  2026-01: 32
   2026-02: 24
   2026-03: 30
   2026-04: 21
@@ -29,4 +28,5 @@ commit_history:
   2026-09: 22
   2026-10: 23
   2026-11: 39
-  2026-12: 40
+  2026-12: 41
+  2027-01: 0

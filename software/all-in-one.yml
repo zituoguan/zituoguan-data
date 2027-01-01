@@ -9,7 +9,7 @@ platforms:
   - Docker
 tags:
   - 文件传输 - 对象存储和文件服务器
-stargazers_count: 11002
+stargazers_count: 11005
 updated_at: '2026-12-18'
 archived: false
 current_release:
@@ -24,3 +24,4 @@ commit_history:
   2026-10: 218
   2026-11: 333
   2026-12: 129
+  2027-01: 0

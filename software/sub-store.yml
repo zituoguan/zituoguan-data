@@ -9,8 +9,8 @@ platforms:
 tags:
   - 代理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/sub-store.webp
-stargazers_count: 11174
-updated_at: '2026-12-29'
+stargazers_count: 11176
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: 2.46.2
@@ -18,4 +18,5 @@ current_release:
 commit_history:
   2026-10: 25
   2026-11: 39
-  2026-12: 38
+  2026-12: 39
+  2027-01: 0

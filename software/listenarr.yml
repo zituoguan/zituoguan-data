@@ -9,7 +9,7 @@ platforms:
 tags:
   - 流媒体 - 音频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/listenarr.webp
-stargazers_count: 966
+stargazers_count: 967
 updated_at: '2026-12-24'
 archived: false
 current_release:
@@ -24,3 +24,4 @@ commit_history:
   2026-10: 96
   2026-11: 368
   2026-12: 258
+  2027-01: 0

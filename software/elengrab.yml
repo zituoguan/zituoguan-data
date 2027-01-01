@@ -11,15 +11,16 @@ tags:
   - 媒体管理
 demo_url: https://elengrab.n-hub.ru
 stargazers_count: 60
-updated_at: '2026-12-29'
+updated_at: '2026-12-31'
 archived: false
 current_release:
-  tag: v0.30.0
-  published_at: '2026-12-29'
+  tag: v0.30.1
+  published_at: '2026-12-31'
 commit_history:
   2026-07: 50
   2026-08: 42
   2026-09: 79
   2026-10: 92
   2026-11: 92
-  2026-12: 47
+  2026-12: 52
+  2027-01: 0

@@ -10,7 +10,7 @@ tags:
   - 流媒体 - 视频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/materialious.webp
 stargazers_count: 1274
-updated_at: '2026-12-30'
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: 1.19.21
@@ -23,4 +23,5 @@ commit_history:
   2026-09: 205
   2026-10: 147
   2026-11: 390
-  2026-12: 325
+  2026-12: 328
+  2027-01: 7

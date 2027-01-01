@@ -9,8 +9,8 @@ tags:
   - 身份管理 - 单点登录（SSO）
 source_code_url: https://github.com/keycloak/keycloak
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/keycloak.webp
-stargazers_count: 38824
-updated_at: '2026-12-30'
+stargazers_count: 38834
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: 26.8.4
@@ -24,5 +24,6 @@ commit_history:
   2026-09: 433
   2026-10: 295
   2026-11: 244
-  2026-12: 248
+  2026-12: 249
+  2027-01: 0
 source: awesome-sysadmin

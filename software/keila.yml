@@ -10,14 +10,13 @@ tags:
 source_code_url: https://github.com/pentacent/keila
 demo_url: https://app.keila.io
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/keila.webp
-stargazers_count: 2284
+stargazers_count: 2285
 updated_at: '2026-12-18'
 archived: false
 current_release:
   tag: 0.40.2
   published_at: '2026-11-04'
 commit_history:
-  2026-01: 78
   2026-02: 17
   2026-03: 20
   2026-04: 71
@@ -29,3 +28,4 @@ commit_history:
   2026-10: 62
   2026-11: 27
   2026-12: 30
+  2027-01: 0

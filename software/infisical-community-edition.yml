@@ -10,14 +10,13 @@ platforms:
   - deb
 tags:
   - 日历和联系人
-stargazers_count: 34601
-updated_at: '2026-12-30'
+stargazers_count: 34616
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v0.167.32
   published_at: '2026-12-28'
 commit_history:
-  2026-01: 887
   2026-02: 636
   2026-03: 1346
   2026-04: 1421
@@ -28,4 +27,5 @@ commit_history:
   2026-09: 1520
   2026-10: 2554
   2026-11: 4035
-  2026-12: 2483
+  2026-12: 2484
+  2027-01: 0

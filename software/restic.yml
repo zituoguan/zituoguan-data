@@ -9,8 +9,8 @@ tags:
   - 备份
 source_code_url: https://github.com/restic/restic
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/restic.webp
-stargazers_count: 38407
-updated_at: '2026-12-30'
+stargazers_count: 38451
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v0.20.0
@@ -22,5 +22,6 @@ commit_history:
   2026-07: 17
   2026-10: 18
   2026-11: 95
-  2026-12: 63
+  2026-12: 75
+  2027-01: 0
 source: awesome-sysadmin

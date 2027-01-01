@@ -12,13 +12,12 @@ tags:
   - 分析
 source_code_url: https://github.com/apache/superset
 stargazers_count: 76159
-updated_at: '2026-12-31'
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: 6.1.0
   published_at: '2026-05-13'
 commit_history:
-  2026-01: 343
   2026-02: 330
   2026-03: 322
   2026-04: 410
@@ -29,4 +28,5 @@ commit_history:
   2026-09: 841
   2026-10: 784
   2026-11: 558
-  2026-12: 1570
+  2026-12: 1618
+  2027-01: 2

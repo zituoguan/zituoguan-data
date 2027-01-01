@@ -11,14 +11,13 @@ tags:
   - 通信 - 定制通信系统
 source_code_url: https://github.com/caronc/apprise
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/apprise.webp
-stargazers_count: 18332
+stargazers_count: 18340
 updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v2.5.0
   published_at: '2026-12-31'
 commit_history:
-  2026-01: 15
   2026-02: 17
   2026-03: 25
   2026-04: 27
@@ -29,4 +28,5 @@ commit_history:
   2026-09: 29
   2026-10: 85
   2026-11: 60
-  2026-12: 155
+  2026-12: 167
+  2027-01: 0

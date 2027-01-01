@@ -8,7 +8,7 @@ platforms:
   - Docker
 tags:
   - 通信 - 定制通信系统
-stargazers_count: 5021
+stargazers_count: 5020
 updated_at: '2026-10-28'
 archived: false
 current_release:
@@ -18,3 +18,4 @@ commit_history:
   2026-10: 2
   2026-11: 0
   2026-12: 0
+  2027-01: 0

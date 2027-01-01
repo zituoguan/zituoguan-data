@@ -12,14 +12,13 @@ tags:
   - 投票和活动
 demo_url: https://opnform.com/forms/create/guest
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/opnform.webp
-stargazers_count: 4093
-updated_at: '2026-12-27'
+stargazers_count: 4095
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v2.10.0
   published_at: '2026-12-27'
 commit_history:
-  2026-01: 39
   2026-02: 20
   2026-03: 10
   2026-04: 13
@@ -30,4 +29,5 @@ commit_history:
   2026-09: 21
   2026-10: 40
   2026-11: 42
-  2026-12: 137
+  2026-12: 139
+  2027-01: 0

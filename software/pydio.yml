@@ -10,14 +10,13 @@ tags:
 source_code_url: https://github.com/pydio/cells
 demo_url: https://pydio.com/en/demo
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/pydio.webp
-stargazers_count: 2263
+stargazers_count: 2262
 updated_at: '2026-12-18'
 archived: false
 current_release:
   tag: v4.4.19
   published_at: '2026-12-11'
 commit_history:
-  2026-01: 21
   2026-02: 37
   2026-03: 45
   2026-04: 52
@@ -29,3 +28,4 @@ commit_history:
   2026-10: 12
   2026-11: 10
   2026-12: 10
+  2027-01: 0

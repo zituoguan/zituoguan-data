@@ -11,14 +11,13 @@ platforms:
 tags:
   - 分析
 source_code_url: https://github.com/rudderlabs/rudder-server/
-stargazers_count: 4525
+stargazers_count: 4524
 updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: v1.97.2
   published_at: '2026-12-23'
 commit_history:
-  2026-01: 29
   2026-02: 42
   2026-03: 36
   2026-04: 47
@@ -30,3 +29,4 @@ commit_history:
   2026-10: 52
   2026-11: 47
   2026-12: 101
+  2027-01: 0

@@ -11,11 +11,10 @@ tags:
   - 健康和健身
 demo_url: https://www.open-emr.org/demo/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/openemr.webp
-stargazers_count: 5739
-updated_at: '2026-12-31'
+stargazers_count: 5742
+updated_at: '2027-01-01'
 archived: false
 commit_history:
-  2026-01: 294
   2026-02: 239
   2026-03: 253
   2026-04: 322
@@ -26,7 +25,8 @@ commit_history:
   2026-09: 311
   2026-10: 456
   2026-11: 465
-  2026-12: 902
+  2026-12: 942
+  2027-01: 1
 current_release:
   tag: v8_6_0
   published_at: '2026-12-09'

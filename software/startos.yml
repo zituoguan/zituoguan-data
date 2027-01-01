@@ -8,14 +8,13 @@ platforms:
 tags:
   - 自托管解决方案
 source_code_url: https://github.com/Start9Labs/start-technologies
-stargazers_count: 2012
+stargazers_count: 2013
 updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: start-wrt/v1.6.0
   published_at: '2026-12-24'
 commit_history:
-  2026-01: 0
   2026-02: 12
   2026-03: 190
   2026-04: 92
@@ -26,4 +25,5 @@ commit_history:
   2026-09: 177
   2026-10: 291
   2026-11: 326
-  2026-12: 131
+  2026-12: 132
+  2027-01: 0

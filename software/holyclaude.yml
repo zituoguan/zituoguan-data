@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 软件开发 - IDE 和工具
-stargazers_count: 2703
-updated_at: '2026-12-10'
+stargazers_count: 2705
+updated_at: '2026-12-31'
 archived: false
 current_release:
-  tag: v1.7.1
-  published_at: '2026-12-02'
+  tag: v1.7.2
+  published_at: '2026-12-31'
 commit_history:
   2026-05: 4
   2026-06: 13
@@ -22,4 +22,5 @@ commit_history:
   2026-09: 6
   2026-10: 5
   2026-11: 9
-  2026-12: 3
+  2026-12: 4
+  2027-01: 0

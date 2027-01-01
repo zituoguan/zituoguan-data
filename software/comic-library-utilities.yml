@@ -9,7 +9,7 @@ platforms:
 tags:
   - 文档管理 - 电子书
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/comic-library-utilities.webp
-stargazers_count: 330
+stargazers_count: 331
 updated_at: '2026-12-31'
 archived: false
 current_release:
@@ -23,4 +23,5 @@ commit_history:
   2026-09: 48
   2026-10: 75
   2026-11: 132
-  2026-12: 45
+  2026-12: 49
+  2027-01: 0

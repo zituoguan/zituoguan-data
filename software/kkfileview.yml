@@ -8,7 +8,7 @@ platforms:
   - Java
 tags:
   - 文件传输 - 对象存储和文件服务器
-stargazers_count: 14934
+stargazers_count: 14935
 updated_at: '2026-12-26'
 archived: false
 current_release:
@@ -23,3 +23,4 @@ commit_history:
   2026-10: 23
   2026-11: 0
   2026-12: 37
+  2027-01: 0

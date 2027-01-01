@@ -9,14 +9,13 @@ tags:
   - 搜索引擎
 source_code_url: https://github.com/elastic/elasticsearch
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/elasticsearch.webp
-stargazers_count: 79690
-updated_at: '2026-12-31'
+stargazers_count: 79728
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v9.6.0
   published_at: '2026-12-07'
 commit_history:
-  2026-01: 751
   2026-02: 931
   2026-03: 1350
   2026-04: 1695
@@ -27,4 +26,5 @@ commit_history:
   2026-09: 1309
   2026-10: 1545
   2026-11: 1525
-  2026-12: 1693
+  2026-12: 1710
+  2027-01: 2

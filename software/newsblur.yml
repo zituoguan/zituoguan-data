@@ -9,14 +9,13 @@ tags:
   - RSS 阅读器
 source_code_url: https://github.com/samuelclay/NewsBlur
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/newsblur.webp
-stargazers_count: 7736
-updated_at: '2026-12-31'
+stargazers_count: 7739
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v0.2.2
   published_at: '2026-08-11'
 commit_history:
-  2026-01: 370
   2026-02: 499
   2026-03: 737
   2026-04: 187
@@ -27,4 +26,5 @@ commit_history:
   2026-09: 814
   2026-10: 876
   2026-11: 808
-  2026-12: 1304
+  2026-12: 1371
+  2027-01: 1

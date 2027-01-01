@@ -11,14 +11,13 @@ tags:
   - 日志管理
 demo_url: https://demo.wavelog.org
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/wavelog.webp
-stargazers_count: 626
-updated_at: '2026-12-24'
+stargazers_count: 627
+updated_at: '2026-12-31'
 archived: false
 current_release:
-  tag: 3.2.7
-  published_at: '2026-12-24'
+  tag: 3.2.8
+  published_at: '2026-12-31'
 commit_history:
-  2026-01: 527
   2026-02: 513
   2026-03: 586
   2026-04: 222
@@ -29,4 +28,5 @@ commit_history:
   2026-09: 571
   2026-10: 445
   2026-11: 487
-  2026-12: 135
+  2026-12: 212
+  2027-01: 0

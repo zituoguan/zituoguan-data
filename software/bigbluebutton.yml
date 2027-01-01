@@ -9,14 +9,13 @@ tags:
   - 通信 - 视频会议
 source_code_url: https://github.com/bigbluebutton/bigbluebutton
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/bigbluebutton.webp
-stargazers_count: 9311
+stargazers_count: 9312
 updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v4.0.8
   published_at: '2026-12-14'
 commit_history:
-  2026-01: 183
   2026-02: 96
   2026-03: 144
   2026-04: 134
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 954
   2026-11: 718
   2026-12: 331
+  2027-01: 0

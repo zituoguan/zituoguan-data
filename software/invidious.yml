@@ -12,14 +12,13 @@ source_code_url: https://github.com/iv-org/invidious
 demo_url: https://docs.invidious.io/instances/
 depends_3rdparty: true
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/invidious.webp
-stargazers_count: 26481
+stargazers_count: 26486
 updated_at: '2026-12-14'
 archived: false
 current_release:
   tag: v2.20261114.0
   published_at: '2026-11-14'
 commit_history:
-  2026-01: 8
   2026-02: 21
   2026-03: 4
   2026-04: 10
@@ -31,3 +30,4 @@ commit_history:
   2026-10: 42
   2026-11: 36
   2026-12: 7
+  2027-01: 0

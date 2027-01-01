@@ -9,14 +9,13 @@ tags:
   - 通信 - 电子邮件 - 完整解决方案
 source_code_url: https://github.com/docker-mailserver/docker-mailserver
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/docker-mailserver.webp
-stargazers_count: 19840
+stargazers_count: 19839
 updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: v18.1.3
   published_at: '2026-12-30'
 commit_history:
-  2026-01: 5
   2026-02: 5
   2026-03: 11
   2026-04: 3
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 14
   2026-11: 32
   2026-12: 180
+  2027-01: 0

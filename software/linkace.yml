@@ -11,14 +11,13 @@ tags:
 source_code_url: https://github.com/Kovah/LinkAce/
 demo_url: https://demo.linkace.org/guest/links
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/linkace.webp
-stargazers_count: 3360
+stargazers_count: 3361
 updated_at: '2026-12-28'
 archived: false
 current_release:
   tag: v2.7.0
   published_at: '2026-12-28'
 commit_history:
-  2026-01: 0
   2026-02: 11
   2026-03: 24
   2026-04: 18
@@ -30,3 +29,4 @@ commit_history:
   2026-10: 21
   2026-11: 33
   2026-12: 46
+  2027-01: 0

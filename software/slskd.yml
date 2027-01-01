@@ -11,14 +11,13 @@ tags:
   - 文件传输 - 点对点文件共享
 depends_3rdparty: true
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/slskd.webp
-stargazers_count: 4508
-updated_at: '2026-12-30'
+stargazers_count: 4520
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: 0.26.2
   published_at: '2026-10-23'
 commit_history:
-  2026-01: 111
   2026-02: 99
   2026-03: 96
   2026-04: 114
@@ -29,4 +28,5 @@ commit_history:
   2026-09: 53
   2026-10: 246
   2026-11: 89
-  2026-12: 65
+  2026-12: 69
+  2027-01: 0

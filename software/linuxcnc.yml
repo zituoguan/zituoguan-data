@@ -11,7 +11,7 @@ platforms:
 tags:
   - 制造设备管理
 stargazers_count: 2602
-updated_at: '2026-12-30'
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v2.10.0-pre2
@@ -23,5 +23,6 @@ commit_history:
   2026-08: 346
   2026-09: 365
   2026-10: 311
-  2026-11: 311
-  2026-12: 188
+  2026-11: 313
+  2026-12: 209
+  2027-01: 0

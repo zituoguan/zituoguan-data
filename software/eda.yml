@@ -16,7 +16,6 @@ current_release:
   tag: edalitics-3.1.1
   published_at: '2026-06-26'
 commit_history:
-  2026-01: 141
   2026-02: 307
   2026-03: 275
   2026-04: 275
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 118
   2026-11: 124
   2026-12: 63
+  2027-01: 0

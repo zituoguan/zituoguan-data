@@ -9,14 +9,13 @@ tags:
   - 博客平台
 source_code_url: https://github.com/TryGhost/Ghost
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/ghost.webp
-stargazers_count: 56114
-updated_at: '2026-12-31'
+stargazers_count: 56122
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v6.85.2
   published_at: '2026-12-27'
 commit_history:
-  2026-01: 248
   2026-02: 413
   2026-03: 323
   2026-04: 503
@@ -27,4 +26,5 @@ commit_history:
   2026-09: 636
   2026-10: 1120
   2026-11: 920
-  2026-12: 804
+  2026-12: 806
+  2027-01: 4

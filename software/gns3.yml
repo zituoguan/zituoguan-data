@@ -9,7 +9,7 @@ tags:
   - 网络配置管理
 source_code_url: https://github.com/GNS3/gns3-gui/
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/gns3.webp
-stargazers_count: 2709
+stargazers_count: 2710
 updated_at: '2026-12-26'
 archived: false
 current_release:
@@ -25,4 +25,5 @@ commit_history:
   2026-10: 0
   2026-11: 1
   2026-12: 4
+  2027-01: 0
 source: awesome-sysadmin

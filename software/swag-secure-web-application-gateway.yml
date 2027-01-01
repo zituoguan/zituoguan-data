@@ -8,14 +8,13 @@ platforms:
 tags:
   - Web 服务器
 source_code_url: https://github.com/linuxserver/docker-swag
-stargazers_count: 3776
+stargazers_count: 3777
 updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: 5.12.1-ls512
   published_at: '2026-12-29'
 commit_history:
-  2026-01: 17
   2026-02: 9
   2026-03: 7
   2026-04: 6
@@ -27,3 +26,4 @@ commit_history:
   2026-10: 23
   2026-11: 7
   2026-12: 8
+  2027-01: 0

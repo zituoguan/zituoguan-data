@@ -13,11 +13,11 @@ tags:
 demo_url: https://dayglance.app
 related_software_url: https://github.com/glance-apps/glance-vault
 stargazers_count: 217
-updated_at: '2026-12-30'
+updated_at: '2027-01-01'
 archived: false
 current_release:
-  tag: v5.24.0
-  published_at: '2026-12-28'
+  tag: v5.25.0
+  published_at: '2027-01-01'
 commit_history:
   2026-06: 475
   2026-07: 520
@@ -25,4 +25,5 @@ commit_history:
   2026-09: 942
   2026-10: 825
   2026-11: 425
-  2026-12: 548
+  2026-12: 579
+  2027-01: 8

@@ -9,11 +9,10 @@ platforms:
 tags:
   - 流媒体 - 视频流媒体
 source_code_url: https://github.com/RblSb/SyncTube
-stargazers_count: 402
+stargazers_count: 403
 updated_at: '2026-12-28'
 archived: false
 commit_history:
-  2026-01: 1
   2026-02: 0
   2026-03: 0
   2026-04: 1
@@ -25,3 +24,4 @@ commit_history:
   2026-10: 3
   2026-11: 0
   2026-12: 14
+  2027-01: 0

@@ -11,8 +11,8 @@ platforms:
 tags:
   - 身份管理 - 单点登录（SSO）
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/logto.webp
-stargazers_count: 15104
-updated_at: '2026-12-30'
+stargazers_count: 15108
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v1.47.0
@@ -25,4 +25,5 @@ commit_history:
   2026-09: 104
   2026-10: 187
   2026-11: 146
-  2026-12: 289
+  2026-12: 292
+  2027-01: 0

@@ -11,7 +11,7 @@ tags:
 demo_url: https://demo.faved.to/
 
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/faved.webp
-stargazers_count: 1400
+stargazers_count: 1401
 updated_at: '2026-12-19'
 archived: false
 current_release:
@@ -27,3 +27,4 @@ commit_history:
   2026-10: 2
   2026-11: 0
   2026-12: 1
+  2027-01: 0

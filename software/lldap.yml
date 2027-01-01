@@ -9,7 +9,7 @@ tags:
   - 身份管理 - LDAP
 source_code_url: https://github.com/lldap/lldap
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/lldap.webp
-stargazers_count: 6750
+stargazers_count: 6751
 updated_at: '2026-12-05'
 archived: false
 current_release:
@@ -25,4 +25,5 @@ commit_history:
   2026-10: 0
   2026-11: 0
   2026-12: 36
+  2027-01: 0
 source: awesome-sysadmin

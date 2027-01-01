@@ -11,14 +11,13 @@ tags:
   - 流媒体 - 音频流媒体
 depends_3rdparty: false
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/multi-scrobbler.webp
-stargazers_count: 1471
-updated_at: '2026-12-29'
+stargazers_count: 1470
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: 0.21.7
   published_at: '2026-12-10'
 commit_history:
-  2026-01: 103
   2026-02: 89
   2026-03: 154
   2026-04: 121
@@ -29,4 +28,5 @@ commit_history:
   2026-09: 317
   2026-10: 205
   2026-11: 447
-  2026-12: 154
+  2026-12: 156
+  2027-01: 0

@@ -10,14 +10,13 @@ tags:
 source_code_url: https://github.com/Alinto/sogo
 demo_url: https://demo.sogo.nu/SOGo/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/sogo.webp
-stargazers_count: 2206
+stargazers_count: 2207
 updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: SOGo-5.12.15
   published_at: '2026-12-30'
 commit_history:
-  2026-01: 3
   2026-02: 7
   2026-03: 18
   2026-04: 6
@@ -29,3 +28,4 @@ commit_history:
   2026-10: 15
   2026-11: 46
   2026-12: 59
+  2027-01: 0

@@ -8,14 +8,13 @@ platforms:
 tags:
   - 通信 - 定制通信系统
 source_code_url: https://github.com/LiveHelperChat/livehelperchat
-stargazers_count: 2264
-updated_at: '2026-12-30'
+stargazers_count: 2263
+updated_at: '2026-12-31'
 archived: false
 current_release:
-  tag: 5.09v
-  published_at: '2026-12-23'
+  tag: 5.10v
+  published_at: '2026-12-31'
 commit_history:
-  2026-01: 36
   2026-02: 43
   2026-03: 96
   2026-04: 75
@@ -26,4 +25,5 @@ commit_history:
   2026-09: 42
   2026-10: 91
   2026-11: 127
-  2026-12: 141
+  2026-12: 146
+  2027-01: 0

@@ -12,7 +12,7 @@ tags:
   - 文件传输 - 单击和拖放上传
 demo_url: https://app.dashbeam.net/
 icon_url: https://raw.githubusercontent.com/tonyantony300/dashbeam/main/frontend/public/favicon.ico
-stargazers_count: 10767
+stargazers_count: 10796
 updated_at: '2026-12-18'
 archived: false
 current_release:
@@ -23,3 +23,4 @@ commit_history:
   2026-10: 39
   2026-11: 121
   2026-12: 180
+  2027-01: 0

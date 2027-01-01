@@ -10,14 +10,13 @@ platforms:
 tags:
   - 笔记工具
 source_code_url: https://github.com/TriliumNext/Trilium
-stargazers_count: 39785
-updated_at: '2026-12-30'
+stargazers_count: 39784
+updated_at: '2027-01-01'
 archived: false
 current_release:
-  tag: v0.109.0
-  published_at: '2026-12-25'
+  tag: v0.109.1
+  published_at: '2026-12-31'
 commit_history:
-  2026-01: 996
   2026-02: 981
   2026-03: 1214
   2026-04: 1652
@@ -27,5 +26,6 @@ commit_history:
   2026-08: 2272
   2026-09: 1968
   2026-10: 3803
-  2026-11: 2159
-  2026-12: 1808
+  2026-11: 2160
+  2026-12: 2013
+  2027-01: 1

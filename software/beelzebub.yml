@@ -11,14 +11,13 @@ platforms:
 tags:
   - 网络工具
 depends_3rdparty: true
-stargazers_count: 2349
+stargazers_count: 2350
 updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v3.10.4
   published_at: '2026-12-30'
 commit_history:
-  2026-01: 3
   2026-02: 8
   2026-03: 7
   2026-04: 16
@@ -30,3 +29,4 @@ commit_history:
   2026-10: 9
   2026-11: 6
   2026-12: 17
+  2027-01: 0

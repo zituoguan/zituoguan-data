@@ -9,7 +9,7 @@ platforms:
 tags:
   - 媒体管理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/tdarr.webp
-stargazers_count: 4460
+stargazers_count: 4459
 updated_at: '2026-12-18'
 archived: false
 current_release:
@@ -22,3 +22,4 @@ commit_history:
   2026-10: 11
   2026-11: 9
   2026-12: 4
+  2027-01: 0

@@ -9,7 +9,7 @@ tags:
   - 指标采集
 source_code_url: https://github.com/graphite-project/graphite-web
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/graphite.webp
-stargazers_count: 6149
+stargazers_count: 6148
 updated_at: '2026-11-11'
 archived: false
 current_release:
@@ -25,4 +25,5 @@ commit_history:
   2026-10: 0
   2026-11: 5
   2026-12: 0
+  2027-01: 0
 source: awesome-sysadmin

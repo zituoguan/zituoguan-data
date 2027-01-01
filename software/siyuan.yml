@@ -10,14 +10,13 @@ platforms:
 tags:
   - 知识管理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/siyuan.webp
-stargazers_count: 47915
+stargazers_count: 47931
 updated_at: '2026-12-24'
 archived: false
 current_release:
   tag: v3.9.1
   published_at: '2026-12-24'
 commit_history:
-  2026-01: 390
   2026-02: 339
   2026-03: 438
   2026-04: 271
@@ -29,3 +28,4 @@ commit_history:
   2026-10: 1825
   2026-11: 1391
   2026-12: 815
+  2027-01: 0

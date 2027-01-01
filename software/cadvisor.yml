@@ -9,7 +9,7 @@ tags:
   - 监控和状态页面
 source_code_url: https://github.com/google/cadvisor
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/cadvisor.webp
-stargazers_count: 19630
+stargazers_count: 19629
 updated_at: '2026-12-24'
 archived: false
 current_release:
@@ -25,4 +25,5 @@ commit_history:
   2026-10: 2
   2026-11: 5
   2026-12: 6
+  2027-01: 0
 source: awesome-sysadmin

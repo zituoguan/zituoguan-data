@@ -11,14 +11,13 @@ tags:
 source_code_url: https://github.com/mumble-voip/mumble
 related_software_url: https://wiki.mumble.info/wiki/3rd_Party_Applications
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/mumble.webp
-stargazers_count: 8504
+stargazers_count: 8505
 updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v1.5.939
   published_at: '2026-10-11'
 commit_history:
-  2026-01: 39
   2026-02: 32
   2026-03: 36
   2026-04: 31
@@ -30,3 +29,4 @@ commit_history:
   2026-10: 119
   2026-11: 56
   2026-12: 41
+  2027-01: 0

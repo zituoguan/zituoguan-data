@@ -9,16 +9,17 @@ platforms:
   - K8S
 tags:
   - 软件开发 - 项目管理
-stargazers_count: 2252
-updated_at: '2026-12-30'
+stargazers_count: 2259
+updated_at: '2026-12-31'
 archived: false
 current_release:
-  tag: v0.24.0
-  published_at: '2026-12-23'
+  tag: v0.25.0
+  published_at: '2026-12-31'
 commit_history:
   2026-07: 264
   2026-08: 314
   2026-09: 237
   2026-10: 313
   2026-11: 604
-  2026-12: 1094
+  2026-12: 1121
+  2027-01: 0

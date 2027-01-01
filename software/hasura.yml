@@ -11,14 +11,13 @@ tags:
   - 软件开发 - API 管理
 source_code_url: https://github.com/hasura/graphql-engine
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/hasura.webp
-stargazers_count: 32131
+stargazers_count: 32130
 updated_at: '2026-12-23'
 archived: false
 current_release:
   tag: v2.50.12
   published_at: '2026-12-29'
 commit_history:
-  2026-01: 27
   2026-02: 44
   2026-03: 36
   2026-04: 17
@@ -30,3 +29,4 @@ commit_history:
   2026-10: 76
   2026-11: 42
   2026-12: 79
+  2027-01: 0

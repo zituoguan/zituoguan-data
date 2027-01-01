@@ -9,7 +9,7 @@ platforms:
 tags:
   - 代码编辑器
 source_code_url: https://github.com/geany/geany
-stargazers_count: 3785
+stargazers_count: 3786
 updated_at: '2026-12-14'
 archived: false
 current_release:
@@ -25,4 +25,5 @@ commit_history:
   2026-10: 6
   2026-11: 22
   2026-12: 7
+  2027-01: 0
 source: awesome-sysadmin

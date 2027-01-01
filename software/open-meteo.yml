@@ -9,14 +9,13 @@ tags:
   - 软件开发 - API 管理
 source_code_url: https://github.com/open-meteo/open-meteo
 demo_url: https://open-meteo.com/en/docs
-stargazers_count: 6907
+stargazers_count: 6910
 updated_at: '2026-12-28'
 archived: false
 current_release:
   tag: 1.10.1
   published_at: '2026-12-22'
 commit_history:
-  2026-01: 21
   2026-02: 20
   2026-03: 34
   2026-04: 14
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 56
   2026-11: 57
   2026-12: 89
+  2027-01: 0

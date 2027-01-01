@@ -10,7 +10,7 @@ platforms:
 tags:
   - 笔记工具
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/notesnook.webp
-stargazers_count: 15136
+stargazers_count: 15137
 updated_at: '2026-12-29'
 archived: false
 current_release:
@@ -23,3 +23,4 @@ commit_history:
   2026-10: 118
   2026-11: 94
   2026-12: 52
+  2027-01: 0

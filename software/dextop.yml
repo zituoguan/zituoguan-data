@@ -9,7 +9,7 @@ platforms:
 tags:
   - 虚拟化
 icon_url: https://raw.githubusercontent.com/NarYuki/Dextop/main/assets/dextop-readme-icon.png
-stargazers_count: 1422
+stargazers_count: 1425
 updated_at: '2026-12-10'
 archived: false
 current_release:
@@ -19,3 +19,4 @@ commit_history:
   2026-10: 18
   2026-11: 134
   2026-12: 14
+  2027-01: 0

@@ -9,14 +9,13 @@ platforms:
 tags:
   - 食谱管理
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/cookcli.webp
-stargazers_count: 1483
+stargazers_count: 1486
 updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: v0.45.0
   published_at: '2026-12-30'
 commit_history:
-  2026-01: 85
   2026-02: 76
   2026-03: 72
   2026-04: 38
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 145
   2026-11: 44
   2026-12: 61
+  2027-01: 0

@@ -10,14 +10,13 @@ tags:
   - 办公套件
 source_code_url: https://github.com/ONLYOFFICE/DocumentServer
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/onlyoffice.webp
-stargazers_count: 7243
+stargazers_count: 7249
 updated_at: '2026-11-13'
 archived: false
 current_release:
   tag: v10.0.0
   published_at: '2026-10-12'
 commit_history:
-  2026-01: 0
   2026-02: 3
   2026-03: 4
   2026-04: 0
@@ -29,3 +28,4 @@ commit_history:
   2026-10: 7
   2026-11: 1
   2026-12: 0
+  2027-01: 0

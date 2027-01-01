@@ -9,14 +9,13 @@ tags:
   - 游戏 - 管理工具和控制面板
 source_code_url: https://github.com/pufferpanel/pufferpanel
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/pufferpanel.webp
-stargazers_count: 1779
+stargazers_count: 1780
 updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v3.0.9
   published_at: '2026-07-14'
 commit_history:
-  2026-01: 10
   2026-02: 12
   2026-03: 15
   2026-04: 7
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 8
   2026-11: 4
   2026-12: 6
+  2027-01: 0

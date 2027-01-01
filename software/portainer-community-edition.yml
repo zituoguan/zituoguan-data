@@ -8,7 +8,7 @@ platforms:
 tags:
   - 容器
 source_code_url: https://github.com/portainer/portainer
-stargazers_count: 39085
+stargazers_count: 39089
 updated_at: '2026-12-22'
 archived: false
 current_release:
@@ -22,4 +22,5 @@ commit_history:
   2026-10: 25
   2026-11: 42
   2026-12: 71
+  2027-01: 0
 source: awesome-sysadmin

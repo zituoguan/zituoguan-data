@@ -20,6 +20,7 @@ commit_history:
   2026-10: 0
   2026-11: 50
   2026-12: 84
+  2027-01: 0
 current_release:
   tag: v5.7.1
   published_at: '2026-12-04'

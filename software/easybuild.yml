@@ -9,7 +9,7 @@ tags:
   - 构建工具
 source_code_url: https://github.com/easybuilders/easybuild-easyconfigs
 stargazers_count: 450
-updated_at: '2026-12-30'
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: easybuild-easyconfigs-v5.4.2
@@ -22,6 +22,7 @@ commit_history:
   2026-08: 703
   2026-09: 588
   2026-10: 736
-  2026-11: 446
-  2026-12: 383
+  2026-11: 448
+  2026-12: 402
+  2027-01: 0
 source: awesome-sysadmin

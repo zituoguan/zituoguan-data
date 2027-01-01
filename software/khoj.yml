@@ -11,14 +11,13 @@ tags:
   - 生成式人工智能（GenAI）
 demo_url: https://app.khoj.dev/
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/khoj.webp
-stargazers_count: 38574
+stargazers_count: 38584
 updated_at: '2026-12-20'
 archived: false
 current_release:
   tag: 2.0.0
   published_at: '2026-12-20'
 commit_history:
-  2026-01: 6
   2026-02: 9
   2026-03: 25
   2026-04: 0
@@ -30,3 +29,4 @@ commit_history:
   2026-10: 0
   2026-11: 0
   2026-12: 87
+  2027-01: 0

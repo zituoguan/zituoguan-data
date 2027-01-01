@@ -8,10 +8,11 @@ platforms:
   - Docker
 tags:
   - 图表绘制
-stargazers_count: 3551
+stargazers_count: 3552
 updated_at: '2026-10-12'
 archived: false
 commit_history:
   2026-10: 1
   2026-11: 0
   2026-12: 0
+  2027-01: 0

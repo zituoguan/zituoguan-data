@@ -10,13 +10,12 @@ tags:
 source_code_url: https://github.com/Sylius/Sylius
 demo_url: https://sylius.com/try/
 stargazers_count: 8590
-updated_at: '2026-12-23'
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v2.3.6
   published_at: '2026-12-21'
 commit_history:
-  2026-01: 91
   2026-02: 182
   2026-03: 78
   2026-04: 61
@@ -27,4 +26,5 @@ commit_history:
   2026-09: 89
   2026-10: 95
   2026-11: 100
-  2026-12: 95
+  2026-12: 127
+  2027-01: 0

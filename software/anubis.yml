@@ -11,14 +11,13 @@ platforms:
 tags:
   - 监控和状态页面
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/anubis.webp
-stargazers_count: 25371
+stargazers_count: 25421
 updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v1.29.1
   published_at: '2026-12-20'
 commit_history:
-  2026-01: 18
   2026-02: 12
   2026-03: 30
   2026-04: 13
@@ -30,3 +29,4 @@ commit_history:
   2026-10: 32
   2026-11: 16
   2026-12: 9
+  2027-01: 0

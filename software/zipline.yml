@@ -10,14 +10,13 @@ tags:
   - 文件传输 - 单击和拖放上传
 source_code_url: https://github.com/diced/zipline
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/zipline.webp
-stargazers_count: 3570
+stargazers_count: 3572
 updated_at: '2026-12-25'
 archived: false
 current_release:
   tag: v4.8.5
   published_at: '2026-12-21'
 commit_history:
-  2026-01: 29
   2026-02: 34
   2026-03: 49
   2026-04: 48
@@ -29,3 +28,4 @@ commit_history:
   2026-10: 39
   2026-11: 18
   2026-12: 25
+  2027-01: 0

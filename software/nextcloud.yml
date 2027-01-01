@@ -13,14 +13,13 @@ source_code_url: https://github.com/nextcloud/server
 related_software_url: https://apps.nextcloud.com
 demo_url: https://try.nextcloud.com/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/nextcloud.webp
-stargazers_count: 38115
-updated_at: '2026-12-31'
+stargazers_count: 38123
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v35.0.4
   published_at: '2026-12-10'
 commit_history:
-  2026-01: 723
   2026-02: 576
   2026-03: 448
   2026-04: 610
@@ -31,4 +30,5 @@ commit_history:
   2026-09: 919
   2026-10: 834
   2026-11: 828
-  2026-12: 1320
+  2026-12: 1323
+  2027-01: 1

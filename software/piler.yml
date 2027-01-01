@@ -18,7 +18,6 @@ current_release:
   tag: piler-1.4.9
   published_at: '2026-06-17'
 commit_history:
-  2026-01: 23
   2026-02: 12
   2026-03: 3
   2026-04: 5
@@ -30,3 +29,4 @@ commit_history:
   2026-10: 7
   2026-11: 3
   2026-12: 13
+  2027-01: 0

@@ -9,14 +9,13 @@ tags:
   - 软件开发 - 项目管理
 source_code_url: https://github.com/gogs/gogs
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/gogs.webp
-stargazers_count: 48097
+stargazers_count: 48103
 updated_at: '2026-11-25'
 archived: false
 current_release:
   tag: v0.14.4
   published_at: '2026-11-12'
 commit_history:
-  2026-01: 54
   2026-02: 50
   2026-03: 6
   2026-04: 4
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 3
   2026-11: 224
   2026-12: 0
+  2027-01: 0

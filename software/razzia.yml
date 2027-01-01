@@ -9,7 +9,7 @@ platforms:
   - Docker
 tags:
   - 游戏
-stargazers_count: 1184
+stargazers_count: 1185
 updated_at: '2026-12-17'
 archived: false
 current_release:
@@ -26,3 +26,4 @@ commit_history:
   2026-10: 70
   2026-11: 37
   2026-12: 14
+  2027-01: 0

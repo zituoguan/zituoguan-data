@@ -9,12 +9,12 @@ platforms:
 tags:
   - 自动化
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/convoy.webp
-stargazers_count: 2898
-updated_at: '2026-12-23'
+stargazers_count: 2899
+updated_at: '2026-12-31'
 archived: false
 current_release:
-  tag: v26.11.1
-  published_at: '2026-12-23'
+  tag: v26.11.2
+  published_at: '2026-12-31'
 commit_history:
   2026-05: 20
   2026-06: 33
@@ -23,4 +23,5 @@ commit_history:
   2026-09: 24
   2026-10: 14
   2026-11: 14
-  2026-12: 15
+  2026-12: 16
+  2027-01: 0

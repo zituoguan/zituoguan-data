@@ -9,7 +9,7 @@ platforms:
 tags:
   - 媒体管理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/prowlarr.webp
-stargazers_count: 7852
+stargazers_count: 7858
 updated_at: '2026-12-31'
 archived: false
 current_release:
@@ -22,3 +22,4 @@ commit_history:
   2026-10: 32
   2026-11: 28
   2026-12: 30
+  2027-01: 0

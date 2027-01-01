@@ -13,14 +13,13 @@ tags:
 source_code_url: https://github.com/TandoorRecipes/recipes
 demo_url: https://app.tandoor.dev/accounts/login/?demo
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/tandoor-recipes.webp
-stargazers_count: 8807
+stargazers_count: 8810
 updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: 2.7.12
   published_at: '2026-12-23'
 commit_history:
-  2026-01: 138
   2026-02: 174
   2026-03: 213
   2026-04: 111
@@ -32,3 +31,4 @@ commit_history:
   2026-10: 76
   2026-11: 36
   2026-12: 64
+  2027-01: 0

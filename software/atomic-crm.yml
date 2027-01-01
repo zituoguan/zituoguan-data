@@ -9,7 +9,7 @@ platforms:
 tags:
   - 客户关系管理（CRM）
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/atomic-crm.webp
-stargazers_count: 1535
+stargazers_count: 1536
 updated_at: '2026-12-23'
 archived: false
 current_release:
@@ -19,3 +19,4 @@ commit_history:
   2026-10: 169
   2026-11: 140
   2026-12: 87
+  2027-01: 0

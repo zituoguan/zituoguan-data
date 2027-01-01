@@ -13,8 +13,8 @@ stargazers_count: 593
 updated_at: '2026-12-30'
 archived: false
 current_release:
-  tag: 7.9.0p0
-  published_at: '2026-09-13'
+  tag: 8.0.0p0
+  published_at: '2026-12-31'
 commit_history:
   2026-02: 0
   2026-03: 4
@@ -27,3 +27,4 @@ commit_history:
   2026-10: 0
   2026-11: 44
   2026-12: 73
+  2027-01: 0

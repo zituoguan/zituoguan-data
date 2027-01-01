@@ -11,14 +11,13 @@ tags:
 source_code_url: https://github.com/photoprism/photoprism
 demo_url: https://demo.photoprism.app/library/browse
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/photoprism.webp
-stargazers_count: 40602
-updated_at: '2026-12-30'
+stargazers_count: 40608
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: 261223-0b3d1d45a
   published_at: '2026-12-23'
 commit_history:
-  2026-01: 32
   2026-02: 150
   2026-03: 110
   2026-04: 103
@@ -29,4 +28,5 @@ commit_history:
   2026-09: 672
   2026-10: 836
   2026-11: 161
-  2026-12: 701
+  2026-12: 719
+  2027-01: 0

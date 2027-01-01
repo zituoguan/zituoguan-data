@@ -10,7 +10,7 @@ platforms:
 tags:
   - 生成式人工智能（GenAI）
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/jan.webp
-stargazers_count: 46972
+stargazers_count: 46999
 updated_at: '2026-11-18'
 archived: false
 current_release:
@@ -25,3 +25,4 @@ commit_history:
   2026-10: 334
   2026-11: 165
   2026-12: 0
+  2027-01: 0

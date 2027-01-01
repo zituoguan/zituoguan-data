@@ -9,7 +9,7 @@ platforms:
   - Node.js
 tags:
   - 笔记工具
-stargazers_count: 3287
+stargazers_count: 3290
 updated_at: '2026-12-28'
 archived: false
 current_release:
@@ -24,3 +24,4 @@ commit_history:
   2026-10: 4
   2026-11: 8
   2026-12: 142
+  2027-01: 0

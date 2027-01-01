@@ -13,14 +13,13 @@ tags:
 source_code_url: https://github.com/audiobookshelf/audiobookshelf
 related_software_url: https://github.com/audiobookshelf/audiobookshelf-app
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/audiobookshelf.webp
-stargazers_count: 15526
-updated_at: '2026-12-30'
+stargazers_count: 15536
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v3.0.1
   published_at: '2026-12-22'
 commit_history:
-  2026-01: 3
   2026-02: 37
   2026-03: 56
   2026-04: 50
@@ -32,3 +31,4 @@ commit_history:
   2026-10: 17
   2026-11: 91
   2026-12: 110
+  2027-01: 1

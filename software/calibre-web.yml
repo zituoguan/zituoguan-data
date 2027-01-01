@@ -9,14 +9,13 @@ tags:
   - 文档管理 - 电子书
 source_code_url: https://github.com/janeczku/calibre-web
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/calibre-web.webp
-stargazers_count: 18780
+stargazers_count: 18788
 updated_at: '2026-12-13'
 archived: false
 current_release:
   tag: 0.6.28
   published_at: '2026-12-13'
 commit_history:
-  2026-01: 43
   2026-02: 27
   2026-03: 9
   2026-04: 46
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 13
   2026-11: 47
   2026-12: 56
+  2027-01: 0

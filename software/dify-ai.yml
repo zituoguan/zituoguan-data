@@ -9,14 +9,13 @@ platforms:
   - Docker
 tags:
   - 软件开发 - 低代码
-stargazers_count: 164010
-updated_at: '2026-12-30'
+stargazers_count: 164052
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: 1.21.1
   published_at: '2026-12-25'
 commit_history:
-  2026-01: 355
   2026-02: 271
   2026-03: 661
   2026-04: 672
@@ -27,4 +26,5 @@ commit_history:
   2026-09: 782
   2026-10: 919
   2026-11: 1014
-  2026-12: 1212
+  2026-12: 1213
+  2027-01: 0

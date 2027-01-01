@@ -9,14 +9,13 @@ platforms:
 tags:
   - 文档管理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/omni-tools.webp
-stargazers_count: 11025
+stargazers_count: 11030
 updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v0.7.0
   published_at: '2026-10-20'
 commit_history:
-  2026-01: 4
   2026-02: 22
   2026-03: 82
   2026-04: 118
@@ -27,4 +26,5 @@ commit_history:
   2026-09: 47
   2026-10: 59
   2026-11: 4
-  2026-12: 32
+  2026-12: 62
+  2027-01: 0

@@ -9,7 +9,7 @@ platforms:
 tags:
   - 游戏
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/nakama.webp
-stargazers_count: 13986
+stargazers_count: 13994
 updated_at: '2026-12-19'
 archived: false
 current_release:
@@ -24,3 +24,4 @@ commit_history:
   2026-10: 7
   2026-11: 31
   2026-12: 12
+  2027-01: 0

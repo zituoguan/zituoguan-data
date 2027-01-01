@@ -10,7 +10,7 @@ platforms:
 tags:
   - 健康和健身
 demo_url: https://openelis-global.org/getting-started/demo/
-stargazers_count: 331
+stargazers_count: 336
 updated_at: '2026-12-31'
 archived: false
 current_release:
@@ -23,4 +23,5 @@ commit_history:
   2026-09: 177
   2026-10: 426
   2026-11: 374
-  2026-12: 451
+  2026-12: 463
+  2027-01: 0

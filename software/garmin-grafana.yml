@@ -9,7 +9,7 @@ platforms:
 tags:
   - 健康和健身
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/garmin-grafana.webp
-stargazers_count: 3595
+stargazers_count: 3596
 updated_at: '2026-12-07'
 archived: false
 current_release:
@@ -24,3 +24,4 @@ commit_history:
   2026-10: 3
   2026-11: 5
   2026-12: 5
+  2027-01: 0

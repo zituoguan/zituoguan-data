@@ -8,11 +8,10 @@ platforms:
 tags:
   - RSS 阅读器
 source_code_url: https://github.com/pietheinstrengholt/rssmonster
-stargazers_count: 584
+stargazers_count: 585
 updated_at: '2026-12-25'
 archived: false
 commit_history:
-  2026-01: 228
   2026-02: 101
   2026-03: 18
   2026-04: 9
@@ -24,6 +23,7 @@ commit_history:
   2026-10: 103
   2026-11: 1
   2026-12: 17
+  2027-01: 0
 current_release:
   tag: v2.3.0
   published_at: '2026-09-09'

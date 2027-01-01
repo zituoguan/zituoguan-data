@@ -9,14 +9,13 @@ platforms:
 tags:
   - 地图和全球定位系统（GPS）
 source_code_url: https://github.com/opentripplanner/OpenTripPlanner
-stargazers_count: 2816
+stargazers_count: 2817
 updated_at: '2026-12-23'
 archived: false
 current_release:
   tag: v2.10.0
   published_at: '2026-09-09'
 commit_history:
-  2026-01: 378
   2026-02: 353
   2026-03: 529
   2026-04: 438
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 280
   2026-11: 623
   2026-12: 368
+  2027-01: 0

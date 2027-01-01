@@ -9,8 +9,8 @@ platforms:
 tags:
   - 控制面板
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/openpanel.webp
-stargazers_count: 810
-updated_at: '2026-12-30'
+stargazers_count: 811
+updated_at: '2027-01-01'
 archived: false
 commit_history:
   2026-05: 180
@@ -18,7 +18,8 @@ commit_history:
   2026-07: 354
   2026-10: 522
   2026-11: 843
-  2026-12: 1210
+  2026-12: 1236
+  2027-01: 1
 current_release:
   tag: 2.1.3
   published_at: '2026-12-30'

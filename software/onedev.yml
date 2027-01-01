@@ -11,7 +11,7 @@ tags:
   - 软件开发 - 项目管理
 source_code_url: https://github.com/theonedev/onedev
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/onedev.webp
-stargazers_count: 15448
+stargazers_count: 15450
 updated_at: '2026-12-31'
 archived: false
 current_release:
@@ -24,4 +24,5 @@ commit_history:
   2026-09: 130
   2026-10: 177
   2026-11: 104
-  2026-12: 105
+  2026-12: 114
+  2027-01: 0

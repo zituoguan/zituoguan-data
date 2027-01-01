@@ -9,12 +9,12 @@ tags:
   - 控制面板
 source_code_url: https://github.com/webmin/webmin
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/webmin.webp
-stargazers_count: 6232
-updated_at: '2026-12-31'
+stargazers_count: 6236
+updated_at: '2027-01-01'
 archived: false
 current_release:
-  tag: '2.690'
-  published_at: '2026-12-26'
+  tag: '2.691'
+  published_at: '2026-12-31'
 commit_history:
   2026-04: 101
   2026-05: 267
@@ -22,5 +22,6 @@ commit_history:
   2026-07: 78
   2026-10: 260
   2026-11: 662
-  2026-12: 306
+  2026-12: 307
+  2027-01: 1
 source: awesome-sysadmin

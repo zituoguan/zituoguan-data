@@ -8,7 +8,7 @@ platforms:
 tags:
   - 持续集成和持续部署
 source_code_url: https://github.com/ovh/cds
-stargazers_count: 4852
+stargazers_count: 4851
 updated_at: '2026-12-28'
 archived: false
 current_release:
@@ -24,4 +24,5 @@ commit_history:
   2026-10: 18
   2026-11: 18
   2026-12: 29
+  2027-01: 0
 source: awesome-sysadmin

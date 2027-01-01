@@ -8,14 +8,13 @@ platforms:
 tags:
   - 软件开发 - 项目管理
 source_code_url: https://github.com/easysoft/zentaopms
-stargazers_count: 1745
+stargazers_count: 1746
 updated_at: '2026-12-15'
 archived: false
 current_release:
   tag: zentaopms_23.0_20261214
   published_at: '2026-12-16'
 commit_history:
-  2026-01: 567
   2026-02: 361
   2026-03: 1132
   2026-04: 1052
@@ -27,3 +26,4 @@ commit_history:
   2026-10: 1055
   2026-11: 1583
   2026-12: 557
+  2027-01: 0

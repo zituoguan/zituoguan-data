@@ -9,14 +9,13 @@ tags:
   - 财务与预算管理
 source_code_url: https://github.com/we-promise/sure
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/sure.webp
-stargazers_count: 19829
+stargazers_count: 19851
 updated_at: '2026-12-31'
 archived: false
 current_release:
-  tag: v2026.12.9
-  published_at: '2026-12-10'
+  tag: v2026.12.31
+  published_at: '2026-12-31'
 commit_history:
-  2026-01: 303
   2026-02: 143
   2026-03: 140
   2026-04: 132
@@ -27,4 +26,5 @@ commit_history:
   2026-09: 257
   2026-10: 407
   2026-11: 871
-  2026-12: 639
+  2026-12: 665
+  2027-01: 0

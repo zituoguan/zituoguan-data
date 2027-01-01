@@ -9,7 +9,7 @@ tags:
   - DNS - 控制面板与域名管理
 source_code_url: https://github.com/poweradmin/poweradmin
 stargazers_count: 944
-updated_at: '2026-12-30'
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v4.4.3
@@ -21,5 +21,6 @@ commit_history:
   2026-07: 52
   2026-10: 619
   2026-11: 446
-  2026-12: 233
+  2026-12: 245
+  2027-01: 0
 source: awesome-sysadmin

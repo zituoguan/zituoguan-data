@@ -9,12 +9,13 @@ platforms:
 tags:
   - 流媒体 - 音频流媒体
 stargazers_count: 23
-updated_at: '2026-12-30'
+updated_at: '2026-12-31'
 archived: false
 current_release:
-  tag: v2.5.5
-  published_at: '2026-12-30'
+  tag: v2.5.6
+  published_at: '2026-12-31'
 commit_history:
   2026-10: 9
   2026-11: 19
-  2026-12: 9
+  2026-12: 10
+  2027-01: 0

@@ -12,14 +12,13 @@ tags:
 depends_3rdparty: true
 demo_url: https://ipcheck.ing
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/myip.webp
-stargazers_count: 12672
+stargazers_count: 12678
 updated_at: '2026-12-27'
 archived: false
 current_release:
   tag: v8.4.0
   published_at: '2026-12-16'
 commit_history:
-  2026-01: 15
   2026-02: 6
   2026-03: 7
   2026-04: 251
@@ -31,3 +30,4 @@ commit_history:
   2026-10: 214
   2026-11: 215
   2026-12: 81
+  2027-01: 0

@@ -9,7 +9,7 @@ tags:
   - 容器
 source_code_url: https://github.com/docker/compose
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/docker-compose.webp
-stargazers_count: 39671
+stargazers_count: 39725
 updated_at: '2026-12-18'
 archived: false
 current_release:
@@ -25,4 +25,5 @@ commit_history:
   2026-10: 238
   2026-11: 140
   2026-12: 74
+  2027-01: 0
 source: awesome-sysadmin

@@ -9,14 +9,13 @@ tags:
   - 自托管解决方案
 source_code_url: https://github.com/runtipi/runtipi
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/tipi.webp
-stargazers_count: 9794
+stargazers_count: 9796
 updated_at: '2026-12-24'
 archived: false
 current_release:
   tag: v4.13.0
   published_at: '2026-12-19'
 commit_history:
-  2026-01: 28
   2026-02: 0
   2026-03: 42
   2026-04: 25
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 39
   2026-11: 154
   2026-12: 57
+  2027-01: 0

@@ -11,14 +11,13 @@ tags:
   - 通信 - 定制通信系统
 source_code_url: https://github.com/chatwoot/chatwoot
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/chatwoot.webp
-stargazers_count: 42132
+stargazers_count: 42161
 updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: v4.21.0
   published_at: '2026-12-17'
 commit_history:
-  2026-01: 90
   2026-02: 98
   2026-03: 124
   2026-04: 117
@@ -30,3 +29,4 @@ commit_history:
   2026-10: 129
   2026-11: 238
   2026-12: 161
+  2027-01: 0

@@ -9,7 +9,7 @@ platforms:
 tags:
   - 时间服务器
 source_code_url: https://github.com/pendulum-project/statime
-stargazers_count: 338
+stargazers_count: 339
 updated_at: '2026-12-03'
 archived: false
 current_release:
@@ -23,4 +23,5 @@ commit_history:
   2026-10: 2
   2026-11: 8
   2026-12: 1
+  2027-01: 0
 source: awesome-sysadmin

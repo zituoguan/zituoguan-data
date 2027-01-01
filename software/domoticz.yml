@@ -14,13 +14,12 @@ source_code_url: https://github.com/domoticz/domoticz
 related_software_url: https://github.com/domoticz/domoticz-android
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/domoticz.webp
 stargazers_count: 3867
-updated_at: '2026-12-30'
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: '2026.4'
   published_at: '2026-10-01'
 commit_history:
-  2026-01: 54
   2026-02: 229
   2026-03: 305
   2026-04: 282
@@ -31,4 +30,5 @@ commit_history:
   2026-09: 55
   2026-10: 191
   2026-11: 124
-  2026-12: 163
+  2026-12: 164
+  2027-01: 0

@@ -8,12 +8,12 @@ platforms:
 tags:
   - 分布式文件系统
 source_code_url: https://github.com/perkeep/perkeep
-stargazers_count: 7297
-updated_at: '2026-12-28'
+stargazers_count: 7298
+updated_at: '2026-12-31'
 archived: false
 current_release:
-  tag: v0.12
-  published_at: '2025-11-11'
+  tag: v0.13
+  published_at: '2026-12-31'
 commit_history:
   2026-04: 0
   2026-05: 0
@@ -21,5 +21,6 @@ commit_history:
   2026-07: 0
   2026-10: 313
   2026-11: 112
-  2026-12: 1
+  2026-12: 20
+  2027-01: 0
 source: awesome-sysadmin

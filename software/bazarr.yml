@@ -9,7 +9,7 @@ platforms:
 tags:
   - 媒体管理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/bazarr.webp
-stargazers_count: 4543
+stargazers_count: 4544
 updated_at: '2026-12-13'
 archived: false
 current_release:
@@ -24,3 +24,4 @@ commit_history:
   2026-10: 73
   2026-11: 77
   2026-12: 40
+  2027-01: 0

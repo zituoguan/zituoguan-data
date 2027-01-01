@@ -11,14 +11,13 @@ platforms:
 tags:
   - 物联网（IoT）
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/evcc.webp
-stargazers_count: 7801
-updated_at: '2026-12-30'
+stargazers_count: 7803
+updated_at: '2026-12-31'
 archived: false
 current_release:
-  tag: 0.321.1
-  published_at: '2026-12-18'
+  tag: 0.322.0
+  published_at: '2026-12-31'
 commit_history:
-  2026-01: 213
   2026-02: 162
   2026-03: 180
   2026-04: 184
@@ -29,4 +28,5 @@ commit_history:
   2026-09: 272
   2026-10: 381
   2026-11: 341
-  2026-12: 336
+  2026-12: 362
+  2027-01: 0

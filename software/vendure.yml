@@ -9,14 +9,13 @@ tags:
   - 电子商务
 source_code_url: https://github.com/vendurehq/vendure
 demo_url: https://demo.vendure.io
-stargazers_count: 8674
-updated_at: '2026-12-30'
+stargazers_count: 8676
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v3.9.0
   published_at: '2026-12-18'
 commit_history:
-  2026-01: 78
   2026-02: 94
   2026-03: 133
   2026-04: 73
@@ -27,4 +26,5 @@ commit_history:
   2026-09: 297
   2026-10: 370
   2026-11: 215
-  2026-12: 132
+  2026-12: 133
+  2027-01: 0

@@ -9,8 +9,8 @@ platforms:
 tags:
   - 流媒体 - 音频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/sub-wave.webp
-stargazers_count: 1786
-updated_at: '2026-12-30'
+stargazers_count: 1787
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v1.41.0
@@ -21,4 +21,5 @@ commit_history:
   2026-07: 312
   2026-10: 357
   2026-11: 214
-  2026-12: 347
+  2026-12: 352
+  2027-01: 0

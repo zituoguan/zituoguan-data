@@ -9,14 +9,13 @@ tags:
   - 流媒体 - 视频流媒体
 source_code_url: https://github.com/owncast/owncast
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/owncast.webp
-stargazers_count: 11796
+stargazers_count: 11798
 updated_at: '2026-12-23'
 archived: false
 current_release:
   tag: v0.3.0
   published_at: '2026-09-03'
 commit_history:
-  2026-01: 113
   2026-02: 121
   2026-03: 135
   2026-04: 103
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 42
   2026-11: 12
   2026-12: 13
+  2027-01: 0

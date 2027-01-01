@@ -10,14 +10,13 @@ tags:
 source_code_url: https://github.com/bagisto/bagisto
 demo_url: https://demo.bagisto.com/
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/bagisto.webp
-stargazers_count: 28723
-updated_at: '2026-12-30'
+stargazers_count: 28725
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v2.5.3
   published_at: '2026-12-21'
 commit_history:
-  2026-01: 206
   2026-02: 198
   2026-03: 159
   2026-04: 158
@@ -28,4 +27,5 @@ commit_history:
   2026-09: 195
   2026-10: 198
   2026-11: 178
-  2026-12: 440
+  2026-12: 523
+  2027-01: 0

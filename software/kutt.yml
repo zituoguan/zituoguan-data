@@ -11,14 +11,13 @@ tags:
   - URL 缩短服务
 demo_url: https://kutt.to
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/kutt.webp
-stargazers_count: 11268
+stargazers_count: 11271
 updated_at: '2026-12-28'
 archived: false
 current_release:
   tag: v3.2.10
   published_at: '2026-12-28'
 commit_history:
-  2026-01: 0
   2026-02: 1
   2026-03: 0
   2026-04: 0
@@ -30,3 +29,4 @@ commit_history:
   2026-10: 1
   2026-11: 0
   2026-12: 13
+  2027-01: 0

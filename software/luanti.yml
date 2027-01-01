@@ -13,13 +13,12 @@ tags:
   - 游戏
 source_code_url: https://github.com/luanti-org/luanti
 archived: false
-stargazers_count: 14035
+stargazers_count: 14042
 updated_at: '2026-12-30'
 current_release:
   tag: 5.18.1
   published_at: '2026-12-01'
 commit_history:
-  2026-01: 110
   2026-02: 56
   2026-03: 36
   2026-04: 48
@@ -31,3 +30,4 @@ commit_history:
   2026-10: 119
   2026-11: 53
   2026-12: 31
+  2027-01: 0

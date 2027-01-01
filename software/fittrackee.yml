@@ -10,14 +10,13 @@ platforms:
 tags:
   - 健康和健身
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/fittrackee.webp
-stargazers_count: 1185
+stargazers_count: 1184
 updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v1.4.1
   published_at: '2026-12-29'
 commit_history:
-  2026-01: 117
   2026-02: 76
   2026-03: 156
   2026-04: 100
@@ -29,3 +28,4 @@ commit_history:
   2026-10: 88
   2026-11: 52
   2026-12: 105
+  2027-01: 0

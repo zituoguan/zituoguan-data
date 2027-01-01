@@ -15,7 +15,6 @@ current_release:
   tag: hyrax-chart-4.6.0
   published_at: '2026-12-18'
 commit_history:
-  2026-01: 13
   2026-02: 37
   2026-03: 55
   2026-04: 21
@@ -27,3 +26,4 @@ commit_history:
   2026-10: 76
   2026-11: 75
   2026-12: 76
+  2027-01: 0

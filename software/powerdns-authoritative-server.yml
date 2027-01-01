@@ -9,7 +9,7 @@ tags:
   - DNS - 服务器
 source_code_url: https://github.com/PowerDNS/pdns
 stargazers_count: 4563
-updated_at: '2026-12-30'
+updated_at: '2026-12-31'
 archived: false
 commit_history:
   2026-04: 262
@@ -18,5 +18,6 @@ commit_history:
   2026-07: 184
   2026-10: 221
   2026-11: 361
-  2026-12: 240
+  2026-12: 247
+  2027-01: 0
 source: awesome-sysadmin

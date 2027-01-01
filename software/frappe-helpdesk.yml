@@ -9,14 +9,13 @@ platforms:
 tags:
   - 工单
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/frappe-helpdesk.webp
-stargazers_count: 3571
+stargazers_count: 3572
 updated_at: '2026-12-27'
 archived: false
 current_release:
   tag: v16.4.0
   published_at: '2026-12-23'
 commit_history:
-  2026-01: 204
   2026-02: 282
   2026-03: 192
   2026-04: 349
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 243
   2026-11: 351
   2026-12: 566
+  2027-01: 0

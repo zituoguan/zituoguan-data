@@ -10,14 +10,13 @@ tags:
   - 文档管理
 demo_url: https://demo.docuseal.tech/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/docuseal.webp
-stargazers_count: 19438
+stargazers_count: 19444
 updated_at: '2026-12-28'
 archived: false
 current_release:
   tag: 3.4.5
   published_at: '2026-12-28'
 commit_history:
-  2026-01: 96
   2026-02: 79
   2026-03: 65
   2026-04: 76
@@ -29,3 +28,4 @@ commit_history:
   2026-10: 89
   2026-11: 84
   2026-12: 59
+  2027-01: 0

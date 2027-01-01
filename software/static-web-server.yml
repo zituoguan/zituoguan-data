@@ -10,14 +10,13 @@ platforms:
   - Docker
 tags:
   - Web 服务器
-stargazers_count: 2476
+stargazers_count: 2477
 updated_at: '2026-12-28'
 archived: false
 current_release:
   tag: v2.44.4
   published_at: '2026-12-15'
 commit_history:
-  2026-01: 5
   2026-02: 14
   2026-03: 5
   2026-04: 3
@@ -29,3 +28,4 @@ commit_history:
   2026-10: 21
   2026-11: 45
   2026-12: 32
+  2027-01: 0

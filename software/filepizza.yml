@@ -9,8 +9,8 @@ platforms:
 tags:
   - 文件传输 - 点对点文件共享
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/filepizza.webp
-stargazers_count: 10331
-updated_at: '2026-12-30'
+stargazers_count: 10333
+updated_at: '2026-12-31'
 archived: false
 commit_history:
   2026-05: 0
@@ -20,4 +20,8 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 83
-  2026-12: 5
+  2026-12: 9
+  2027-01: 0
+current_release:
+  tag: v2.0.2
+  published_at: '2026-12-31'

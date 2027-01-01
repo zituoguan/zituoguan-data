@@ -11,13 +11,12 @@ tags:
 source_code_url: https://github.com/asterisk/asterisk
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/asterisk.webp
 stargazers_count: 3798
-updated_at: '2026-12-18'
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: certified-22.8-cert6
   published_at: '2026-11-20'
 commit_history:
-  2026-01: 21
   2026-02: 21
   2026-03: 23
   2026-04: 25
@@ -28,4 +27,5 @@ commit_history:
   2026-09: 27
   2026-10: 28
   2026-11: 21
-  2026-12: 24
+  2026-12: 37
+  2027-01: 0

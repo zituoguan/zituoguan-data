@@ -9,16 +9,17 @@ platforms:
 tags:
   - 监控和状态页面
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/pulse.webp
-stargazers_count: 7429
-updated_at: '2026-12-31'
+stargazers_count: 7434
+updated_at: '2027-01-01'
 archived: false
 current_release:
-  tag: v6.11.1
-  published_at: '2026-12-26'
+  tag: v6.12.0
+  published_at: '2026-12-31'
 commit_history:
   2026-05: 1255
   2026-06: 923
   2026-07: 792
   2026-10: 5286
   2026-11: 4553
-  2026-12: 6142
+  2026-12: 6260
+  2027-01: 17
