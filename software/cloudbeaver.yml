@@ -10,7 +10,7 @@ tags:
 source_code_url: https://github.com/dbeaver/cloudbeaver
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/cloudbeaver.webp
 stargazers_count: 5282
-updated_at: '2026-12-30'
+updated_at: '2027-01-01'
 archived: false
 commit_history:
   2026-02: 55
@@ -24,4 +24,4 @@ commit_history:
   2026-10: 84
   2026-11: 108
   2026-12: 91
-  2027-01: 0
+  2027-01: 2

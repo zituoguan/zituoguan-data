@@ -11,7 +11,7 @@ tags:
 source_code_url: https://github.com/umputun/remark42
 demo_url: https://remark42.com/demo/
 stargazers_count: 5671
-updated_at: '2026-12-31'
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v1.20.0
@@ -28,4 +28,4 @@ commit_history:
   2026-10: 28
   2026-11: 253
   2026-12: 201
-  2027-01: 0
+  2027-01: 3

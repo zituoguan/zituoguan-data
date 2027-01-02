@@ -10,8 +10,8 @@ tags:
   - 软件开发 - 项目管理
 source_code_url: https://github.com/leantime/leantime
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/leantime.webp
-stargazers_count: 12291
-updated_at: '2027-01-01'
+stargazers_count: 12296
+updated_at: '2027-01-02'
 archived: false
 current_release:
   tag: v3.19.1
@@ -28,4 +28,4 @@ commit_history:
   2026-10: 172
   2026-11: 77
   2026-12: 459
-  2027-01: 25
+  2027-01: 82

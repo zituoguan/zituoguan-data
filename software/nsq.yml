@@ -8,8 +8,8 @@ platforms:
 tags:
   - 消息队列
 source_code_url: https://github.com/nsqio/nsq
-stargazers_count: 25776
-updated_at: '2026-12-31'
+stargazers_count: 25773
+updated_at: '2027-01-02'
 archived: false
 current_release:
   tag: v1.3.0
@@ -22,5 +22,5 @@ commit_history:
   2026-10: 0
   2026-11: 1
   2026-12: 32
-  2027-01: 0
+  2027-01: 12
 source: awesome-sysadmin

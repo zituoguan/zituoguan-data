@@ -10,8 +10,8 @@ tags:
 source_code_url: https://github.com/makeplane/plane
 demo_url: https://app.plane.so
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/plane.webp
-stargazers_count: 64893
-updated_at: '2026-12-31'
+stargazers_count: 64922
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v1.5.3
@@ -28,4 +28,4 @@ commit_history:
   2026-10: 91
   2026-11: 79
   2026-12: 247
-  2027-01: 0
+  2027-01: 3

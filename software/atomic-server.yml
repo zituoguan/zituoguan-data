@@ -10,8 +10,8 @@ tags:
   - 知识管理
 source_code_url: https://github.com/ontola/atomic-server
 demo_url: https://atomicdata.dev/
-stargazers_count: 1660
-updated_at: '2026-12-31'
+stargazers_count: 1661
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v0.42.6
@@ -28,4 +28,4 @@ commit_history:
   2026-10: 144
   2026-11: 107
   2026-12: 257
-  2027-01: 0
+  2027-01: 3

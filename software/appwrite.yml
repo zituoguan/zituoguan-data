@@ -9,8 +9,8 @@ tags:
   - 软件开发 - 低代码
 source_code_url: https://github.com/appwrite/appwrite
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/appwrite.webp
-stargazers_count: 59625
-updated_at: '2027-01-01'
+stargazers_count: 59665
+updated_at: '2027-01-02'
 archived: false
 current_release:
   tag: 2.8.2
@@ -27,4 +27,4 @@ commit_history:
   2026-10: 4897
   2026-11: 5887
   2026-12: 8582
-  2027-01: 3
+  2027-01: 129

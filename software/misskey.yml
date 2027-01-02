@@ -10,8 +10,8 @@ tags:
   - 通信 - 社交网络和论坛
 source_code_url: https://github.com/misskey-dev/misskey
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/misskey.webp
-stargazers_count: 11455
-updated_at: '2027-01-01'
+stargazers_count: 11456
+updated_at: '2027-01-02'
 archived: false
 current_release:
   tag: 2026.12.1
@@ -28,4 +28,4 @@ commit_history:
   2026-10: 68
   2026-11: 99
   2026-12: 197
-  2027-01: 1
+  2027-01: 3

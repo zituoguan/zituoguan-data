@@ -10,16 +10,16 @@ tags:
   - 文件传输 - 点对点文件共享
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/notifuse.webp
 stargazers_count: 2351
-updated_at: '2026-12-27'
+updated_at: '2027-01-01'
 archived: false
 current_release:
-  tag: v46.0
-  published_at: '2026-12-27'
+  tag: v46.1
+  published_at: '2027-01-01'
 commit_history:
   2026-05: 13
   2026-06: 23
   2026-07: 9
   2026-10: 325
   2026-11: 823
-  2026-12: 178
-  2027-01: 0
+  2026-12: 179
+  2027-01: 1

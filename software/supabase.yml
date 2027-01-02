@@ -10,8 +10,8 @@ platforms:
 tags:
   - 数据库管理
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/supabase.webp
-stargazers_count: 116731
-updated_at: '2026-12-31'
+stargazers_count: 116780
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v1.26.08
@@ -23,4 +23,4 @@ commit_history:
   2026-10: 704
   2026-11: 795
   2026-12: 701
-  2027-01: 0
+  2027-01: 2

@@ -8,7 +8,7 @@ platforms:
 tags:
   - 家谱研究
 source_code_url: https://github.com/geneweb/geneweb
-stargazers_count: 418
+stargazers_count: 420
 updated_at: '2027-01-01'
 archived: false
 current_release:
@@ -26,4 +26,4 @@ commit_history:
   2026-10: 268
   2026-11: 405
   2026-12: 522
-  2027-01: 28
+  2027-01: 31

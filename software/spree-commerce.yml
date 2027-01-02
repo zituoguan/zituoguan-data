@@ -9,8 +9,8 @@ tags:
   - 电子商务
 source_code_url: https://github.com/spree/spree
 demo_url: https://demo.spreecommerce.org/
-stargazers_count: 15918
-updated_at: '2026-12-31'
+stargazers_count: 15921
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v6.1.1
@@ -27,4 +27,4 @@ commit_history:
   2026-10: 532
   2026-11: 544
   2026-12: 899
-  2027-01: 0
+  2027-01: 8

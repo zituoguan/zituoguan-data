@@ -9,8 +9,8 @@ platforms:
   - Docker
 tags:
   - AI 上下文工程
-stargazers_count: 44344
-updated_at: '2026-12-31'
+stargazers_count: 44370
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v0.6.0
@@ -22,4 +22,4 @@ commit_history:
   2026-10: 423
   2026-11: 600
   2026-12: 423
-  2027-01: 0
+  2027-01: 14

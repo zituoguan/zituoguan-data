@@ -9,8 +9,8 @@ tags:
   - 文件传输 - 对象存储和文件服务器
 source_code_url: https://github.com/seaweedfs/seaweedfs
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/seaweedfs.webp
-stargazers_count: 36873
-updated_at: '2027-01-01'
+stargazers_count: 36886
+updated_at: '2027-01-02'
 archived: false
 current_release:
   tag: '4.60'
@@ -27,4 +27,4 @@ commit_history:
   2026-10: 620
   2026-11: 4260
   2026-12: 2398
-  2027-01: 15
+  2027-01: 569

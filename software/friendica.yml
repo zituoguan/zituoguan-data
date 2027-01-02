@@ -10,7 +10,7 @@ tags:
 source_code_url: https://github.com/friendica/friendica
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/friendica.webp
 stargazers_count: 1706
-updated_at: '2026-12-30'
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: 2026.05-1
@@ -26,5 +26,5 @@ commit_history:
   2026-09: 224
   2026-10: 166
   2026-11: 127
-  2026-12: 151
-  2027-01: 0
+  2026-12: 177
+  2027-01: 12

@@ -9,8 +9,8 @@ tags:
   - PaaS
 source_code_url: https://github.com/coollabsio/coolify
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/coolify.webp
-stargazers_count: 68881
-updated_at: '2026-12-31'
+stargazers_count: 68907
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v4.7.13
@@ -25,5 +25,5 @@ commit_history:
   2026-10: 978
   2026-11: 620
   2026-12: 272
-  2027-01: 0
+  2027-01: 26
 source: awesome-sysadmin

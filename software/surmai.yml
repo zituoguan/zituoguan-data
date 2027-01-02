@@ -11,7 +11,7 @@ demo_url: https://demo.surmai.app
 platforms:
   - Docker
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/surmai.webp
-stargazers_count: 334
+stargazers_count: 339
 updated_at: '2026-12-31'
 archived: false
 current_release:

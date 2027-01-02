@@ -11,7 +11,7 @@ tags:
 source_code_url: https://github.com/octobox/octobox
 depends_3rdparty: true
 stargazers_count: 4503
-updated_at: '2026-12-31'
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: january-2027
@@ -28,4 +28,4 @@ commit_history:
   2026-10: 119
   2026-11: 127
   2026-12: 212
-  2027-01: 0
+  2027-01: 4

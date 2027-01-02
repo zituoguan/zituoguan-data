@@ -12,8 +12,8 @@ tags:
 source_code_url: https://github.com/Requarks/wiki
 demo_url: https://docs.requarks.io
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/wikijs.webp
-stargazers_count: 29576
-updated_at: '2026-12-31'
+stargazers_count: 29584
+updated_at: '2027-01-02'
 archived: false
 current_release:
   tag: 3.15.0
@@ -30,4 +30,4 @@ commit_history:
   2026-10: 110
   2026-11: 169
   2026-12: 174
-  2027-01: 0
+  2027-01: 11

@@ -12,11 +12,11 @@ source_code_url: https://github.com/Admidio/admidio
 demo_url: https://www.admidio.org/demo/
 icon_url: https://raw.githubusercontent.com/Admidio/admidio/master/system/logo/admidio_logo_512.png
 stargazers_count: 495
-updated_at: '2026-12-31'
+updated_at: '2027-01-01'
 archived: false
 current_release:
-  tag: v5.0.20
-  published_at: '2026-12-12'
+  tag: v5.0.21
+  published_at: '2027-01-01'
 commit_history:
   2026-02: 82
   2026-03: 80
@@ -28,5 +28,5 @@ commit_history:
   2026-09: 299
   2026-10: 686
   2026-11: 290
-  2026-12: 154
-  2027-01: 0
+  2026-12: 180
+  2027-01: 3

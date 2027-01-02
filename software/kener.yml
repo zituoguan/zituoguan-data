@@ -11,7 +11,7 @@ tags:
 source_code_url: https://github.com/rajnandan1/kener
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/kener.webp
 stargazers_count: 5311
-updated_at: '2026-12-31'
+updated_at: '2027-01-02'
 archived: false
 current_release:
   tag: v4.4.1
@@ -26,5 +26,5 @@ commit_history:
   2026-10: 93
   2026-11: 22
   2026-12: 98
-  2027-01: 0
+  2027-01: 2
 source: awesome-sysadmin

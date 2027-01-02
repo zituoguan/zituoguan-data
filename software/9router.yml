@@ -9,8 +9,8 @@ platforms:
 tags:
   - 生成式人工智能（GenAI）
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/9router.webp
-stargazers_count: 33829
-updated_at: '2026-12-31'
+stargazers_count: 33862
+updated_at: '2027-01-02'
 archived: false
 current_release:
   tag: v0.5.35
@@ -24,4 +24,4 @@ commit_history:
   2026-10: 155
   2026-11: 102
   2026-12: 198
-  2027-01: 0
+  2027-01: 2

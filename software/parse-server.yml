@@ -10,7 +10,7 @@ platforms:
 tags:
   - PaaS
 stargazers_count: 21396
-updated_at: '2026-12-31'
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: 9.12.0
@@ -22,4 +22,4 @@ commit_history:
   2026-10: 94
   2026-11: 40
   2026-12: 113
-  2027-01: 0
+  2027-01: 4

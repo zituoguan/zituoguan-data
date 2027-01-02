@@ -9,11 +9,11 @@ tags:
   - 预约与日程管理
 source_code_url: https://github.com/seatsurfing/seatsurfing
 stargazers_count: 324
-updated_at: '2026-12-30'
+updated_at: '2027-01-01'
 archived: false
 current_release:
-  tag: v1.152.0
-  published_at: '2026-12-30'
+  tag: v1.152.1
+  published_at: '2027-01-01'
 commit_history:
   2026-02: 75
   2026-03: 157
@@ -26,4 +26,4 @@ commit_history:
   2026-10: 118
   2026-11: 101
   2026-12: 151
-  2027-01: 0
+  2027-01: 4

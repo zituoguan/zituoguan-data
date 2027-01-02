@@ -9,12 +9,12 @@ tags:
   - 任务管理和待办清单
 source_code_url: https://github.com/wekan/wekan
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/wekan.webp
-stargazers_count: 21205
-updated_at: '2026-12-31'
+stargazers_count: 21204
+updated_at: '2027-01-02'
 archived: false
 current_release:
-  tag: v14.27
-  published_at: '2026-12-31'
+  tag: v14.32
+  published_at: '2027-01-02'
 commit_history:
   2026-02: 128
   2026-03: 313
@@ -27,4 +27,4 @@ commit_history:
   2026-10: 7288
   2026-11: 1817
   2026-12: 6343
-  2027-01: 0
+  2027-01: 61

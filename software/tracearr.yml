@@ -9,8 +9,8 @@ platforms:
 tags:
   - 流媒体 - 视频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/tracearr.webp
-stargazers_count: 2823
-updated_at: '2027-01-01'
+stargazers_count: 2826
+updated_at: '2027-01-02'
 archived: false
 current_release:
   tag: v3.5.0
@@ -22,4 +22,4 @@ commit_history:
   2026-10: 259
   2026-11: 157
   2026-12: 226
-  2027-01: 4
+  2027-01: 22

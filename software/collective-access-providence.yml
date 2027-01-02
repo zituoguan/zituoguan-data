@@ -9,7 +9,7 @@ tags:
   - 档案和数字保存
 source_code_url: https://github.com/collectiveaccess/providence
 stargazers_count: 392
-updated_at: '2026-12-27'
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: 2.0.14
@@ -25,5 +25,5 @@ commit_history:
   2026-09: 102
   2026-10: 65
   2026-11: 145
-  2026-12: 89
-  2027-01: 0
+  2026-12: 90
+  2027-01: 1

@@ -11,7 +11,7 @@ tags:
 source_code_url: https://github.com/ergochat/ergo
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/ergo.webp
 stargazers_count: 3396
-updated_at: '2026-12-31'
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v2.19.3
@@ -28,4 +28,4 @@ commit_history:
   2026-10: 9
   2026-11: 7
   2026-12: 72
-  2027-01: 0
+  2027-01: 2

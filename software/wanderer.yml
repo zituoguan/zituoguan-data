@@ -12,12 +12,12 @@ tags:
   - 通信 - 社交网络和论坛
 demo_url: https://demo.wanderer.to
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/wanderer.webp
-stargazers_count: 4123
-updated_at: '2026-12-31'
+stargazers_count: 4126
+updated_at: '2027-01-01'
 archived: false
 current_release:
-  tag: v0.21.2
-  published_at: '2026-10-24'
+  tag: v0.22.0
+  published_at: '2027-01-01'
 commit_history:
   2026-02: 67
   2026-03: 29
@@ -29,5 +29,5 @@ commit_history:
   2026-09: 265
   2026-10: 285
   2026-11: 157
-  2026-12: 108
-  2027-01: 0
+  2026-12: 119
+  2027-01: 25

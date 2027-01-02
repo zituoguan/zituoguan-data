@@ -9,7 +9,7 @@ tags:
   - 通信 - 社交网络和论坛
 source_code_url: https://github.com/opensource-socialnetwork/opensource-socialnetwork
 stargazers_count: 1262
-updated_at: '2026-12-30'
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: '10.3'
@@ -26,4 +26,4 @@ commit_history:
   2026-10: 13
   2026-11: 48
   2026-12: 44
-  2027-01: 0
+  2027-01: 12

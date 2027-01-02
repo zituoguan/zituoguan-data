@@ -10,12 +10,12 @@ platforms:
 tags:
   - 代码粘贴工具
 demo_url: https://snipo.melashri.dev/
-stargazers_count: 79
-updated_at: '2026-12-31'
+stargazers_count: 80
+updated_at: '2027-01-01'
 archived: false
 current_release:
-  tag: v2.2.10
-  published_at: '2026-12-31'
+  tag: v2.2.11
+  published_at: '2027-01-01'
 commit_history:
   2026-05: 25
   2026-06: 19
@@ -25,4 +25,4 @@ commit_history:
   2026-10: 23
   2026-11: 98
   2026-12: 167
-  2027-01: 0
+  2027-01: 28

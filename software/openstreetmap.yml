@@ -10,8 +10,8 @@ tags:
 source_code_url: https://github.com/openstreetmap/openstreetmap-website
 related_software_url: https://wiki.openstreetmap.org/wiki/Software
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/openstreetmap.webp
-stargazers_count: 2938
-updated_at: '2026-12-31'
+stargazers_count: 2939
+updated_at: '2027-01-01'
 archived: false
 commit_history:
   2026-02: 124
@@ -24,5 +24,5 @@ commit_history:
   2026-09: 136
   2026-10: 169
   2026-11: 182
-  2026-12: 210
-  2027-01: 0
+  2026-12: 218
+  2027-01: 10

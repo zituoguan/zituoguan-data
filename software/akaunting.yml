@@ -9,8 +9,8 @@ tags:
   - 财务与预算管理
 source_code_url: https://github.com/akaunting/akaunting
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/akaunting.webp
-stargazers_count: 10421
-updated_at: '2026-12-31'
+stargazers_count: 10425
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: 3.3.3
@@ -27,4 +27,4 @@ commit_history:
   2026-10: 39
   2026-11: 125
   2026-12: 112
-  2027-01: 0
+  2027-01: 8

@@ -9,12 +9,12 @@ platforms:
 tags:
   - 流媒体 - 音频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/yuvomi.webp
-stargazers_count: 2791
-updated_at: '2026-12-29'
+stargazers_count: 2803
+updated_at: '2027-01-02'
 archived: false
 current_release:
-  tag: v2.104.0
-  published_at: '2026-12-29'
+  tag: v2.105.0
+  published_at: '2027-01-02'
 commit_history:
   2026-05: 361
   2026-06: 605
@@ -22,4 +22,4 @@ commit_history:
   2026-10: 478
   2026-11: 356
   2026-12: 712
-  2027-01: 0
+  2027-01: 8

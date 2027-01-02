@@ -11,8 +11,8 @@ tags:
   - 流媒体 - 多媒体流媒体
 source_code_url: https://github.com/gerbera/gerbera
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/gerbera.webp
-stargazers_count: 1420
-updated_at: '2027-01-01'
+stargazers_count: 1421
+updated_at: '2027-01-02'
 archived: false
 current_release:
   tag: v3.4.0
@@ -29,4 +29,4 @@ commit_history:
   2026-10: 140
   2026-11: 63
   2026-12: 80
-  2027-01: 1
+  2027-01: 4

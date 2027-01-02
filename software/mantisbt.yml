@@ -11,7 +11,7 @@ source_code_url: https://github.com/mantisbt/mantisbt
 demo_url: https://www.mantisbt.org/bugs/my_view_page.php
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/mantisbt.webp
 stargazers_count: 1814
-updated_at: '2026-12-30'
+updated_at: '2027-01-01'
 archived: false
 commit_history:
   2026-02: 32
@@ -25,4 +25,4 @@ commit_history:
   2026-10: 29
   2026-11: 40
   2026-12: 85
-  2027-01: 0
+  2027-01: 2

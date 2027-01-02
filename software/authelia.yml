@@ -9,8 +9,8 @@ tags:
   - 身份管理 - 单点登录（SSO）
 source_code_url: https://github.com/authelia/authelia
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/authelia.webp
-stargazers_count: 30075
-updated_at: '2026-12-31'
+stargazers_count: 30081
+updated_at: '2027-01-02'
 archived: false
 current_release:
   tag: v4.39.28
@@ -23,5 +23,5 @@ commit_history:
   2026-10: 310
   2026-11: 330
   2026-12: 284
-  2027-01: 0
+  2027-01: 4
 source: awesome-sysadmin

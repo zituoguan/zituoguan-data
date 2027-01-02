@@ -9,7 +9,7 @@ tags:
   - 路由器
 source_code_url: https://github.com/openwrt/openwrt
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/openwrt.webp
-stargazers_count: 29995
+stargazers_count: 30017
 updated_at: '2027-01-01'
 archived: false
 current_release:
@@ -23,5 +23,5 @@ commit_history:
   2026-10: 1223
   2026-11: 696
   2026-12: 1307
-  2027-01: 15
+  2027-01: 24
 source: awesome-sysadmin

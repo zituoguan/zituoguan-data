@@ -11,7 +11,7 @@ tags:
   - 游戏 - 管理工具和控制面板
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/pelican-panel.webp
 stargazers_count: 2534
-updated_at: '2026-12-31'
+updated_at: '2027-01-02'
 archived: false
 current_release:
   tag: v1.0.1
@@ -28,4 +28,4 @@ commit_history:
   2026-10: 48
   2026-11: 79
   2026-12: 104
-  2027-01: 0
+  2027-01: 9

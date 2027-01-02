@@ -10,8 +10,8 @@ tags:
   - 分析
   - 健康和健身
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/sparkyfitness.webp
-stargazers_count: 7699
-updated_at: '2027-01-01'
+stargazers_count: 7709
+updated_at: '2027-01-02'
 archived: false
 current_release:
   tag: v1.14.1
@@ -22,4 +22,4 @@ commit_history:
   2026-10: 2381
   2026-11: 649
   2026-12: 1838
-  2027-01: 5
+  2027-01: 28

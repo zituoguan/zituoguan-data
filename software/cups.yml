@@ -9,8 +9,8 @@ tags:
   - 配置管理
 source_code_url: https://github.com/OpenPrinting/cups
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/cups.webp
-stargazers_count: 1838
-updated_at: '2026-12-24'
+stargazers_count: 1841
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v2.4.21
@@ -27,4 +27,4 @@ commit_history:
   2026-10: 111
   2026-11: 78
   2026-12: 116
-  2027-01: 0
+  2027-01: 2

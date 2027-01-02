@@ -9,8 +9,8 @@ platforms:
 tags:
   - 通信 - 定制通信系统
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/fizzy.webp
-stargazers_count: 8354
-updated_at: '2026-12-31'
+stargazers_count: 8358
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: fizzy@1fa2f51
@@ -24,4 +24,4 @@ commit_history:
   2026-10: 644
   2026-11: 119
   2026-12: 92
-  2027-01: 0
+  2027-01: 11

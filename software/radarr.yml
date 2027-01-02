@@ -10,8 +10,8 @@ tags:
   - 媒体管理
 source_code_url: https://github.com/Radarr/Radarr
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/radarr.webp
-stargazers_count: 15114
-updated_at: '2026-12-31'
+stargazers_count: 15121
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v7.1.2.11103
@@ -28,4 +28,4 @@ commit_history:
   2026-10: 74
   2026-11: 54
   2026-12: 53
-  2027-01: 0
+  2027-01: 2

@@ -11,7 +11,7 @@ tags:
   - 自动化
 demo_url: https://demo.flowctl.net
 stargazers_count: 357
-updated_at: '2026-12-10'
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v0.16.1
@@ -27,4 +27,4 @@ commit_history:
   2026-10: 15
   2026-11: 4
   2026-12: 6
-  2027-01: 0
+  2027-01: 1

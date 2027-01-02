@@ -8,12 +8,12 @@ platforms:
   - Docker
 tags:
   - 办公套件
-stargazers_count: 3225
-updated_at: '2026-12-30'
+stargazers_count: 3226
+updated_at: '2027-01-01'
 archived: false
 current_release:
-  tag: lite-v0.47.1
-  published_at: '2026-12-30'
+  tag: lite-v0.48.1
+  published_at: '2027-01-01'
 commit_history:
   2026-05: 111
   2026-06: 17
@@ -22,5 +22,5 @@ commit_history:
   2026-09: 278
   2026-10: 237
   2026-11: 541
-  2026-12: 213
-  2027-01: 0
+  2026-12: 231
+  2027-01: 15

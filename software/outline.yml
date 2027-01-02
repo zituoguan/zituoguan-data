@@ -11,7 +11,7 @@ tags:
 source_code_url: https://github.com/outline/outline
 depends_3rdparty: true
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/outline.webp
-stargazers_count: 41740
+stargazers_count: 41745
 updated_at: '2027-01-01'
 archived: false
 current_release:
@@ -29,4 +29,4 @@ commit_history:
   2026-10: 392
   2026-11: 322
   2026-12: 357
-  2027-01: 2
+  2027-01: 4

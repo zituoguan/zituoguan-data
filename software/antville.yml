@@ -10,7 +10,7 @@ tags:
 source_code_url: https://github.com/antville/antville
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/antville.webp
 stargazers_count: 91
-updated_at: '2026-12-31'
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: 1.6.0
@@ -26,5 +26,5 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 13
-  2026-12: 90
-  2027-01: 0
+  2026-12: 162
+  2027-01: 40

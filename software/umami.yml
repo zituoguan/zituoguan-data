@@ -11,12 +11,12 @@ tags:
 source_code_url: https://github.com/umami-software/umami
 demo_url: https://cloud.umami.is/share/LGazGOecbDtaIwDr
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/umami.webp
-stargazers_count: 41169
-updated_at: '2026-12-03'
+stargazers_count: 41188
+updated_at: '2027-01-01'
 archived: false
 current_release:
-  tag: v3.5.1
-  published_at: '2026-12-02'
+  tag: v3.6.0
+  published_at: '2027-01-01'
 commit_history:
   2026-02: 146
   2026-03: 144
@@ -27,6 +27,6 @@ commit_history:
   2026-08: 87
   2026-09: 158
   2026-10: 183
-  2026-11: 110
-  2026-12: 15
-  2027-01: 0
+  2026-11: 178
+  2026-12: 322
+  2027-01: 7

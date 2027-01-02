@@ -11,15 +11,15 @@ tags:
 source_code_url: https://github.com/mcgeezy/relaytv
 related_software_url: https://github.com/mcgeezy/relaytv-android
 icon_url: https://relaytv.app/assets/img/logo.png
-stargazers_count: 108
-updated_at: '2027-01-01'
+stargazers_count: 109
+updated_at: '2027-01-02'
 archived: false
 current_release:
-  tag: v0.17.0
-  published_at: '2026-12-26'
+  tag: v0.17.2
+  published_at: '2027-01-02'
 commit_history:
   2026-09: 9
   2026-10: 52
   2026-11: 20
   2026-12: 44
-  2027-01: 4
+  2027-01: 10

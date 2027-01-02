@@ -9,7 +9,7 @@ tags:
   - RSS 阅读器
 source_code_url: https://github.com/lemon24/reader
 stargazers_count: 563
-updated_at: '2026-12-16'
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: '3.28'
@@ -26,4 +26,4 @@ commit_history:
   2026-10: 21
   2026-11: 32
   2026-12: 4
-  2027-01: 0
+  2027-01: 1

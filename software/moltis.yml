@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - 通信 - 社交网络和论坛
-stargazers_count: 3043
-updated_at: '2026-12-31'
+stargazers_count: 3046
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: '20261023.01'
@@ -23,4 +23,4 @@ commit_history:
   2026-10: 16
   2026-11: 0
   2026-12: 116
-  2027-01: 0
+  2027-01: 7

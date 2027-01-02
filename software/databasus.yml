@@ -9,12 +9,12 @@ tags:
   - 备份
 source_code_url: https://github.com/databasus/databasus
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/databasus.webp
-stargazers_count: 9567
-updated_at: '2026-12-27'
+stargazers_count: 9574
+updated_at: '2027-01-01'
 archived: false
 current_release:
-  tag: v3.87.0
-  published_at: '2026-12-28'
+  tag: v3.88.0
+  published_at: '2027-01-01'
 commit_history:
   2026-04: 24
   2026-05: 123
@@ -24,6 +24,6 @@ commit_history:
   2026-09: 79
   2026-10: 149
   2026-11: 363
-  2026-12: 368
-  2027-01: 0
+  2026-12: 370
+  2027-01: 12
 source: awesome-sysadmin

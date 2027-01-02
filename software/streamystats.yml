@@ -9,12 +9,12 @@ platforms:
 tags:
   - 流媒体 - 视频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/streamystats.webp
-stargazers_count: 873
-updated_at: '2026-12-31'
+stargazers_count: 878
+updated_at: '2027-01-01'
 archived: false
 current_release:
-  tag: v2.23.9
-  published_at: '2026-12-31'
+  tag: v2.24.0
+  published_at: '2027-01-01'
 commit_history:
   2026-05: 9
   2026-06: 2
@@ -22,4 +22,4 @@ commit_history:
   2026-10: 0
   2026-11: 32
   2026-12: 106
-  2027-01: 0
+  2027-01: 10

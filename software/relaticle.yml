@@ -11,8 +11,8 @@ tags:
   - 部署自动化
   - 客户关系管理（CRM）
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/relaticle.webp
-stargazers_count: 1992
-updated_at: '2027-01-01'
+stargazers_count: 1994
+updated_at: '2027-01-02'
 archived: false
 current_release:
   tag: v3.25.4
@@ -24,4 +24,4 @@ commit_history:
   2026-10: 1706
   2026-11: 1839
   2026-12: 1117
-  2027-01: 2
+  2027-01: 8

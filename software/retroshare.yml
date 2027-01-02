@@ -9,7 +9,7 @@ tags:
   - 通信 - 定制通信系统
 source_code_url: https://github.com/RetroShare/RetroShare
 stargazers_count: 2040
-updated_at: '2026-12-30'
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v0.6.7.2
@@ -25,5 +25,5 @@ commit_history:
   2026-09: 18
   2026-10: 15
   2026-11: 66
-  2026-12: 53
-  2027-01: 0
+  2026-12: 58
+  2027-01: 4

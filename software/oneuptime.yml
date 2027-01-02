@@ -9,12 +9,12 @@ tags:
   - 监控和状态页面
 source_code_url: https://github.com/oneuptime/oneuptime
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/oneuptime.webp
-stargazers_count: 7932
-updated_at: '2027-01-01'
+stargazers_count: 7935
+updated_at: '2027-01-02'
 archived: false
 current_release:
-  tag: 19.0.0
-  published_at: '2026-12-31'
+  tag: 19.1.0
+  published_at: '2027-01-01'
 commit_history:
   2026-04: 516
   2026-05: 573
@@ -23,5 +23,5 @@ commit_history:
   2026-10: 12588
   2026-11: 20882
   2026-12: 10432
-  2027-01: 9
+  2027-01: 184
 source: awesome-sysadmin

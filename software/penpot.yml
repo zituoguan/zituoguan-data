@@ -9,8 +9,8 @@ tags:
   - 图表绘制
 source_code_url: https://github.com/penpot/penpot
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/penpot.webp
-stargazers_count: 64003
-updated_at: '2026-12-30'
+stargazers_count: 64047
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: 2.19.6
@@ -26,5 +26,5 @@ commit_history:
   2026-09: 518
   2026-10: 477
   2026-11: 658
-  2026-12: 1101
-  2027-01: 0
+  2026-12: 1103
+  2027-01: 11

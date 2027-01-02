@@ -10,11 +10,11 @@ tags:
   - 监控和状态页面
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/dynamodb-dashboard.webp
 stargazers_count: 54
-updated_at: '2026-12-30'
+updated_at: '2027-01-01'
 archived: false
 current_release:
-  tag: v1.27.7
-  published_at: '2026-12-23'
+  tag: v1.27.8
+  published_at: '2027-01-01'
 commit_history:
   2026-05: 54
   2026-06: 57
@@ -24,4 +24,4 @@ commit_history:
   2026-10: 59
   2026-11: 58
   2026-12: 88
-  2027-01: 0
+  2027-01: 10

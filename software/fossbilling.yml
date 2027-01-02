@@ -10,8 +10,8 @@ tags:
   - 财务与预算管理
 source_code_url: https://github.com/FOSSBilling/FOSSBilling
 demo_url: https://fossbilling.org/demo
-stargazers_count: 1788
-updated_at: '2026-12-31'
+stargazers_count: 1789
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: 0.8.9
@@ -27,5 +27,5 @@ commit_history:
   2026-09: 183
   2026-10: 170
   2026-11: 159
-  2026-12: 145
-  2027-01: 0
+  2026-12: 146
+  2027-01: 11

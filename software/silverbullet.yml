@@ -13,8 +13,8 @@ tags:
 demo_url: https://play.silverbullet.md/
 related_software_url: https://silverbullet.md/Libraries
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/silverbullet.webp
-stargazers_count: 6948
-updated_at: '2026-12-30'
+stargazers_count: 6952
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: 3.0.1
@@ -30,5 +30,5 @@ commit_history:
   2026-09: 187
   2026-10: 220
   2026-11: 281
-  2026-12: 217
-  2027-01: 0
+  2026-12: 220
+  2027-01: 9

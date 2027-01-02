@@ -11,8 +11,8 @@ tags:
 source_code_url: https://github.com/bluenviron/mediamtx
 related_software_url: https://mediamtx.org/docs/kickoff/introduction
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/mediamtx.webp
-stargazers_count: 21055
-updated_at: '2026-12-31'
+stargazers_count: 21063
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v1.23.0
@@ -29,4 +29,4 @@ commit_history:
   2026-10: 91
   2026-11: 105
   2026-12: 155
-  2027-01: 0
+  2027-01: 1

@@ -10,8 +10,8 @@ tags:
   - 地图和全球定位系统（GPS）
 source_code_url: https://github.com/teslamate-org/teslamate
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/teslamate.webp
-stargazers_count: 9478
-updated_at: '2026-12-31'
+stargazers_count: 9487
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v4.6.0
@@ -28,4 +28,4 @@ commit_history:
   2026-10: 99
   2026-11: 74
   2026-12: 105
-  2027-01: 0
+  2027-01: 12

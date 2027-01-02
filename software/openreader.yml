@@ -10,11 +10,11 @@ tags:
   - RSS 阅读器
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/openreader.webp
 stargazers_count: 664
-updated_at: '2026-12-31'
+updated_at: '2027-01-01'
 archived: false
 current_release:
-  tag: v5.8.1
-  published_at: '2026-12-26'
+  tag: v5.8.2
+  published_at: '2027-01-01'
 commit_history:
   2026-02: 63
   2026-03: 11
@@ -27,4 +27,4 @@ commit_history:
   2026-10: 86
   2026-11: 48
   2026-12: 97
-  2027-01: 0
+  2027-01: 3

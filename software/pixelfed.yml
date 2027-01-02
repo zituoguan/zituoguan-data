@@ -9,7 +9,7 @@ tags:
   - 通信 - 社交网络和论坛
 source_code_url: https://github.com/pixelfed/pixelfed
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/pixelfed.webp
-stargazers_count: 7186
+stargazers_count: 7187
 updated_at: '2027-01-01'
 archived: false
 current_release:
@@ -27,4 +27,4 @@ commit_history:
   2026-10: 666
   2026-11: 610
   2026-12: 1047
-  2027-01: 7
+  2027-01: 36

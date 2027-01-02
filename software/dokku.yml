@@ -12,8 +12,8 @@ tags:
   - PaaS
 source_code_url: https://github.com/dokku/dokku
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/dokku.webp
-stargazers_count: 32290
-updated_at: '2026-12-31'
+stargazers_count: 32293
+updated_at: '2027-01-02'
 archived: false
 current_release:
   tag: v0.38.34
@@ -27,6 +27,6 @@ commit_history:
   2026-09: 217
   2026-10: 224
   2026-11: 285
-  2026-12: 467
-  2027-01: 0
+  2026-12: 478
+  2027-01: 7
 source: awesome-sysadmin

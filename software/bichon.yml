@@ -10,12 +10,12 @@ platforms:
 tags:
   - 档案和数字保存
 icon_url: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/bichon.webp
-stargazers_count: 2187
-updated_at: '2026-12-31'
+stargazers_count: 2189
+updated_at: '2027-01-01'
 archived: false
 current_release:
-  tag: 2.5.0
-  published_at: '2026-12-30'
+  tag: 2.5.1
+  published_at: '2027-01-01'
 commit_history:
   2026-04: 28
   2026-05: 110
@@ -26,4 +26,4 @@ commit_history:
   2026-10: 74
   2026-11: 113
   2026-12: 121
-  2027-01: 0
+  2027-01: 5

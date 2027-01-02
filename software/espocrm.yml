@@ -10,8 +10,8 @@ tags:
 source_code_url: https://github.com/espocrm/espocrm
 demo_url: https://demo.espocrm.com/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/espocrm.webp
-stargazers_count: 3770
-updated_at: '2026-12-31'
+stargazers_count: 3776
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: 10.1.11
@@ -28,4 +28,4 @@ commit_history:
   2026-10: 152
   2026-11: 167
   2026-12: 483
-  2027-01: 0
+  2027-01: 11

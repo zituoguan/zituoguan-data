@@ -11,12 +11,12 @@ platforms:
 tags:
   - AI 个人助手
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/openclaw.webp
-stargazers_count: 397219
-updated_at: '2027-01-01'
+stargazers_count: 397272
+updated_at: '2027-01-02'
 archived: false
 current_release:
-  tag: v2026.12.25
-  published_at: '2026-12-31'
+  tag: v2026.12.27
+  published_at: '2027-01-01'
 commit_history:
   2026-05: 16871
   2026-06: 7081
@@ -24,4 +24,4 @@ commit_history:
   2026-10: 20546
   2026-11: 11606
   2026-12: 16706
-  2027-01: 95
+  2027-01: 834

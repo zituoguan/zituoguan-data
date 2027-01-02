@@ -9,7 +9,7 @@ platforms:
   - K8S
 tags:
   - 生成式人工智能（GenAI）
-stargazers_count: 33977
+stargazers_count: 33981
 updated_at: '2027-01-01'
 archived: false
 current_release:
@@ -27,4 +27,4 @@ commit_history:
   2026-10: 949
   2026-11: 958
   2026-12: 1139
-  2027-01: 1
+  2027-01: 11

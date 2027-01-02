@@ -9,8 +9,8 @@ platforms:
   - Docker
 tags:
   - AI 记忆与持久化
-stargazers_count: 34087
-updated_at: '2026-12-31'
+stargazers_count: 34103
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: mcp-v2.0.0
@@ -24,4 +24,4 @@ commit_history:
   2026-10: 55
   2026-11: 72
   2026-12: 67
-  2027-01: 0
+  2027-01: 4

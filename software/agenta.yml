@@ -9,12 +9,12 @@ platforms:
 tags:
   - 生成式人工智能（GenAI）
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/agentaia.webp
-stargazers_count: 5024
+stargazers_count: 5025
 updated_at: '2026-12-31'
 archived: false
 current_release:
-  tag: v0.133.10
-  published_at: '2026-12-29'
+  tag: v0.133.11
+  published_at: '2027-01-01'
 commit_history:
   2026-02: 1527
   2026-03: 1427

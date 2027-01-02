@@ -9,8 +9,8 @@ tags:
   - 持续集成和持续部署
 source_code_url: https://github.com/jenkinsci/jenkins/
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/jenkins.webp
-stargazers_count: 26888
-updated_at: '2026-12-31'
+stargazers_count: 26887
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: jenkins-2.596
@@ -25,5 +25,5 @@ commit_history:
   2026-10: 107
   2026-11: 193
   2026-12: 257
-  2027-01: 0
+  2027-01: 3
 source: awesome-sysadmin

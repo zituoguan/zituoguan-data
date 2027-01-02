@@ -10,8 +10,8 @@ tags:
   - RSS 阅读器
 source_code_url: https://github.com/tt-rss/tt-rss
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/tinytinyrss.webp
-stargazers_count: 920
-updated_at: '2026-12-30'
+stargazers_count: 921
+updated_at: '2027-01-02'
 archived: false
 commit_history:
   2026-02: 10
@@ -25,4 +25,4 @@ commit_history:
   2026-10: 16
   2026-11: 23
   2026-12: 58
-  2027-01: 0
+  2027-01: 5

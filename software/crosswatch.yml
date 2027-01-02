@@ -10,7 +10,7 @@ tags:
   - 监控和状态页面
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/crosswatch.webp
 stargazers_count: 1065
-updated_at: '2027-01-01'
+updated_at: '2027-01-02'
 archived: false
 current_release:
   tag: v0.17.5
@@ -24,4 +24,4 @@ commit_history:
   2026-10: 255
   2026-11: 252
   2026-12: 222
-  2027-01: 1
+  2027-01: 11

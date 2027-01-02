@@ -9,8 +9,8 @@ platforms:
 tags:
   - 流媒体 - 视频流媒体
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/cleanuparr.webp
-stargazers_count: 2838
-updated_at: '2026-12-31'
+stargazers_count: 2839
+updated_at: '2027-01-02'
 archived: false
 current_release:
   tag: v2.11.5
@@ -24,4 +24,4 @@ commit_history:
   2026-10: 20
   2026-11: 44
   2026-12: 101
-  2027-01: 0
+  2027-01: 27

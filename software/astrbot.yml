@@ -10,7 +10,7 @@ platforms:
 tags:
   - AI 智能体
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/astrbot.webp
-stargazers_count: 49050
+stargazers_count: 49081
 updated_at: '2027-01-01'
 archived: false
 current_release:
@@ -25,4 +25,4 @@ commit_history:
   2026-10: 152
   2026-11: 198
   2026-12: 282
-  2027-01: 1
+  2027-01: 10

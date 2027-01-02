@@ -8,8 +8,8 @@ platforms:
   - Docker
 tags:
   - 客户关系管理（CRM）
-stargazers_count: 35656
-updated_at: '2026-12-31'
+stargazers_count: 35665
+updated_at: '2027-01-02'
 archived: false
 current_release:
   tag: v17.16.1
@@ -17,5 +17,5 @@ current_release:
 commit_history:
   2026-10: 16
   2026-11: 88
-  2026-12: 261
-  2027-01: 0
+  2026-12: 267
+  2027-01: 25
